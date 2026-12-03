@@ -1,0 +1,11 @@
+{
+  "_note": "Degas (2026-12-02): Wikidata items credited to Degas that are not single works, excluded before matching as for Monet, Sisley and Pissarro. Kept: Little Dancer of Fourteen Years (Q2734209, typed both sculpture series and figurine, with a holder and photo: the record of the sculpture). Source llm: applied automatically and flagged, never confirmed.",
+  "findings": [
+    {"target": "wd-Q111962908", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q111962908", "checked_at": "2026-12-02",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Ukrainian dancers) as an artwork series by Degas, a group of pastels rather than one object."}},
+    {"target": "wd-Q30731121", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q30731121", "checked_at": "2026-12-02",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Arlequin) as a group of works, not one object."}},
+    {"target": "wd-Q66311172", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q66311172", "checked_at": "2026-12-02",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] This item is Degas's will (Testament d'Edgar Degas, a legal document in the Archives nationales), not a work of art."}}
+  ]
+}

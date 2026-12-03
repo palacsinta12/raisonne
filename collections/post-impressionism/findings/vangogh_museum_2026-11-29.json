@@ -1,0 +1,1136 @@
+{
+ "_note": "Van Gogh Museum object pages read on 2026-11-29 (discover/vgm.py); new records triaged by Claude in the session. Source llm.",
+ "findings": [
+  {
+   "target": "wikidata:Q134585374",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0344V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26221311",
+    "reason": "[Claude in-session triage, high confidence] Q134585374 (The Rock of Montmajour with Pine Trees) and Q26221311 (Rock-hill with trees: Montmajour) are the same Van Gogh Museum drawing, d0344V1962, F 1447 / JH 1503: identical images. A duplicate pair on Wikidata, folded into one record."
+   }
+  },
+  {
+   "target": "vgm-d0001v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0001V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1215, JH 798, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0003v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0003V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1199, JH 579, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0004v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0004V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1204, JH 708, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0007v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0007V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1210, JH 709, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0008v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0008V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1224, JH 678, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0013v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0013V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1364a, JH 1041, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0024v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0024V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1197, JH 817, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0026v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0026V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1350a, JH 968, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0037v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0037V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1365, JH 1086, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0038v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0038V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1376, JH 1162, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0051v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0051V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1341, JH 918, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0052v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0052V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1342, JH 919, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0057v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0057V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1351, JH 977, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0058v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0058V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1357, JH 981, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0061v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0061V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1673, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0063v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0063V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 906, JH 260, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0064v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0064V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 908, JH 258, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0065v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0065V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 977, JH 243, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0066v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0066V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1005, JH 292, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0067v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0067V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1009, JH 335, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0068v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0068V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1015, JH 307, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0069v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0069V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1016, JH 304, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0070v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0070V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1017, JH 302, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0071v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0071V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1067, JH 356, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0073v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0073V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1055, JH 290, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0086v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0086V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1126, JH 605, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0087v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0087V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1127, JH 426, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0088v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0088V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1132, JH 463, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0089v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0089V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1147, JH 578, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0091v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0091V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1154, JH 612, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0097v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0097V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1162, JH 622, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0099v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0099V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1166, JH 751, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0102v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0102V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1186, JH 748, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0104v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0104V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1188, JH 820, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0105v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0105V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1249, JH 473, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0106v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0106V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1250, JH 842, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0107v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0107V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1251, JH 841, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0111v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0111V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1273, JH 909, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0112v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0112V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1287, JH 789, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0114v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0114V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1290, JH 696, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0117v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0117V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1303, JH 860, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0118v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0118V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1305, JH 849, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0119v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0119V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1307, JH 853, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0120v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0120V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1308, JH 844, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0121v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0121V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1309, JH 855, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0122v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0122V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1310, JH 852, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0134v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0134V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1704, JH 1035, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0139v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0139V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1714, JH 1160, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0155v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0155V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1388, JH 1095, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0158v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0158V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1707, JH 1067, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0163v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0163V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1423, JH 1433, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0164v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0164V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1417, JH 1434, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0167v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0167V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1493, JH 1436, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0172v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0172V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1317, JH 863, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0175v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0175V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1457, JH 1539, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0177v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0177V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1542, JH 1742, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0178v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0178V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1266, JH 868, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0179v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0179V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1302, JH 859, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0181v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0181V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1327, JH 902, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0202v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0202V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 853, JH 274, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0206v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0206V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1352, JH 975, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0219v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0219V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1636, JH 2079, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0223v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0223V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1501, JH 1739, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0224v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0224V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1555, JH 1859, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0225v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0225V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1543, JH 1743, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0228v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0228V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1396, JH 1222, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0230v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0230V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1582, JH 1814, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0232v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0232V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1581, JH 1811, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0246v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0246V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1725, JH 617, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0247v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0247V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1727, JH 610, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0254v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0254V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1562, JH 1813, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0255v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0255V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1563, JH 1824, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0256v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0256V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1565, JH 1826, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0258v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0258V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1569, JH 1827, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0259v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0259V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1570, JH 1821, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0263v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0263V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1571, JH 1818, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0265v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0265V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1577, JH 1820, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0266v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0266V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1578, JH 1819, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0330v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0330V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (JH 271, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0340v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0340V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1532, JH 1696, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0341v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0341V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1580, JH 1810, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0342v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0342V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1579, JH 1809, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0343v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0343V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1421, JH 1414, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0345v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0345V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1506, JH 1375, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0346v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0346V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1477, JH 1411, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0347v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0347V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1495, JH 1555, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0350v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0350V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1392, JH 1218, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0354v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0354V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1390, JH 1097, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0362v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0362V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1182, JH 590, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0363v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0363V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1318, JH 866, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0365v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0365V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1128, JH 466, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0366v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0366V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1243, JH 472, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0368v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0368V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1145, JH 581, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0369v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0369V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1214, JH 702, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0373v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0373V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1006, JH 295, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0375v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0375V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1008, JH 301, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0377v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0377V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1014, JH 310, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0379v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0379V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 966, JH 280, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0380v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0380V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 960, JH 241, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0381v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0381V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 907, JH 261, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0392v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0392V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1155, JH 744, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0395v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0395V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1184, JH 597, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0396v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0396V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1192, JH 544, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0398v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0398V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1364e, JH 1080, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0399v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0399V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1363g, JH 1052, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0415v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0415V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1090, JH 1406, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0417v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0417V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1131, JH 427, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0419v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0419V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1316, JH 858, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0422v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0422V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1466, JH 1552, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0424v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0424V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1146, JH 580, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0426v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0426V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 1437, JH 1450, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  },
+  {
+   "target": "vgm-d0444v1962",
+   "source": "llm",
+   "source_url": "https://www.vangoghmuseum.nl/en/collection/d0444V1962",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Van Gogh Museum work (F 866, JH 54, from the museum's own object page) whose numbers no other record holds; no record without a number shares its title, date and holder (Woman Sewing and Orphan Man, Standing were checked: different dates or holders)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,6257 @@
+{
+  "works": [
+    {
+      "id": "commons-114853038",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Cala Culip",
+      "title_alt": [],
+      "year": "1907",
+      "date": {
+        "earliest": "1907",
+        "latest": "1907",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cala_Culip_-_Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 633,
+          "height_px": 491,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Cala_Culip_-_Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseu Meifrèn",
+          "credit": "http://hemerotecadigital.bne.es/issue.vm?id=0001406301&search=&lang=en"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Cala Culip - Eliseu Meifrèn.jpg': Cala Culip d'Eliseu Meifrèn exposat a la V Exposició Internacional d'Art de Barcelona - 1907"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Cala Culip, shown at the 1907 Barcelona international exhibition (from the description).",
+        "set": {
+          "title_original": "Cala Culip",
+          "year": "1907"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Cala_Culip_-_Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Cala Culip d'Eliseu Meifrèn a la Ilustració Catalana nº 215 (2a època) (14/7/1907)",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-122728553",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Braç de mar",
+      "title_alt": [],
+      "year": "1909",
+      "date": {
+        "earliest": "1909",
+        "latest": "1909",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bra%C3%A7_de_mar_-_Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 341,
+          "height_px": 457,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bra%C3%A7_de_mar_-_Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c065cea9-b69d-41c5-8d6d-4f50b53cda3e"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Braç de mar - Eliseu Meifrèn.jpg': Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Braç de mar",
+          "year": "1909"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Bra%C3%A7_de_mar_-_Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-122728554",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Fantasia macabra",
+      "title_alt": [],
+      "year": "1909",
+      "date": {
+        "earliest": "1909",
+        "latest": "1909",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fantasia_macabra_-_Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 323,
+          "height_px": 474,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Fantasia_macabra_-_Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c065cea9-b69d-41c5-8d6d-4f50b53cda3e"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Fantasia macabra - Eliseu Meifrèn.jpg': Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Fantasia macabra",
+          "year": "1909"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Fantasia_macabra_-_Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-122728555",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Capvespre a Pontevedra",
+      "title_alt": [],
+      "year": "1909",
+      "date": {
+        "earliest": "1909",
+        "latest": "1909",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Capvespre_a_Pontevedra_-_Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 578,
+          "height_px": 477,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Capvespre_a_Pontevedra_-_Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c065cea9-b69d-41c5-8d6d-4f50b53cda3e"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Capvespre a Pontevedra - Eliseu Meifrèn.jpg': Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Capvespre a Pontevedra, reproduced in Ilustració Catalana no. 318 (1909); a harbour at dusk, not the sunny View of Pontevedra (1908) also in the queue.",
+        "set": {
+          "title_original": "Capvespre a Pontevedra",
+          "year": "1909"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Capvespre_a_Pontevedra_-_Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-122728557",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Un arbre a Canàries",
+      "title_alt": [],
+      "year": "1909",
+      "date": {
+        "earliest": "1909",
+        "latest": "1909",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Un_arbre_a_Can%C3%A0ries_-_Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 587,
+          "height_px": 434,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Un_arbre_a_Can%C3%A0ries_-_Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c065cea9-b69d-41c5-8d6d-4f50b53cda3e"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Un arbre a Canàries - Eliseu Meifrèn.jpg': Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Un arbre a Canàries",
+          "year": "1909"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Un_arbre_a_Can%C3%A0ries_-_Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Obra d'Eliseu Meifrèn a l'Ilustració Catalana nº 318 (2a època) (04/07/1909)",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-137601967",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Evening in Cadaqués",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Evening_in_Cadaqu%C3%A9s%29.jpg",
+          "kind": "commons",
+          "width_px": 2048,
+          "height_px": 1935,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Evening_in_Cadaqu%C3%A9s).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "https://www.sothebys.com/en/buy/auction/2023/old-master-and-19th-century-paintings-day-auction-part-i/evening-in-cadaques https://www.sothebys.com/en/buy/auction/2023/european-british-paintings/evening-in-cadaques"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Evening in Cadaqués).jpg' (no description)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A view of Cadaqués across the water at dusk; not the moonlit hill town of Noche en Cadaqués (Q117803887). The Museu del Modernisme's Cadaqués (nocturn) has no image to compare.",
+        "set": {
+          "title_original": "Evening in Cadaqués"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Evening_in_Cadaqu%C3%A9s).jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-148448128",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El puerto de Barcelona",
+      "title_alt": [],
+      "year": "1889",
+      "date": {
+        "earliest": "1889",
+        "latest": "1889",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Colección Thyssen-Bornemisza",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Meifr%C3%A9n_-_El_puerto_de_barcelona.jpg",
+          "kind": "commons",
+          "width_px": 1936,
+          "height_px": 962,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Meifr%C3%A9n_-_El_puerto_de_barcelona.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseu Meifrèn",
+          "credit": "https://coleccioncarmenthyssen.es/wp-content/uploads/2.55.-meifren.-puerto-de-barcelona-1.jpg"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Meifrén - El puerto de barcelona.jpg': El puerto de Barcelona (1889), de Eliseu Meifrèn, colección Thyssen-Bornemisza."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] El puerto de Barcelona (1889), Thyssen-Bornemisza collection, from the description; not the Museu Marítim's El port de Barcelona (1887), which has another holder and year.",
+        "set": {
+          "title_original": "El puerto de Barcelona",
+          "year": "1889",
+          "lender": "Colección Thyssen-Bornemisza"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Meifr%C3%A9n_-_El_puerto_de_barcelona.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-15534123",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El port de Barcelona",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/El_Port_de_Barcelona-Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 1040,
+          "height_px": 536,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:El_Port_de_Barcelona-Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://www20.gencat.cat/portal/site/msi-cultura/menuitem.f8ec44f847919cca411cb318b0c0e1a0/?vgnextoid=7d31bdcb53fdc210VgnVCM1000008d0c1e0aRCRD&vgnextchannel=7d31bdcb53fdc210VgnVCM1000008d0c1e0aRCRD&vgnextfmt=detall&contentid=36aa90914fc10310VgnVCM2000009b0c1e0aRCRD"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'El Port de Barcelona-Eliseu Meifrèn.jpg': El port de Barcelona, d'Eliseu Meifrèn"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, medium confidence] A quay with steps in Barcelona harbour, a different view from the Thyssen El puerto de Barcelona. It could be the Museu Marítim's El port de Barcelona (1887), which has no image to compare; kept separate until one shows otherwise.",
+        "set": {
+          "title_original": "El port de Barcelona"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:El_Port_de_Barcelona-Eliseu_Meifr%C3%A8n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-17532172",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Im Hafen von Barcelona",
+      "title_alt": [],
+      "year": "1889",
+      "date": {
+        "earliest": "1889",
+        "latest": "1889",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Glaspalast_M%C3%BCnchen_1889_063.jpg",
+          "kind": "commons",
+          "width_px": 649,
+          "height_px": 289,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Glaspalast_M%C3%BCnchen_1889_063.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Illustrierter Katalog der Münchener Jahresausstellung von Kunstwerken aller Nationen im königl. Glaspalaste 1889 , 1. Auflage, ausgegeben am 1. Juli, München 1889 ( Digitalisat der BSB )"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Glaspalast München 1889 063.jpg': Im Hafen von Barcelona"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Im Hafen von Barcelona, reproduced in the catalogue of the 1889 Munich Glaspalast exhibition: boats moored in the harbour, a different picture from the two El port de Barcelona views.",
+        "set": {
+          "title_original": "Im Hafen von Barcelona",
+          "year": "1889"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Glaspalast_M%C3%BCnchen_1889_063.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-186251042",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Giardino",
+      "title_alt": [],
+      "year": "1918",
+      "date": {
+        "earliest": "1918",
+        "latest": "1918",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museum of Montserrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Eliseu_meifr%C3%A8n%2C_giardino%2C_1918.jpg",
+          "kind": "commons",
+          "width_px": 4356,
+          "height_px": 3732,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseu_meifr%C3%A8n,_giardino,_1918.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Francesco Bini",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseu meifrèn, giardino, 1918.jpg': Paintings in the Museum of Montserrat"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A garden of 1918 at the Museum of Montserrat (file name and category).",
+        "set": {
+          "title_original": "Giardino",
+          "year": "1918",
+          "lender": "Museum of Montserrat"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseu_meifr%C3%A8n,_giardino,_1918.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Paintings in the Museum of Montserrat",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-186251049",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "La Senna, dintorni di Parigi",
+      "title_alt": [],
+      "year": "1890",
+      "date": {
+        "earliest": "1890",
+        "latest": "1890",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museum of Montserrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Eliseu_meifr%C3%A8n%2C_la_senna%2C_dintorni_di_parigi%2C_1890.jpg",
+          "kind": "commons",
+          "width_px": 3534,
+          "height_px": 3234,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseu_meifr%C3%A8n,_la_senna,_dintorni_di_parigi,_1890.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Francesco Bini",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseu meifrèn, la senna, dintorni di parigi, 1890.jpg': Paintings in the Museum of Montserrat"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] The Seine near Paris, 1890, at the Museum of Montserrat (file name and category); the Prado's Vista sobre el Sena has another holder.",
+        "set": {
+          "title_original": "La Senna, dintorni di Parigi",
+          "year": "1890",
+          "lender": "Museum of Montserrat"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseu_meifr%C3%A8n,_la_senna,_dintorni_di_parigi,_1890.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Paintings in the Museum of Montserrat",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-18988493",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Landscape of El Terreno",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Eliseo_meifren.jpg",
+          "kind": "commons",
+          "width_px": 378,
+          "height_px": 400,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseo_meifren.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseo meifren.jpg': Oil painting 'Landscape of El Terreno' by Eliseo Meifrén y Roig (1857-1940)."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Landscape of El Terreno: a pergola over the bay; not the View over the bay of Palma, which has blue urns on pillars.",
+        "set": {
+          "title_original": "Landscape of El Terreno"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseo_meifren.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-19066356",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "View over the bay of Palma de Mallorca",
+      "title_alt": [],
+      "year": "1910",
+      "date": {
+        "earliest": "1910",
+        "latest": "1910",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Eliseo_meifren2.jpg",
+          "kind": "commons",
+          "width_px": 788,
+          "height_px": 800,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseo_meifren2.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseo meifren2.jpg': Vista de la Bahía de Palma desde El Terreno."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] View of the Bay of Palma from El Terreno, with blue urns on pillars; a different painting from the Landscape of El Terreno with a vine pergola.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseo_meifren2.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-21497445",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Oli sobre tela",
+      "dimensions_cm": null,
+      "lender": "Museu de Belles Arts de València",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Marina%2C_Eliseu_Meifr%C3%A8n_i_Roig%2C_Museu_de_Belles_Arts_de_Val%C3%A8ncia.JPG",
+          "kind": "commons",
+          "width_px": 3754,
+          "height_px": 2376,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Marina,_Eliseu_Meifr%C3%A8n_i_Roig,_Museu_de_Belles_Arts_de_Val%C3%A8ncia.JPG",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Marina, Eliseu Meifrèn i Roig, Museu de Belles Arts de València.JPG': Marina d'Eliseu Meifrèn i Roig. Oli sobre tela, 55,4 x 96,7 cm. Museu de Belles Arts de València."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Marina, oil on canvas, 55.4 x 96.7 cm, Museu de Belles Arts de València (from the description).",
+        "set": {
+          "title_original": "Marina",
+          "medium": "Oli sobre tela",
+          "lender": "Museu de Belles Arts de València"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Marina,_Eliseu_Meifr%C3%A8n_i_Roig,_Museu_de_Belles_Arts_de_Val%C3%A8ncia.JPG",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-22633028",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Jardin con Flores",
+      "title_alt": [],
+      "year": "1940",
+      "date": {
+        "earliest": "1940",
+        "latest": "1940",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Öl auf Leinwand",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Eliseo_Meifren_y_Roig_Jardin_con_Flores.jpg",
+          "kind": "commons",
+          "width_px": 1999,
+          "height_px": 1669,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseo_Meifren_y_Roig_Jardin_con_Flores.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Koller Auktionen"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseo Meifren y Roig Jardin con Flores.jpg': Jardin con Flores. Öl auf Leinwand. Unten rechts signiert: E. Meifren. 60 x 73 cm."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Jardín con flores, oil on canvas, 60 x 73 cm, signed (from the description).",
+        "set": {
+          "title_original": "Jardin con Flores",
+          "medium": "Öl auf Leinwand"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseo_Meifren_y_Roig_Jardin_con_Flores.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-23441881",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Vista de Barcelona desde Tibidabo",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Vista_de_Barcelona_desde_Tibidabo.jpg",
+          "kind": "commons",
+          "width_px": 316,
+          "height_px": 400,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Vista_de_Barcelona_desde_Tibidabo.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Vista de Barcelona desde Tibidabo.jpg': Paisatge de Barcelona desde la muntanya del Tibidabo per Eliseu mèifren"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Vista de Barcelona desde Tibidabo"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Vista_de_Barcelona_desde_Tibidabo.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-23441962",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Mar y puerto",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Mar_y_puerto.jpg",
+          "kind": "commons",
+          "width_px": 800,
+          "height_px": 643,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mar_y_puerto.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Mar y puerto.jpg': Paisatge de costa per eliseu meifrèn"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Mar y puerto"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Mar_y_puerto.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-23442024",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Port Doqué, Cadaqués",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Port_Doqu%C3%A9%2C_Cadaques.jpg",
+          "kind": "commons",
+          "width_px": 800,
+          "height_px": 606,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Port_Doqu%C3%A9,_Cadaques.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Port Doqué, Cadaques.jpg': Paisatge del port de Cadaques, Catalunya."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Port Doqué, Cadaqués"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Port_Doqu%C3%A9,_Cadaques.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-23442231",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Cadaqués de nit",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Cadaques_de_nit.jpg",
+          "kind": "commons",
+          "width_px": 800,
+          "height_px": 704,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Cadaques_de_nit.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es/2009/07/eliseo-meifren-i-roig.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Cadaques de nit.jpg': vista del poble de Cadaques a catalunya"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Cadaqués at night, a square by the harbour under clouds; not the hill-town view of Noche en Cadaqués (Q117803887).",
+        "set": {
+          "title_original": "Cadaqués de nit"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Cadaques_de_nit.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-23718052",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Marina_Meifr%C3%A8n.JPG",
+          "kind": "commons",
+          "width_px": 374,
+          "height_px": 370,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Marina_Meifr%C3%A8n.JPG",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://www.enciclopedia.cat/fitxa_v2.jsp?NDCHEC=0041752"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Marina Meifrèn.JPG': Marina, obra realitzada per Eliseu Meifrèn"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A beach with fishing boats; not the Palau Reial Marina (rocks in a calm sea). The Prado's two marines have no images to compare, but differ in subject by title (one with a buoy).",
+        "set": {
+          "title_original": "Marina"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Marina_Meifr%C3%A8n.JPG",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-26402521",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisaje de Mallorca",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Paisaje_de_Mallorca._Eliseo_Meifr%C3%A9n_y_Roig.jpg",
+          "kind": "commons",
+          "width_px": 2505,
+          "height_px": 2069,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Paisaje_de_Mallorca._Eliseo_Meifr%C3%A9n_y_Roig.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Paisaje de Mallorca. Eliseo Meifrén y Roig.jpg': Oil painting on board 'Landscape of Mallorca' by Eliseo Meifrén y Roig (1857-1940)."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Paisaje de Mallorca"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Paisaje_de_Mallorca._Eliseo_Meifr%C3%A9n_y_Roig.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-26408409",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Carro y pueblo",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Óleo sobre tabla",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carro_y_pueblo._%C3%93leo_sobre_tabla._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+          "kind": "commons",
+          "width_px": 2457,
+          "height_px": 1697,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Carro_y_pueblo._%C3%93leo_sobre_tabla._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Carro y pueblo. Óleo sobre tabla. Eliseo Meifrén y Roig..jpg': Carro y pueblo. Óleo sobre tabla. Eliseo Meifrén y Roig."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Carro y pueblo",
+          "medium": "Óleo sobre tabla"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Carro_y_pueblo._%C3%93leo_sobre_tabla._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-26408410",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Venecia",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Óleo sobre tela",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Venecia._%C3%93leo_sobre_tela._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+          "kind": "commons",
+          "width_px": 1682,
+          "height_px": 2278,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Venecia._%C3%93leo_sobre_tela._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Venecia. Óleo sobre tela. Eliseo Meifrén y Roig..jpg': Venecia. Óleo sobre tela. Eliseo Meifrén y Roig"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Venecia",
+          "medium": "Óleo sobre tela"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Venecia._%C3%93leo_sobre_tela._Eliseo_Meifr%C3%A9n_y_Roig..jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-26484647",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Bosque y río",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Carboncillo sobre papel",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Bosque_y_r%C3%ADo._Carboncillo_sobre_papel..jpg",
+          "kind": "commons",
+          "width_px": 442,
+          "height_px": 800,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bosque_y_r%C3%ADo._Carboncillo_sobre_papel..jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Bosque y río. Carboncillo sobre papel..jpg': Bosque y río. Carboncillo sobre papel."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Bosque y río",
+          "medium": "Carboncillo sobre papel"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Bosque_y_r%C3%ADo._Carboncillo_sobre_papel..jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-28905644",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Port Lligat, Cadaqués. Nocturno",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Port_Lligat%2C_Cadaqu%C3%A9s._Eliseo_Meifr%C3%A9n.jpg",
+          "kind": "commons",
+          "width_px": 2000,
+          "height_px": 2000,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Port_Lligat,_Cadaqu%C3%A9s._Eliseo_Meifr%C3%A9n.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Port Lligat, Cadaqués. Eliseo Meifrén.jpg': Port Lligat, Cadaqués. Nocturno, Eliseo Meifren."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Port Lligat by moonlight, white houses reflected in the water; not the Noche en Cadaqués hill-town view.",
+        "set": {
+          "title_original": "Port Lligat, Cadaqués. Nocturno"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Port_Lligat,_Cadaqu%C3%A9s._Eliseo_Meifr%C3%A9n.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-38973420",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "A Village in Galicia, Spain",
+      "title_alt": [],
+      "year": "1908",
+      "date": {
+        "earliest": "1908",
+        "latest": "1908",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_Village_in_Galicia_Spain_by_Eliseo_Meifren.jpg",
+          "kind": "commons",
+          "width_px": 2176,
+          "height_px": 1890,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:A_Village_in_Galicia_Spain_by_Eliseo_Meifren.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "The International Studio, 1908 ( https://archive.org/stream/internationalstu10newy08#page/n374/mode/1up )"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'A Village in Galicia Spain by Eliseo Meifren.jpg': Sketch"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A sketch of a village in Galicia (1908); no candidate with this subject.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:A_Village_in_Galicia_Spain_by_Eliseo_Meifren.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-39885251",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina",
+      "title_alt": [],
+      "year": "1940",
+      "date": {
+        "earliest": "1940",
+        "latest": "1940",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [
+        {
+          "wikidata_id": "Q59843879",
+          "score": 0.35,
+          "title_exact": true,
+          "year": false,
+          "dimensions": false,
+          "lender": false,
+          "dims_conflict": false,
+          "reasons": [
+            "title exact"
+          ],
+          "labels": {
+            "es": "Marina"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q118137941",
+          "score": 0.35,
+          "title_exact": true,
+          "year": false,
+          "dimensions": false,
+          "lender": false,
+          "dims_conflict": false,
+          "reasons": [
+            "title exact"
+          ],
+          "labels": {
+            "ca": "Marina"
+          },
+          "image_files": [
+            "061 Vinseum, marina d'Eliseu Meifrèn.JPG"
+          ],
+          "source": "wikidata"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Marina_by_Meifren002.jpg",
+          "kind": "commons",
+          "width_px": 633,
+          "height_px": 327,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Marina_by_Meifren002.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://eliseomeifren.blogspot.com/2011/08/listado-de-museo-con-obras-de-meifren.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Marina by Meifren002.jpg' (no description)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A rough sea with a rowing boat by a rocky shore; not the Palau Reial Marina (calm sea, rock island).",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Marina_by_Meifren002.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-39885253",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Mariscadoras",
+      "title_alt": [],
+      "year": "1940",
+      "date": {
+        "earliest": "1940",
+        "latest": "1940",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mariscadoras_by_Meifren_003.jpg",
+          "kind": "commons",
+          "width_px": 510,
+          "height_px": 402,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mariscadoras_by_Meifren_003.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://eliseomeifren.blogspot.com/2011/08/listado-de-museo-con-obras-de-meifren.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Mariscadoras by Meifren 003.jpg' (no description)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Mariscadoras_by_Meifren_003.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-72126641",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El patio del pintor",
+      "title_alt": [],
+      "year": "1940",
+      "date": {
+        "earliest": "1940",
+        "latest": "1940",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Meifren%2C_Eliseu_-_Patio_del_pintor_-ost_MMBAV_-fRF01.jpg",
+          "kind": "commons",
+          "width_px": 3054,
+          "height_px": 2843,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Meifren,_Eliseu_-_Patio_del_pintor_-ost_MMBAV_-fRF01.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Rodrigo Fernández"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Meifren%2C_Eliseu_-_Patio_del_pintor_-ost_MMBAV_-fRF02.jpg",
+          "kind": "commons",
+          "width_px": 2789,
+          "height_px": 2687,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Meifren,_Eliseu_-_Patio_del_pintor_-ost_MMBAV_-fRF02.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Rodrigo Fernández"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Meifren, Eliseu - Patio del pintor -ost MMBAV -fRF01.jpg' (no description)",
+        "Commons file 'Meifren, Eliseu - Patio del pintor -ost MMBAV -fRF02.jpg' (no description)"
+      ],
+      "excluded": null,
+      "merged_from": [
+        "commons-72126642"
+      ],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Meifren,_Eliseu_-_Patio_del_pintor_-ost_MMBAV_-fRF01.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-79082950",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina de Cadaqués (Cúmulos)",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "óleo sobre cartón pegado sobre táblex",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Marina_de_Cadaqu%C3%A9s_%28C%C3%BAmulos%29%2C_Eliseo_Meifr%C3%A9n_Roig.jpg",
+          "kind": "commons",
+          "width_px": 2723,
+          "height_px": 2709,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Marina_de_Cadaqu%C3%A9s_(C%C3%BAmulos),_Eliseo_Meifr%C3%A9n_Roig.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Marina de Cadaqués (Cúmulos), Eliseo Meifrén Roig.jpg': Pintura al óleo sobre cartón pegado sobre táblex."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Marina de Cadaqués (Cúmulos)",
+          "medium": "óleo sobre cartón pegado sobre táblex"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Marina_de_Cadaqu%C3%A9s_(C%C3%BAmulos),_Eliseo_Meifr%C3%A9n_Roig.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-79791037",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Nocturno",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Óleo sobre lienzo",
+      "dimensions_cm": null,
+      "lender": "Colección Carmen Thyssen-Bornemisza",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nocturno_%28Colecci%C3%B3n_Carmen_Thyssen-Bornemisza%29.jpg",
+          "kind": "commons",
+          "width_px": 3074,
+          "height_px": 2470,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Nocturno_(Colecci%C3%B3n_Carmen_Thyssen-Bornemisza).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Nocturno (Colección Carmen Thyssen-Bornemisza).jpg': Pintura de Eliseo Meifrén Roig . Óleo sobre lienzo."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Nocturno",
+          "medium": "Óleo sobre lienzo",
+          "lender": "Colección Carmen Thyssen-Bornemisza"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Nocturno_(Colecci%C3%B3n_Carmen_Thyssen-Bornemisza).jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-80126382",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisaje nocturno",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Eliseo_Meifr%C3%A9n._Paisaje_nocturno.jpg",
+          "kind": "commons",
+          "width_px": 2436,
+          "height_px": 3766,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eliseo_Meifr%C3%A9n._Paisaje_nocturno.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Self-scanned"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Eliseo Meifrén. Paisaje nocturno.jpg': O/L. Paisaje nocturno, obra de Eliseo Meifrén Roig."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Paisaje nocturno"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Eliseo_Meifr%C3%A9n._Paisaje_nocturno.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Paisaje nocturno. Eliseo Meifrén Roig.",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-86902451",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Pescaderas",
+      "title_alt": [],
+      "year": "1902",
+      "date": {
+        "earliest": "1902",
+        "latest": "1902",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Óleo sobre lienzo",
+      "dimensions_cm": null,
+      "lender": "Museo de Bellas Artes de Asturias",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Pescaderas_%28Eliseo_Meifr%C3%A9n%29.jpg",
+          "kind": "commons",
+          "width_px": 3009,
+          "height_px": 2628,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Pescaderas_(Eliseo_Meifr%C3%A9n).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Jl FilpoC",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Pescaderas (Eliseo Meifrén).jpg': Museo de Bellas Artes de Asturias . Óleo sobre lienzo (1902). Procedente de la Colección Pedro Masaveu."
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] Pescaderas, oil on canvas, 1902, Museo de Bellas Artes de Asturias (Pedro Masaveu collection), from the description.",
+        "set": {
+          "title_original": "Pescaderas",
+          "year": "1902",
+          "medium": "Óleo sobre lienzo",
+          "lender": "Museo de Bellas Artes de Asturias"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Pescaderas_(Eliseo_Meifr%C3%A9n).jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-98409354",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Peasant on a Path",
+      "title_alt": [],
+      "year": "1882",
+      "date": {
+        "earliest": "1882",
+        "latest": "1882",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Meifren-Peasant.jpg",
+          "kind": "commons",
+          "width_px": 280,
+          "height_px": 480,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Meifren-Peasant.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "ArtNet [1] Only copyrighted in Spain, due to their waiting period of 80 years."
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Meifren-Peasant.jpg': Peasant on a Path"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Eliseu Meifrèn named by its Commons file name and description; none of the candidates shows the same picture (compared side by side where a candidate had an image).",
+        "set": {
+          "title_original": "Peasant on a Path"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Meifren-Peasant.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-98409561",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "View of Pontevedra",
+      "title_alt": [],
+      "year": "1908",
+      "date": {
+        "earliest": "1908",
+        "latest": "1908",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Meifren-Pontevedra.jpg",
+          "kind": "commons",
+          "width_px": 568,
+          "height_px": 432,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Meifren-Pontevedra.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "ArtNet [1] Only copyrighted in Spain, due to their waiting period of 80 years."
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Meifren-Pontevedra.jpg': View of Pontevedra"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A sunny inlet with white houses and a boat (1908); a different picture from Capvespre a Pontevedra (1909).",
+        "set": {
+          "title_original": "View of Pontevedra"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Meifren-Pontevedra.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q117803887",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Noche en Cadaques",
+      "title_alt": [],
+      "year": "20th century",
+      "date": {
+        "earliest": "1901",
+        "latest": "2000",
+        "precision": "century",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q117803887",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Noche_en_Cadaques_by_Eliseo_Meifren_0003.jpg",
+          "kind": "commons",
+          "width_px": 500,
+          "height_px": 430,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Noche_en_Cadaques_by_Eliseo_Meifren_0003.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://goufregou.tumblr.com/post/93588551064/fleurdulys-noche-en-cadaques-eliseo-meifren-y"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q118137941",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Palau Reial; Palau Reial de Vilafranca del Penedès; Palacio Real de Villafranca del Panadés",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q118137941",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/061_Vinseum%2C_marina_d%27Eliseu_Meifr%C3%A8n.JPG",
+          "kind": "commons",
+          "width_px": 1556,
+          "height_px": 946,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:061_Vinseum,_marina_d%27Eliseu_Meifr%C3%A8n.JPG",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Own work , Enfo , 9 November 2013, 13:39:08"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Palau Reial de Vilafranca del Penedès",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q9054409"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q119153813",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Pasajes, Guipúzcoa",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "80.7 x 101",
+      "lender": "Walker Art Gallery; Galeria d'Art Walker",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q119153813",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": "painting by Eliseo Meifrén y Roig (1859–1940), Walker Art Gallery",
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Walker Art Gallery",
+          "start": "1908",
+          "end": null,
+          "wikidata_id": "Q1536471"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "description": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q11918721",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El port de Barcelona",
+      "title_alt": [],
+      "year": "1887",
+      "date": {
+        "earliest": "1887",
+        "latest": "1887",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu Marítim de Barcelona; Maritime Museum of Barcelona; Museo Marítimo de Barcelona",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q11918721",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Maritime Museum of Barcelona",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1286354"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": {
+        "text": "El port de Barcelona és un quadre pintat per Eliseu Meifrèn. Pintada el 1887, es tracta d'una pintura a l'oli sobre tela de gran format, unes mides gens habituals en relació als formats que habitualment feia servir l'artista. L'obra és propietat de l'Autoritat Portuària de Barcelona i actualment (2011) es troba en procés de restauració al Centre de Restauració de Béns Mobles de Catalunya, a Valldoreix.",
+        "url": "https://ca.wikipedia.org/wiki/El_port_de_Barcelona",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Wikipedia (ca), 'El port de Barcelona'"
+      },
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "wikipedia": {
+          "source": "web",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q137829806",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Campanario Cartuja Valldemosa. Mallorca",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q137829806",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Campanar_cartoxa_Valldemosa.jpg",
+          "kind": "commons",
+          "width_px": 663,
+          "height_px": 800,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Campanar_cartoxa_Valldemosa.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es/2009/07/eliseo-meifren-i-roig.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19162719",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisatge amb tolls",
+      "title_alt": [],
+      "year": "1884",
+      "date": {
+        "earliest": "1884",
+        "latest": "1884",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19162719",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q21789778",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El Marne",
+      "title_alt": [
+        "The Marne"
+      ],
+      "year": "1932",
+      "date": {
+        "earliest": "1932",
+        "latest": "1932",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "60.5 x 80.5",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q21789778",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/132_El_Marne%2C_d%27Eliseu_Meifr%C3%A8n.jpg",
+          "kind": "commons",
+          "width_px": 2272,
+          "height_px": 1704,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:132_El_Marne,_d%27Eliseu_Meifr%C3%A8n.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Own work , Enfo , 2012-07-30 11:59:20"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/El_Marne%2C_%27Eliseo_Meifr%C3%A9n_y_Roig._MNAC.jpg",
+          "kind": "commons",
+          "width_px": 1590,
+          "height_px": 1300,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:El_Marne,_%27Eliseo_Meifr%C3%A9n_y_Roig._MNAC.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Enfo",
+          "credit": "Own work"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/marne/eliseu-meifren/011442-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": {
+        "text": "El Marne és un quadre d'Eliseu Meifrèn i Roig dipositat al Museu Nacional d'Art de Catalunya (Barcelona), el qual fou pintat pels volts de 1932.",
+        "url": "https://ca.wikipedia.org/wiki/El_Marne",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Wikipedia (ca), 'El Marne'"
+      },
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "wikipedia": {
+          "source": "web",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23932112",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Plaça de Catalunya",
+      "title_alt": [
+        "Plaza de Cataluña"
+      ],
+      "year": "1930",
+      "date": {
+        "earliest": "1930",
+        "latest": "1930",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "60 x 73",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23932112",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/placa-de-catalunya/eliseu-meifren/049488-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23932114",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Santillana",
+      "title_alt": [],
+      "year": "1928",
+      "date": {
+        "earliest": "1928",
+        "latest": "1928",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "80 x 100",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23932114",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/santillana/eliseu-meifren/011025-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23932137",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Contrallum",
+      "title_alt": [
+        "Contraluz",
+        "Backlight"
+      ],
+      "year": "c. 1921",
+      "date": {
+        "earliest": "1921",
+        "latest": "1921",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "80 x 85",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23932137",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pisatge_a_contrallum.jpg",
+          "kind": "commons",
+          "width_px": 800,
+          "height_px": 761,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Pisatge_a_contrallum.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://pensaipinta.blogspot.com.es"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/backlight/eliseu-meifren/010826-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23932138",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Ruïnes de Santa Maria (Besalú)",
+      "title_alt": [
+        "Ruinas de Santa Maria (Besalú)",
+        "Ruins of Santa Maria (Besalú)"
+      ],
+      "year": "c. 1919",
+      "date": {
+        "earliest": "1919",
+        "latest": "1919",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "103 x 147",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23932138",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/ruins-santa-maria-besalu/eliseu-meifren/010824-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23955337",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisatge",
+      "title_alt": [],
+      "year": "c. 1895",
+      "date": {
+        "earliest": "1895",
+        "latest": "1895",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "38.5 x 23",
+      "lender": "Museu d'Art de Sabadell; Sabadell Art Museum; Museo de Arte de Sabadell",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23955337",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Sabadell Art Museum",
+          "start": "1949",
+          "end": null,
+          "wikidata_id": "Q4886818"
+        },
+        {
+          "kind": "collection",
+          "label": "Sabadell Art Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q4886818"
+        },
+        {
+          "kind": "exhibition",
+          "label": "L'altra col·lecció del Museu d'Art de Sabadell",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q23711752"
+        },
+        {
+          "kind": "exhibition",
+          "label": "Maria Cladellas legacy exhibition",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q23712116"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "canvas",
+        "paint"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23955390",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisatge de Palautordera",
+      "title_alt": [],
+      "year": "c. 1909",
+      "date": {
+        "earliest": "1909",
+        "latest": "1909",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "55 x 66",
+      "lender": "Museu d'Art de Sabadell; Sabadell Art Museum; Museo de Arte de Sabadell",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23955390",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Sabadell Art Museum",
+          "start": "1943",
+          "end": null,
+          "wikidata_id": "Q4886818"
+        },
+        {
+          "kind": "collection",
+          "label": "Sabadell Art Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q4886818"
+        },
+        {
+          "kind": "exhibition",
+          "label": "Maria Cladellas legacy exhibition",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q23712116"
+        },
+        {
+          "kind": "exhibition",
+          "label": "La finestra oberta. Paisatgisme català 1860-1936",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q23012076"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "wood",
+        "paint"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q24194563",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisatge",
+      "title_alt": [],
+      "year": "1880",
+      "date": {
+        "earliest": "1880",
+        "latest": "1880",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "69.5 x 97.5",
+      "lender": "Museu Pau Casals; Pau Casals Museum; Museo Pau Casals",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q24194563",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "tree"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Pau Casals Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q11938061"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q24194582",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El Marne",
+      "title_alt": [
+        "Рiчка Марна"
+      ],
+      "year": "1932",
+      "date": {
+        "earliest": "1932",
+        "latest": "1932",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "82.5 x 135",
+      "lender": "Museu Pau Casals; Pau Casals Museum; Museo Pau Casals",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q24194582",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/El_Marne_by_Eliseu_Meifren040.jpg",
+          "kind": "commons",
+          "width_px": 540,
+          "height_px": 324,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:El_Marne_by_Eliseu_Meifren040.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "http://eliseomeifren.blogspot.com/2011/08/listado-de-museo-con-obras-de-meifren.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "river"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Pau Casals Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q11938061"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:18+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27037416",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Cadaqués (nocturn)",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu del Modernisme Català",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27037416",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "Cadaqués"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu del Modernisme Català",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q15735772"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27505796",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Gent de mar",
+      "title_alt": [],
+      "year": "1893–1894",
+      "date": {
+        "earliest": "1893",
+        "latest": "1894",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "152 x 200",
+      "lender": "Museo Nacional de Arte de Cataluña; Museu Nacional d'Art de Catalunya",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27505796",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": "1894",
+          "end": null,
+          "wikidata_id": "Q861252"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27509957",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Jesús caminant sobre les aigües",
+      "title_alt": [],
+      "year": "1888",
+      "date": {
+        "earliest": "1888",
+        "latest": "1888",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "203 x 452",
+      "lender": "Museo Nacional de Arte de Cataluña; Museu Nacional d'Art de Catalunya",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27509957",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": "1888",
+          "end": null,
+          "wikidata_id": "Q861252"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27509960",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Setembre (Museu Nacional d'Art de Catalunya, inv 008181-000)",
+      "title_alt": [],
+      "year": "1896",
+      "date": {
+        "earliest": "1896",
+        "latest": "1896",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "293 x 390",
+      "lender": "Museo Nacional de Arte de Cataluña; Museu Nacional d'Art de Catalunya",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27509960",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": "1906",
+          "end": null,
+          "wikidata_id": "Q861252"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27781248",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Plaza de París",
+      "title_alt": [
+        "A Square in Paris",
+        "Plaza de Paris"
+      ],
+      "year": "1887",
+      "date": {
+        "earliest": "1887",
+        "latest": "1887",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "68.5 x 109.5",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27781248",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Plaza_de_Par%C3%ADs%2C_por_Eliseo_Meifr%C3%A9n.jpg",
+          "kind": "commons",
+          "width_px": 2952,
+          "height_px": 1842,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Par%C3%ADs,_por_Eliseo_Meifr%C3%A9n.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "Galería online , Museo del Prado."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Plaza_de_Par%C3%ADs.jpg",
+          "kind": "commons",
+          "width_px": 1920,
+          "height_px": 1202,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Par%C3%ADs.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Eliseo Meifrén Roig",
+          "credit": "https://www.museodelprado.es/coleccion/obra-de-arte/plaza-de-paris/1b7e3653-831c-436c-bcad-359582a936d1"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Plaza de París.jpg': Plaza de París, 1887. Óleo sobre lienzo, 68,5 x 109,5 cm. Madrid, Museo Nacional del Prado"
+      ],
+      "excluded": null,
+      "merged_from": [
+        "commons-165923619"
+      ],
+      "suggestion": null,
+      "description": "Plaza de París, 1887. Óleo sobre lienzo, 68,5 x 109,5 cm. Madrid, Museo Nacional del Prado",
+      "subjects": [
+        "bottle",
+        "table"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-29T18:08:46+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27952738",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Silencio",
+      "title_alt": [
+        "Silence"
+      ],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "131 x 180",
+      "lender": "Museo Nacional de Bellas Artes; Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27952738",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Silencio_-_Eliseo_Meifr%C3%A9n_Roig.jpg",
+          "kind": "commons",
+          "width_px": 3603,
+          "height_px": 2603,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Silencio_-_Eliseo_Meifr%C3%A9n_Roig.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Eliseo Meifrén y Roig",
+          "credit": "MNBA logo This file, part of the Collection of the Fine Arts Museum, was provided to Wikimedia Commons thanks to an agreement between the Museo Nacional de Bellas Artes and Wikimedia Argentina ."
+        }
+      ],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/2506",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59828855",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Vista sobre el Sena",
+      "title_alt": [],
+      "year": "c. 1890",
+      "date": {
+        "earliest": "1890",
+        "latest": "1890",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "50 x 96",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59828855",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "water transport"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": "2008",
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59843879",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina",
+      "title_alt": [],
+      "year": "1935–1940",
+      "date": {
+        "earliest": "1935",
+        "latest": "1940",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "60 x 80",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59843879",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "sailboat"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59844181",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Marina con una boya",
+      "title_alt": [],
+      "year": "c. 1925",
+      "date": {
+        "earliest": "1925",
+        "latest": "1925",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "46 x 63",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59844181",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59844186",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Paisaje",
+      "title_alt": [],
+      "year": "c. 1930",
+      "date": {
+        "earliest": "1930",
+        "latest": "1930",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "54 x 46",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59844186",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59857241",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Mallorca",
+      "title_alt": [],
+      "year": "c. 1908",
+      "date": {
+        "earliest": "1908",
+        "latest": "1908",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "201 x 506",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59857241",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59858478",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "El único naranjo (Aranjuez)",
+      "title_alt": [],
+      "year": "c. 1920",
+      "date": {
+        "earliest": "1920",
+        "latest": "1920",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "83 x 88",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59858478",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "garden",
+        "sculpture"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59859321",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Lago de Como",
+      "title_alt": [],
+      "year": "c. 1895",
+      "date": {
+        "earliest": "1895",
+        "latest": "1895",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "128 x 201",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59859321",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "boat"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59913467",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Epílogo",
+      "title_alt": [],
+      "year": "1888",
+      "date": {
+        "earliest": "1888",
+        "latest": "1888",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "106 x 275",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59913467",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q59920547",
+      "artist": "Eliseu Meifrèn",
+      "title_de": null,
+      "title_original": "Oraciones (Pontevedra)",
+      "title_alt": [],
+      "year": "c. 1905",
+      "date": {
+        "earliest": "1905",
+        "latest": "1905",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "130 x 150",
+      "lender": "Museu del Prado; Museo del Prado",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q59920547",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo del Prado",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q160112"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:36+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T14:01:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:40+00:00"
+        }
+      }
+    }
+  ]
+}

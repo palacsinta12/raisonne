@@ -1,0 +1,135 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01DspwufADBKNPHuVnGFZ6tp. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21965356",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Luis_Morote-_027828-D_006654.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] A single charcoal portrait drawing by Ramon Casas, held at MNAC (inventory 027828-D), with no candidates to match against. Title and holder come from the file name and description; no date or medium is stated.",
+        "set": {
+          "title_original": "Luis Morote",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965358",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manolo_Hugu%C3%A9-_027274-D_006426.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574376",
+        "reason": "[AI triage, high confidence] The images show the identical full-length charcoal portrait of Manolo Hugué with the same signature placement. The file name also names Manolo Hugué at MNAC, matching the candidate."
+      }
+    },
+    {
+      "target": "commons-21965331",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Josep_Masriera-_027318-D_006477.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536293",
+        "reason": "[AI triage, high confidence] The record's image is identical to the candidate's: the same standing charcoal portrait of Josep Masriera, with the same signature placement and paper stains. Both are by Ramon Casas and held at MNAC."
+      }
+    },
+    {
+      "target": "commons-21965333",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Josep_Mir%C3%B3-_027572-D_006559.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a charcoal and pastel portrait drawing of Josep Miró by Casas, held at MNAC. Neither candidate matches it, since both are oil paintings of Casas and Romeu, on a tandem and in a car.",
+        "set": {
+          "title_original": "Josep Miró",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965335",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Josep_Montserrat-_027281-D_006436.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536417",
+        "reason": "[AI triage, high confidence] The images show the same drawing of Josep Montserrat, with an identical pose, signature and 'Donatiu de l'autor' label. The file name also cites MNAC and Montserrat, matching the candidate."
+      }
+    },
+    {
+      "target": "commons-21965364",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Miquel_dels_Sants_Oliver-_027605-D_006595.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536383",
+        "reason": "[AI triage, high confidence] The images are identical: same charcoal portrait of Miquel dels Sants Oliver with the same foxing stains, '09' signature and 'Donatiu de l'autor' label. The file name likewise names the sitter and MNAC."
+      }
+    },
+    {
+      "target": "commons-21965337",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jos%C3%A9_Le%C3%B3n_Pagano-_027567-D_006553.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525419",
+        "reason": "[AI triage, high confidence] The file name names José León Pagano at MNAC, and the image shows the same full-length charcoal portrait with the same pose and signature placement as candidate wd-Q27525419. The two images differ only in crop."
+      }
+    },
+    {
+      "target": "commons-21965363",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Miquel_Llobet-_027615-D_006604.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536546",
+        "reason": "[AI triage, high confidence] The record is another photo of the same charcoal portrait of Miquel Llobet by Casas at MNAC. The images are identical, including the signature and the inventory number 27615."
+      }
+    },
+    {
+      "target": "commons-21965361",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Melcior_de_Palau-_027606-D_006596.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536388",
+        "reason": "[AI triage, high confidence] The image is identical to the candidate (same pose, strokes and signature placement), and the file name names Melcior de Palau at MNAC, matching the candidate's portrait of Melcior de Palau."
+      }
+    },
+    {
+      "target": "commons-21965347",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Juli_Marial-_027592-D_006580.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] Signed charcoal-style portrait drawing by Ramon Casas of Juli Marial held at MNAC; there are no candidates to match. The medium is not stated in the record, so it is left null.",
+        "set": {
+          "title_original": "Juli Marial",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965352",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Llu%C3%ADs_Millet-_027618-D_006607.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538585",
+        "reason": "[AI triage, high confidence] Both images show the identical charcoal portrait of Lluís Millet with the same signature and inventory number 27618. The file name also gives the MNAC number 027618-D, so this is another photo of the candidate drawing."
+      }
+    }
+  ]
+}

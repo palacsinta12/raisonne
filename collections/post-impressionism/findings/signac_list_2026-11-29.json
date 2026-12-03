@@ -1,0 +1,2812 @@
+{
+ "_note": "Signac records from the English Wikipedia list of paintings (Cachin 2000 numbers), triaged by Claude in the session on 2026-11-29. Source llm.",
+ "findings": [
+  {
+   "target": "wplist-paul-signac-fc-111",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q13463162",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 111) is Wikidata Q13463162, which had no catalogue number: same title or its translation, holder and year ('Les modistes, rue du Caire (apprêteuse et garnisseuse, modes)', Foundation E. G. Bührle, 1885; Wikidata: 'Deux stylistes Rue du Caire', Kunsthaus Zürich, 1885). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-116",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q91135889",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 116) is Wikidata Q91135889, which had no catalogue number: same title or its translation, holder and year ('Bois-Colombes; The Railway Junction', Leeds Art Gallery, 1886; Wikidata: 'The Railway Junction near Bois-Colombes', Leeds Art Gallery, 1886). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-141",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q108479221",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 141) is Wikidata Q108479221, which had no catalogue number: same title or its translation, holder and year ('Asnières, un clipper', Museum Barberini, Potsdam, 1887; Wikidata: 'Clipper', Impressionism: The Hasso Plattner Collection, 1887). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-147",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q18667331",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 147) is Wikidata Q18667331, which had no catalogue number: same title or its translation, holder and year ('Comblat-le-Château. Le Pré', Dallas Museum of Art, 1887; Wikidata: 'Comblat-le-Château, the Meadow, Opus 161', Dallas Museum of Art, 1887). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-149",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q110552013",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 149) is Wikidata Q110552013, which had no catalogue number: same title or its translation, holder and year ('Comblat-le-Château. La vallée', no holder given, 1887; Wikidata: 'Comblat-le-Château.  La Vallée', no holder, 1887). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-209",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q94016666",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 209) is Wikidata Q94016666, which had no catalogue number: same title or its translation, holder and year ('Herblay. Brouillard', no holder given, 1890; Wikidata: 'Herblay. Brouillard', Musée d'Art et d'Histoire Pissarro - Pontoise, 1890). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-229",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q108479224",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 229) is Wikidata Q108479224, which had no catalogue number: same title or its translation, holder and year ('Saint-Tropez. Le port au soleil couchant', Museum Barberini, Potsdam, 1892; Wikidata: 'Saint-Tropez, the Port at Sunset, Opus 236', Impressionism: The Hasso Plattner Collection, 1892). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-240",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q28042420",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 240) is Wikidata Q28042420, which had no catalogue number: same title or its translation, holder and year ('Le pin de Bonaventure', Museum of Fine Arts, Houston, 1893; Wikidata: 'The Bonaventure Pine', Museu de Belles Arts de Houston, 1893). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-250",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q17491415",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 250) is Wikidata Q17491415, which had no catalogue number: same title or its translation, holder and year ('Woman with a Parasol', Musée d'Orsay, Paris, 1893; Wikidata: 'Woman with a Parasol', Museo de Orsay, 1893). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-281",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q104696583",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 281) is Wikidata Q104696583, which had no catalogue number: same title or its translation, holder and year ('Saint-Tropez. Fontaine des Lices', Guggenheim Museum Bilbao, 1895; Wikidata: 'Saint-Tropez, fontaine des Lices', Museu Guggenheim, 1895). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-313",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q123956476",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 313) is Wikidata Q123956476, which had no catalogue number: same title or its translation, holder and year ('Saint-Tropez. Les pins parasols des Canoubiers', Musée de l'Annonciade, Saint-Tropez, 1897; Wikidata: 'Saint-Tropez, les pins parasols aux Canoubiers', Annonciade Museum, 1897). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-328",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q130581844",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 328) is Wikidata Q130581844, which had no catalogue number: same title or its translation, holder and year ('Pont de Grenelle', Amos Rex, Helsinki, 1899; Wikidata: 'Seine, Grenelle', Amos Rex, 1899). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-336",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q17492906",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 336) is Wikidata Q17492906, which had no catalogue number: same title or its translation, holder and year ('Le démolisseur', Musée d'Orsay, Paris, 1899; Wikidata: 'The demolisher', Museo de Orsay, 1897/1898). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-373",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q74419183",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 373) is Wikidata Q74419183, which had no catalogue number: same title or its translation, holder and year ('Samois. La berge. Matin', Montreal Museum of Fine Arts, 1901; Wikidata: 'Samois, the riverbank, morning', Museu de Belles Arts de Montreal, 1901). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-410",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q31891458",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 410) is Wikidata Q31891458, which had no catalogue number: same title or its translation, holder and year ('Venise. Voiles dans la brume. Canal de la Giudecca', no holder given, 1904; Wikidata: 'Voiles Dans la Brume. Canal de la Giudecca', no holder, 1904). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-442",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q5826311",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 442) is Wikidata Q5826311, which had no catalogue number: same title or its translation, holder and year ('Sortie du port de Marseille', Hermitage Museum, Saint Petersburg, 1906; Wikidata: 'El puerto de Marsella (1907)', Hermitage Museum, 1907). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-501",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q25301122",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 501) is Wikidata Q25301122, which had no catalogue number: same title or its translation, holder and year ('Antibes. Matin', National Museum, Warsaw, 1914; Wikidata: 'Antibes - Morning', Museu Nacional de Varsòvia, 1914). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-515",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q110420694",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 515) is Wikidata Q110420694, which had no catalogue number: same title or its translation, holder and year ('Antibes. Petit port de Bacon', no holder given, 1917; Wikidata: 'Antibes. Small Port de Bacon', no holder, 1917). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-518",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q139409153",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 518) is Wikidata Q139409153, which had no catalogue number: same title or its translation, holder and year ('Nature morte. Coing et oranges', no holder given, 1918; Wikidata: 'Nature morte. Coing et oranges', no holder, 1918). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-533",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q115125390",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 533) is Wikidata Q115125390, which had no catalogue number: same title or its translation, holder and year ('Antibes. Orage', Albertina, Vienna, 1919; Wikidata: 'Antibes, Thunderstorm', Albertina, 1919). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-563",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q96115273",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 563) is Wikidata Q96115273, which had no catalogue number: same title or its translation, holder and year ('Marseille; The orange boat', Matsuoka Museum of Art, Tokyo, Japan, 1923; Wikidata: 'The orange boat, Marseille', Matsuoka Museum of Art, 1923). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-59",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q94637097",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 59) is Wikidata Q94637097, which had no catalogue number: same title or its translation, holder and year ('Square Saint-Pierre (construction du Sacré-Cœur)', Kunstmuseum Basel, 1884; Wikidata: 'Square Saint-Pierre', Museu d'Art de Basilea, 1884). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-68",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q21712129",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row (Cachin 68) is Wikidata Q21712129, which had no catalogue number: same title or its translation, holder and year ('Port-en-Bessin. La plage', Thyssen-Bornemisza Museum, Madrid, 1884; Wikidata: 'Port-en-Bessin, la playa', Museu Thyssen-Bornemisza, None). Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-377",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q66504210",
+    "reason": "[Claude in-session triage, medium confidence] The Wikipedia list row (Cachin 377) is Wikidata Q66504210, which had no catalogue number: same title and year ('Castellane', 1902; Wikidata: 'Castellane', 1902); the holder is not given on one side, so this rests on title and date. Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-379",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q109277731",
+    "reason": "[Claude in-session triage, medium confidence] The Wikipedia list row (Cachin 379) is Wikidata Q109277731, which had no catalogue number: same title and year ('Sisteron', 1902; Wikidata: 'Sisteron', None); the holder is not given on one side, so this rests on title and date. Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-571",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q124254580",
+    "reason": "[Claude in-session triage, medium confidence] The Wikipedia list row (Cachin 571) is Wikidata Q124254580, which had no catalogue number: same title and year ('Concarneau, Le port', 1925; Wikidata: 'Thonier à Concarneau', 1925); the holder is not given on one side, so this rests on title and date. Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-14",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q108161583",
+    "reason": "[Claude in-session triage, medium confidence] The Wikipedia list row (Cachin 14) is Wikidata Q108161583, which had no catalogue number: same title and year ('Port-en-Bessin; The Outer Harbour', 1882; Wikidata: 'Studie Port-en-Bessin (Studie n°5, l'avant-port)', 1882); the holder is not given on one side, so this rests on title and date. Folded so that it carries the number."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-10",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 10, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-100",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 100, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-101",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 101, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-102",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 102, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-103",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 103, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-106",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 106, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-107",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 107, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-108",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 108, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-109",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 109, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-114",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 114, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-121",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 121, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-122",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 122, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-124",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 124, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-127",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 127, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-131",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 131, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-132",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 132, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-135",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 135, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-138",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 138, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-139",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 139, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-153",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 153, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-154",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 154, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-155",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 155, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-157",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 157, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-158",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 158, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-159",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 159, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-161",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 161, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-162",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 162, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-166",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 166, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-171",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 171, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-177",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 177, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-184",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 184, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-186",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 186, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-187",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 187, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-190",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 190, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-191",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 191, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-196",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 196, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-198",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 198, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-199",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 199, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-20",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 20, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-202b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 202b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-204",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 204, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-206",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 206, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-210",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 210, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-212",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 212, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-213",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 213, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-216a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 216a, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-216b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 216b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-218",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 218, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-219",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 219, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-220",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 220, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-221",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 221, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-222",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 222, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-224b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 224b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-225",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 225, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-226",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 226, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-228",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 228, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-23",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 23, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-232",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 232, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-234",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 234, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-236",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 236, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-237a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 237a, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-237b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 237b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-241",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 241, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-254",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 254, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-255",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 255, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-256",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 256, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-257",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 257, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-258",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 258, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-259",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 259, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-263",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 263, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-264a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 264a, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-266",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 266, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-267",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 267, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-269",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 269, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-27",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 27, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-270",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 270, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-275",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 275, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-287",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 287, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-289",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 289, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-293",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 293, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-294",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 294, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-297",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 297, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-299",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 299, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-3",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 3, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-300",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 300, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-303",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 303, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-31",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 31, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-310",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 310, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-314",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 314, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-316",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 316, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-317",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 317, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-32",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 32, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-320",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 320, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-324",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 324, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-325",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 325, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-326",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 326, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-327",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 327, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-33",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 33, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-332",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 332, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-334",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 334, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-335",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 335, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-343",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 343, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-347",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 347, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-352",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 352, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-355",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 355, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-356",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 356, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-357",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 357, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-358",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 358, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-36",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 36, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-363",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 363, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-364",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 364, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-374",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 374, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-375",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 375, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-376",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 376, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-378",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 378, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-381",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 381, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-382",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 382, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-383",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 383, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-385",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 385, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-386",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 386, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-394",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 394, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-395",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 395, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-396",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 396, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-397",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 397, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-398",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 398, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-399",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 399, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-400",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 400, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-406",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 406, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-407",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 407, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-408",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 408, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-409",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 409, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-412",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 412, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-415",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 415, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-417",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 417, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-418",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 418, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-419",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 419, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-42",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 42, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-422",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 422, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-425",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 425, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-426",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 426, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-427",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 427, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-428",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 428, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-430",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 430, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-433",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 433, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-434",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 434, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-435",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 435, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-441",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 441, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-446",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 446, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-449",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 449, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-450",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 450, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-451",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 451, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-453",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 453, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-454",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 454, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-457",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 457, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-459",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 459, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-460",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 460, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-461",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 461, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-463",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 463, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-465",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 465, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-466",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 466, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-467",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 467, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-469",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 469, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-470",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 470, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-472",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 472, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-476",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 476, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-477",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 477, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-478",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 478, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-479",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 479, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-480",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 480, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-482",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 482, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-483",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 483, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-488",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 488, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-494",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 494, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-495",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 495, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-497",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 497, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-499",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 499, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-5",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 5, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-502",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 502, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-506",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 506, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-507",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 507, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-514",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 514, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-517",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 517, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-519",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 519, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-52",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 52, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-520",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 520, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-521",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 521, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-523",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 523, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-524",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 524, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-525",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 525, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-526",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 526, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-527",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 527, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-528",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 528, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-529",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 529, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-531",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 531, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-534",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 534, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-536",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 536, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-538",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 538, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-539",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 539, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-544",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 544, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-547",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 547, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-548",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 548, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-551",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 551, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-552",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 552, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-553",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 553, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-554",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 554, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-555",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 555, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-557",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 557, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-558",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 558, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-561",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 561, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-567",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 567, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-572",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 572, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-573",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 573, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-574",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 574, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-575",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 575, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-576",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 576, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-577",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 577, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-578",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 578, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-579",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 579, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-583",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 583, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-584",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 584, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-585",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 585, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-586",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 586, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-587",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 587, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-590",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 590, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-591",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 591, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-593",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 593, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-595",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 595, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-6",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 6, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-60",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 60, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-606",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 606, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-608",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 608, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-609",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 609, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-61",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 61, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-611",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 611, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-64",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 64, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-65",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 65, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-66",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 66, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-76",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 76, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-77",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 77, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-80",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 80, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-82a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 82a, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-82b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 82b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-86",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 86, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-87",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 87, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-88a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 88a, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-88b",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 88b, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-9",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 9, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-90",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 90, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-92",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 92, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-94",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 94, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-signac-fc-95",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Signac",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Signac painting listed on Wikipedia as Cachin no. 95, a number no other record holds; no record without a number shares its title, holder and year or its image file."
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "_note": "Monet: the three strong fact checks after the first pipeline run (overnight 2026-12-01), weighed by Claude in-session. All three are date errors in the sources; decisions may only fill empty fields, so the dates are left as found, acknowledged here, and listed in SPEC as Wikidata corrections to propose. Source llm: applied automatically and flagged, never confirmed. The decision on W 575 lives in monet_list_2026-11-30.json (one decision per record).",
+ "findings": [
+  {
+   "target": "wd-Q28777021",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q28777021",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "after_death"
+    ],
+    "reason": "[Claude in-session, high confidence] Water Lilies and Japanese Bridge (Princeton, W 1509). Wikidata's date 2012 cannot be the painting's (Monet died in 1926); probably an acquisition or record date. A Wikidata correction to propose. Corrected 2026-12-01 to 1899: Princeton's catalogue entry (quoted on Commons, File:Water-Lilies-and-Japanese-Bridge-(1897-1899)-Monet.jpg) says Monet began this series of views only in 1899, 'of which this is one', and the file name dates it 1897-1899. Wikidata's 2012 was imported from a Commons file (the Google Art Project scan's date); Commons now shows Wikidata's 2012 back.",
+    "correct": {
+     "year": "1899"
+    }
+   }
+  },
+  {
+   "target": "wd-Q3795194",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3795194",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "after_death"
+    ],
+    "reason": "[Claude in-session, high confidence] Waterloo Bridge, Effect of Fog (Hermitage, W 1580). Wikidata's date 2000 cannot be the painting's; the Wikipedia list dates W 1580 to 1901. A Wikidata correction to propose. Corrected 2026-12-01 to 1899–1903: the Wikipedia list dates W 1580 1901 and the Commons file is named '- 1903'; the Commons page states 'from 1899 until 1903', which covers both.",
+    "correct": {
+     "year": "1899–1903"
+    }
+   }
+  }
+ ]
+}

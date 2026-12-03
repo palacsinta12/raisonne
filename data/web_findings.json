@@ -1,0 +1,1617 @@
+{
+  "_note": "Web search findings (Claude, in-session). Every value was read on the cited page (source: web). Applied with `python -m modernisme apply-findings`; touched records go to needs_review.",
+  "findings": [
+    {
+      "target": "bm-7",
+      "source_url": "https://www.museolazarogaldiano.es/sites/default/files/documentos/folleto_exposicion_nonell.pdf",
+      "checked_at": "2026-11-14",
+      "set": {
+        "title_original": "Busto de gitano"
+      },
+      "links": [
+        {
+          "url": "https://www.museolazarogaldiano.es/sites/default/files/documentos/folleto_exposicion_nonell.pdf",
+          "kind": "exhibition_brochure"
+        }
+      ],
+      "notes": [
+        "Museo Lázaro Galdiano brochure 'Isidre Nonell mirando a Goya' (18 Nov - 18 Jan 2026) lists 'Busto de gitano, 1901, Óleo sobre tela, 73 x 61 cm' from the Colección Casacuberta Marsans: year, size and lender match. No online image found."
+      ]
+    },
+    {
+      "target": "bm-6",
+      "source_url": "https://artsandculture.google.com/incognito/asset/fAEjIUu84xWy4w",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "The Casa Trinxet dining-room decoration was split up: the Museu Abelló holds 'Coves de Mallorca' (1903, 190 x 220 cm, 'found in Joaquim Mir's uncle's dining room'). That is NOT this fragment (159 x 137 cm, El Conventet). The El Conventet fragment was not found online; Wikidata candidate Q27038065 is the Abelló panel, so do not accept it."
+      ]
+    },
+    {
+      "target": "wikidata:Q18719640",
+      "source_url": "https://artsandculture.google.com/incognito/asset/fAEjIUu84xWy4w",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/fAEjIUu84xWy4w",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture: 'Mallorca Caves', Mir Trinxet, 1903, 190 x 220 cm, Fundació Municipal Joan Abelló; no rights statement shown (link only). Likely the same painting as Wikidata Q27038065 (same title, year, museum)."
+      ],
+      "needs_review": true
+    },
+    {
+      "target": "wikidata:Q27038065",
+      "source_url": "https://artsandculture.google.com/incognito/asset/fAEjIUu84xWy4w",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "Probably a duplicate Wikidata item of Q18719640 'Coves de Mallorca' (Museu Abelló, 1903, 190 x 220 cm, has an image). Check and merge on review."
+      ],
+      "needs_review": true
+    },
+    {
+      "target": "wikidata:Q24195279",
+      "source_url": "https://paucasals.org/en/heritageobject/mpc-0394--can-masalleres-mas-de-la-mel-pintura-sobre-tela-mir-trinxet-joaquim-1928",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://paucasals.org/en/heritageobject/mpc-0394--can-masalleres-mas-de-la-mel-pintura-sobre-tela-mir-trinxet-joaquim-1928",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundació Pau Casals record MPC 0394 shows an image marked '© Tots els drets reservats' (all rights reserved): link only. Sizes given: 'amb marc 101.5 x 126.5 x 4.5 cm' and '85 x 110 cm'."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-casas-interior-al-aire-libre",
+        "artist": "Ramon Casas",
+        "title_original": "Interior al aire libre",
+        "year": "1892",
+        "medium": "óleo sobre lienzo",
+        "dimensions_cm": "161 x 121",
+        "lender": "Museo Carmen Thyssen Barcelona",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.vozpopuli.com/altavoz/cultura/el-museo-carmen-thyssen-barcelona-participa-con-tres-obras-en-una-exposicion-sobre-el-modernismo-catalan-en-munich.html",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "Vozpópuli (23 Oct 2026): one of three works the Museo Carmen Thyssen Barcelona lends to the Munich exhibition."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-casas-lobre-retrato-en-el-espejo",
+        "artist": "Ramon Casas",
+        "title_original": "Retrato en el espejo",
+        "year": "1892",
+        "lender": "Museo Carmen Thyssen Barcelona",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.vozpopuli.com/altavoz/cultura/el-museo-carmen-thyssen-barcelona-participa-con-tres-obras-en-una-exposicion-sobre-el-modernismo-catalan-en-munich.html",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "Vozpópuli (23 Oct 2026): lent to the Munich exhibition; 'atribuida a Ramon Casas y Maurice Lobre' (attribution shared, not Casas alone)."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-mir-el-abismo",
+        "artist": "Joaquim Mir",
+        "title_original": "El abismo",
+        "year": "c. 1901-1904",
+        "lender": "Museo Carmen Thyssen Barcelona",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.vozpopuli.com/altavoz/cultura/el-museo-carmen-thyssen-barcelona-participa-con-tres-obras-en-una-exposicion-sobre-el-modernismo-catalan-en-munich.html",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "Vozpópuli (23 Oct 2026): one of three works the Museo Carmen Thyssen Barcelona lends to the Munich exhibition."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-casas-la-sargantain",
+        "artist": "Ramon Casas",
+        "title_original": "La Sargantain",
+        "year": "1907",
+        "lender": "Círculo del Liceo, Barcelona",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.museum-barberini.de/files/Symposium_Barcelona.pdf",
+      "checked_at": "2026-11-14",
+      "notes": [
+        "Only evidence: image caption 'Ramon Casas: La Sargantain, 1907, Círculo del Liceo, Barcelona' on the Museum Barberini (co-organiser) invitation to the exhibition symposium. The page does not say the work is exhibited; confirm before keeping exhibited_in."
+      ]
+    },
+    {
+      "target": "wikidata:Q23933561",
+      "source_url": "https://artsandculture.google.com/asset/the-rector-s-orchard-joaquim-mir/mwFDehb3Cl_ilw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-rector-s-orchard-joaquim-mir/mwFDehb3Cl_ilw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010886-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510826",
+      "source_url": "https://artsandculture.google.com/asset/the-rector-s-orchard-joaquim-mir/mwFDehb3Cl_ilw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-rector-s-orchard-joaquim-mir/mwFDehb3Cl_ilw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010886-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510836",
+      "source_url": "https://artsandculture.google.com/asset/cala-encantada-majorca-joaquim-mir/kwELZTO8B8PZjg",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/cala-encantada-majorca-joaquim-mir/kwELZTO8B8PZjg",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010889-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q23935827",
+      "source_url": "https://artsandculture.google.com/asset/thundery-sky-joaquim-mir/YAExAVY3UnzWEw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/thundery-sky-joaquim-mir/YAExAVY3UnzWEw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010890-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510828",
+      "source_url": "https://artsandculture.google.com/asset/thundery-sky-joaquim-mir/YAExAVY3UnzWEw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/thundery-sky-joaquim-mir/YAExAVY3UnzWEw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010890-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q23935743",
+      "source_url": "https://artsandculture.google.com/asset/the-new-pond-joaquim-mir/gwE3HTsr7u6nlQ",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-new-pond-joaquim-mir/gwE3HTsr7u6nlQ",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 004638-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510814",
+      "source_url": "https://artsandculture.google.com/asset/the-new-pond-joaquim-mir/gwE3HTsr7u6nlQ",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-new-pond-joaquim-mir/gwE3HTsr7u6nlQ",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 004638-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q23500160",
+      "source_url": "https://artsandculture.google.com/asset/the-rock-in-the-pond-joaquim-mir/2AEC8L4lhGcmJw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-rock-in-the-pond-joaquim-mir/2AEC8L4lhGcmJw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010891-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27574015",
+      "source_url": "https://artsandculture.google.com/asset/the-rock-in-the-pond-joaquim-mir/2AEC8L4lhGcmJw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-rock-in-the-pond-joaquim-mir/2AEC8L4lhGcmJw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010891-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q23936397",
+      "source_url": "https://artsandculture.google.com/asset/the-labyrinth-horta-barcelona-joaquim-mir/JAH2WONSJb89pA",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-labyrinth-horta-barcelona-joaquim-mir/JAH2WONSJb89pA",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 004635-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510830",
+      "source_url": "https://artsandculture.google.com/asset/the-labyrinth-horta-barcelona-joaquim-mir/JAH2WONSJb89pA",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-labyrinth-horta-barcelona-joaquim-mir/JAH2WONSJb89pA",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 004635-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q21849446",
+      "source_url": "https://artsandculture.google.com/asset/landscape-joaquim-mir/TgFC3_PofyY0FA",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/landscape-joaquim-mir/TgFC3_PofyY0FA",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 207738-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27514435",
+      "source_url": "https://artsandculture.google.com/asset/landscape-joaquim-mir/TgFC3_PofyY0FA",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/landscape-joaquim-mir/TgFC3_PofyY0FA",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 207738-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27941427",
+      "source_url": "https://artsandculture.google.com/asset/the-jewel-joaquim-mir/JAHZY4Ho6HgITg",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-jewel-joaquim-mir/JAHZY4Ho6HgITg",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010892-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27574017",
+      "source_url": "https://artsandculture.google.com/asset/the-jewel-joaquim-mir/JAHZY4Ho6HgITg",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-jewel-joaquim-mir/JAHZY4Ho6HgITg",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture page (read): MNAC object number 010892-000, same as this item's Wikidata inventory number. No rights statement shown: link only."
+      ]
+    },
+    {
+      "target": "wikidata:Q27038069",
+      "source_url": "https://artsandculture.google.com/asset/interior-of-the-church-saint-vincent-mir-trinxet-joaquim/2gHoNS8bw73JXw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/interior-of-the-church-saint-vincent-mir-trinxet-joaquim/2gHoNS8bw73JXw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Interior of the church Saint Vincent', 1914, 73x 71 cm, Fundació Municipal Joan Abelló. No rights statement."
+      ]
+    },
+    {
+      "target": "wikidata:Q110463563",
+      "source_url": "https://artsandculture.google.com/asset/santa-perp%C3%A8tua-de-mogoda-landscape-mir-trinxet-joaquim/3wHbeiW77uZXWg",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/santa-perp%C3%A8tua-de-mogoda-landscape-mir-trinxet-joaquim/3wHbeiW77uZXWg",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Santa Perpètua de Mogoda landscape', 32x 27 cm, oil on wood, Fundació Municipal Joan Abelló. Match by title only: check."
+      ]
+    },
+    {
+      "target": "wikidata:Q24195288",
+      "source_url": "https://artsandculture.google.com/asset/landscape-calafell-castle-joaquim-mir-trinxet/EQESFO97nLQAqg",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/landscape-calafell-castle-joaquim-mir-trinxet/EQESFO97nLQAqg",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Landscape \"Calafell castle\"', 1928, w111 x h96 cm, Fundació Pau Casals (Wikidata: 96 x 111)."
+      ]
+    },
+    {
+      "target": "wikidata:Q24195279",
+      "source_url": "https://artsandculture.google.com/asset/landscape-can-masalleres-mas-de-la-mel-joaquim-mir-trinxet/kQGkRU4QNd3z9Q",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/landscape-can-masalleres-mas-de-la-mel-joaquim-mir-trinxet/kQGkRU4QNd3z9Q",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Landscape \"Can Masalleres - Mas de la Mel\"', 1928, w85 x h110 cm, Fundació Pau Casals."
+      ]
+    },
+    {
+      "target": "wikidata:Q19160622",
+      "source_url": "https://artsandculture.google.com/asset/the-comparses-of-vilanova-joaquim-mir-i-trinxet/zgFZEURCpu7I8A",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/the-comparses-of-vilanova-joaquim-mir-i-trinxet/zgFZEURCpu7I8A",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'The Comparses of Vilanova', ca. 1938, Biblioteca Museu Víctor Balaguer, BMVB-206."
+      ]
+    },
+    {
+      "target": "commons-198715500",
+      "source_url": "https://artsandculture.google.com/asset/untitled-drawing-of-a-man-joaquim-mir-trinxet/4QF_zUxexYNuDA",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/untitled-drawing-of-a-man-joaquim-mir-trinxet/4QF_zUxexYNuDA",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Untitled. Drawing of a man', 1899, 31 x 46 cm, Museu d'Art Jaume Morera, Lleida; 'All rights reserved'. Same museum as this Commons photo: likely the same drawing."
+      ]
+    },
+    {
+      "target": "commons-12088502",
+      "source_url": "https://artsandculture.google.com/asset/spring/CwEdTbiRfk1hJw",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://artsandculture.google.com/asset/spring/CwEdTbiRfk1hJw",
+          "kind": "google_arts_culture"
+        }
+      ],
+      "notes": [
+        "Google Arts & Culture (read): 'Spring', 1910, 1440 x 1380 mm, oil on hessian, Fundación Banco Santander. Possibly the same work as this 'Primavera' (1910): check."
+      ]
+    },
+    {
+      "target": "wikidata:Q23931964",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/small-pink-courtyard/joaquim-mir/038157-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 038157-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q23936218",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/parish-church-maspujols/joaquim-mir/004631-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 004631-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510811",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/parish-church-maspujols/joaquim-mir/004631-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 004631-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q23931965",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/around-olot/joaquim-mir/004637-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 004637-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q27510812",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/around-olot/joaquim-mir/004637-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 004637-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q21849446",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/landscape/joaquim-mir/207738-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 207738-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q27514435",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/print/colleccio/landscape/joaquim-mir/207738-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC collection page with object number 207738-000 (= Wikidata inventory number). Seen in web search results; not opened, because the MNAC site blocks automated access."
+      ]
+    },
+    {
+      "target": "wikidata:Q24195302",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://paucasals.org/en/heritageobject/mpc-0467--placa-pau-casals-pintura-sobre-tela-mir-trinxet-joaquim-1936",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundació Pau Casals record MPC 0467 'Plaça Pau Casals', 1936 (seen in search results)."
+      ]
+    },
+    {
+      "target": "wikidata:Q24195288",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://paucasals.org/en/heritageobject/mpc-0393--calafell-pintura-sobre-tela-mir-trinxet-joaquim-1928",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundació Pau Casals record MPC 0393 'Calafell', 1928 (seen in search results)."
+      ]
+    },
+    {
+      "target": "commons-176589439",
+      "source_url": "web search results, 2026-11-14",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://paucasals.org/en/heritageobject/mpc-0392--corral-del-carro-pintura-sobre-tela-mir-trinxet-joaquim-1928",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundació Pau Casals record MPC 0392 'Corral del carro', 1928 (seen in search results); this Commons photo's description names the Museu Pau Casals."
+      ]
+    },
+    {
+      "target": "bm-1",
+      "source_url": "https://www.museunacional.cat/en/colleccio/woman-granada/hermen-anglada-camarasa/156066-000",
+      "checked_at": "2026-11-14",
+      "set": {
+        "title_original": "Granadina",
+        "copyright_note": "© Hermen Anglada Camarasa. VEGAP. Barcelona. any en curs"
+      },
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/woman-granada/hermen-anglada-camarasa/156066-000",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "MNAC page: 'Woman from Granada' (ca/es 'Granadina'), c. 1914, oil on canvas, 195.5 x 125.5 cm, inv. 156066-000, long-term loan from the Diputació de Barcelona: year, size and lender match. Wikidata Q21789797 (same inventory number) is the match; pick it in review. The page offers a 'gigaphoto' zoom view; artist under copyright, so link only."
+      ],
+      "source": "museum"
+    },
+    {
+      "target": "bm-2",
+      "source_url": "https://www.museoreinasofia.es/en/collections/artwork/buste-de-jeune-femme-head-young-woman",
+      "checked_at": "2026-11-14",
+      "set": {
+        "title_original": "Buste de jeune femme"
+      },
+      "links": [
+        {
+          "url": "https://www.museoreinasofia.es/en/collections/artwork/buste-de-jeune-femme-head-young-woman",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Reina Sofía page: 'Buste de jeune femme (Head of a Young Woman)', 1906 (Fall), oil on canvas, 54 x 42 cm, reg. DE02357: year, size and lender match. Wikidata Q22329824 (same registration number) is the match; pick it in review. The page shows an image but gives no image-specific rights statement and no zoom or download; link only."
+      ],
+      "source": "museum"
+    },
+    {
+      "target": "bm-2",
+      "source": "wikidata",
+      "source_url": "https://www.wikidata.org/wiki/Q22329824",
+      "checked_at": "2026-11-14",
+      "set": {
+        "copyright_note": "copyrighted (Wikidata P6216 copyright status)"
+      }
+    },
+    {
+      "target": "bm-3",
+      "source_url": "http://www.museoreinasofia.es/en/collection/artwork/jardi-daranjuez-glorieta-ii-garden-aranjuez-arbor-ii",
+      "checked_at": "2026-11-14",
+      "set": {
+        "title_original": "Jardí d'Aranjuez. Glorieta II"
+      },
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/jardi-daranjuez-glorieta-ii-garden-aranjuez-arbor-ii",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Reina Sofía page: 'Jardí d'Aranjuez. Glorieta II (The Garden at Aranjuez. Arbor II)', 1907, oil on canvas, 105 x 134,5 cm, reg. AS12046: year, size and lender match. Wikidata Q27667842 (same registration number) is the match; pick it in review. Its Commons image is a 1280 px gallery photo (basic tier); the page has no zoom or download."
+      ],
+      "source": "museum"
+    },
+    {
+      "target": "bm-6",
+      "source_url": "https://artsandculture.google.com/incognito/asset/fAEjIUu84xWy4w",
+      "checked_at": "2026-11-14",
+      "set": {
+        "image_note": "no high-res source known"
+      }
+    },
+    {
+      "target": "bm-7",
+      "source_url": "https://www.wikidata.org/wiki/Q27510852",
+      "checked_at": "2026-11-14",
+      "set": {
+        "image_note": "no high-res source known"
+      },
+      "notes": [
+        "Wikidata candidate Q27510852 'Bust de gitana' is a different work (MNAC, inv. 004640-000, 1905, a woman); do not accept it. The exhibited 'Busto de gitano' (1901) is in the private Colección Casacuberta Marsans with no online image found."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-casas-manola-anis-del-mono-1",
+        "artist": "Ramon Casas",
+        "title_alt": [
+          "Las Manolas de Anís del Mono"
+        ],
+        "lender": "Fundación Osborne",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.fundacionosborne.org/es/node/1048",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.fundacionosborne.org/es/node/1048",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundación Osborne press release (19 Oct 2026): lends 'dos carteles de gran formato' by Ramón Casas, popularly known as 'Las Manolas de Anís del Mono', 'dos de los tres originales presentados por Ramón Casas al primer concurso nacional de cartelería publicitaria' of the anise brand (1898); one is the winning design. Individual titles, dates, media and sizes are not printed; which of the two this record is still needs identifying."
+      ]
+    },
+    {
+      "new": {
+        "id": "web-casas-manola-anis-del-mono-2",
+        "artist": "Ramon Casas",
+        "title_alt": [
+          "Las Manolas de Anís del Mono"
+        ],
+        "lender": "Fundación Osborne",
+        "collections": [
+          "barcelona-moderna",
+          "catalan-modernisme"
+        ],
+        "exhibited_in": "barcelona-moderna"
+      },
+      "source_url": "https://www.fundacionosborne.org/es/node/1048",
+      "checked_at": "2026-11-14",
+      "links": [
+        {
+          "url": "https://www.fundacionosborne.org/es/node/1048",
+          "kind": "lender_page"
+        }
+      ],
+      "notes": [
+        "Fundación Osborne press release (19 Oct 2026): lends 'dos carteles de gran formato' by Ramón Casas, popularly known as 'Las Manolas de Anís del Mono', 'dos de los tres originales presentados por Ramón Casas al primer concurso nacional de cartelería publicitaria' of the anise brand (1898); one is the winning design. Individual titles, dates, media and sizes are not printed; which of the two this record is still needs identifying."
+      ]
+    },
+    {
+      "target": "commons-61105936",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona_MNAC_Mir_and_RigaltThe_Blue_Pool.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27575788",
+        "reason": "'Mir and Rigalt, The Blue Pool', stained glass c. 1911, MNAC = 'Vitrall tríptic: El gorg blau'."
+      }
+    },
+    {
+      "target": "commons-79229717",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Mallorca._Decoraci%C3%B3n_de_la_casa_Trinxet_(Museo_Abell%C3%B3).jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q18719640",
+        "reason": "'Cuevas de Mallorca. Decoración de la casa Trinxet (Museo Abelló)', 1903 = 'Coves de Mallorca', Museu Abelló, 1903."
+      }
+    },
+    {
+      "target": "commons-107558090",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_parr%C3%B2quia_de_Maspujols,_de_Joaquim_Mir_01.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27510811",
+        "reason": "File title 'La parròquia de Maspujols' equals MNAC item 'La parròquia de Maspujols' (1908), which has no image."
+      }
+    },
+    {
+      "target": "commons-107558586",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrat_d%27Hortensi_G%C3%BCell_i_G%C3%BCell.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27074206",
+        "reason": "File 'Retrat d'Hortensi Güell i Güell' is the Reus portrait 'Retrat d'Hortensi Güell' (1895), which has no image."
+      }
+    },
+    {
+      "target": "commons-36862641",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hortensi_G%C3%BCell.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27074206",
+        "reason": "'Retrat d'Hortensi Güell fet per Joaquim Mir': the Reus portrait (1895), which has no image."
+      }
+    },
+    {
+      "target": "commons-149708552",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mir-Rigalt-_El_gorg_blau.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27575788",
+        "reason": "Description: stained-glass triptych 'La poza azul' (1911), Mir with Rigalt, Granell y Cía, MNAC = 'Vitrall tríptic: El gorg blau'."
+      }
+    },
+    {
+      "target": "commons-176589432",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_gorg_de_la_Trona_(Siurana,_el_Priorat)._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27574011",
+        "reason": "'El gorg de la Trona (Siurana, el Priorat)', MNAC: same title and holder (the file dates it 1907-1914, Wikidata 1900)."
+      }
+    },
+    {
+      "target": "commons-176589439",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corral_del_carro._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q24195276",
+        "reason": "'Corral del carro', 1928, Museu Pau Casals = 'Corral de carro', 1928, Museu Pau Casals."
+      }
+    },
+    {
+      "target": "commons-176589441",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paisatge_de_l%27Aleixar._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27047965",
+        "reason": "'Paisatge de l'Aleixar', 1897, Centre de Lectura de Reus = 'Paisatge de l'Aleixar, Hort', 1897, same holder."
+      }
+    },
+    {
+      "target": "commons-176589442",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Font_del_Bolcador._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27047966",
+        "reason": "'La Font del Bolcador', Centre de Lectura de Reus = 'La font de Bolcador (Alforja)', same holder."
+      }
+    },
+    {
+      "target": "commons-182965080",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_cala_sant_vincen%C3%A7,_maiorca_1902,_01_m.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q101244754",
+        "reason": "Montserrat 'cala sant vincenç, maiorca 1902' (photo 1 of 2) = 'La Cala de Sant Vicenç', 1902, Museu de Montserrat."
+      }
+    },
+    {
+      "target": "commons-182965083",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_cala_sant_vincen%C3%A7,_maiorca_1902,_02_m.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q101244754",
+        "reason": "Montserrat 'cala sant vincenç, maiorca 1902' (photo 2 of 2) = 'La Cala de Sant Vicenç', 1902, Museu de Montserrat."
+      }
+    },
+    {
+      "target": "commons-182965105",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_riflessi,_maiorca_1901.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q101244795",
+        "reason": "Montserrat 'riflessi, maiorca 1901' (Italian for 'Reflexes') = 'Reflexes', 1901, Museu de Montserrat."
+      }
+    },
+    {
+      "target": "commons-21385455",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:154_La_cala_encantada_(Mallorca),_de_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27510836",
+        "reason": "'La cala encantada (Mallorca)', photographed in the Palau Nacional (MNAC) = MNAC item of that title."
+      }
+    },
+    {
+      "target": "commons-44356655",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:060_Biblioteca_Museu_V%C3%ADctor_Balaguer,_L%27ermit%C3%A0_de_Sant_Blai_(Joaquim_Mir).jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q19160690",
+        "reason": "'L'ermità de Sant Blai', Biblioteca Museu Víctor Balaguer = 'L'Ermità de Sant Blai. L'Aleixar', same holder (file 1913-1914, Wikidata 1909)."
+      }
+    },
+    {
+      "target": "commons-95898462",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir_-_lhort_del_rector_-_1896.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q23933561",
+        "reason": "'L'Hort del Rector', 1896 = MNAC 'L'hort del rector', 1896."
+      }
+    },
+    {
+      "target": "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H698376_ent0",
+      "source": "llm",
+      "source_url": "https://www.museunacional.cat/en/permalink/H698376",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q27510822",
+        "reason": "Europeana 'Portrait of Mrs. Vicente', 1895, 55 x 43.5 cm, MNAC = MNAC 'Retrat de dona', 1895, 55 x 43.5 cm (the museum's English name blocked the automatic match)."
+      }
+    },
+    {
+      "target": "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H728343_ent0",
+      "source": "llm",
+      "source_url": "https://www.museunacional.cat/en/permalink/H728343",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q21849446",
+        "reason": "Europeana 'Landscape', c. 1900-1903, 49.6 x 64.6 cm, MNAC = 'Paisatge', 1900, 49.6 x 64.6 cm, inv. 207738-000 (Q27514435 is a duplicate item of it)."
+      }
+    },
+    {
+      "target": "commons-12088450",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_-_Laderas_de_Montj%C3%BCic.JPG",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Commons title 'Laderas de Montjüic' (1896); no Wikidata item has it. Possibly the Santander 'Hillsides of Montjuïc' (Q111079456, 1896), whose image differs: compare before accepting.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-12088502",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_-_Primavera.JPG",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Commons title 'Primavera' (1910); no Wikidata item has it; holder unknown.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-12088531",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_-_Aig%C3%BCes_roges.JPG",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Commons title 'Aigües roges' (1921); no Wikidata item has it; holder unknown.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-122371084",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_pastura_-_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Painting reproduced in Il·lustració Catalana no. 311 (16 May 1909); holder unknown.",
+        "set": {
+          "title_original": "La pastura"
+        }
+      }
+    },
+    {
+      "target": "commons-122371085",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_nit_-_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Painting reproduced in Il·lustració Catalana no. 311 (16 May 1909); holder unknown.",
+        "set": {
+          "title_original": "La nit"
+        }
+      }
+    },
+    {
+      "target": "commons-122371086",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cort_estreta_-_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Painting reproduced in Il·lustració Catalana no. 311 (16 May 1909); holder unknown.",
+        "set": {
+          "title_original": "Cort estreta"
+        }
+      }
+    },
+    {
+      "target": "commons-147641179",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:119_Museu_de_Maricel_(Sitges),_sala_11,_Can_Gallecs,_de_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Photographed in the Museu de Maricel (Sitges), room 11; no Wikidata item.",
+        "set": {
+          "title_original": "Can Gallecs",
+          "lender": "Museu de Maricel, Sitges"
+        }
+      }
+    },
+    {
+      "target": "commons-165580484",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_Codonyer._Alforja_(Joaqu%C3%ADn_Mir).jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Description: view of Alforja with a quince tree, Colección Abelló. Wikidata's Abelló items have generic titles, so a duplicate is possible.",
+        "set": {
+          "title_original": "El Codonyer. Alforja",
+          "lender": "Museu Abelló"
+        }
+      }
+    },
+    {
+      "target": "commons-173344905",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paisaje,_Joaqu%C3%ADn_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Description: Museo de Pontevedra, oil on canvas; no Wikidata item.",
+        "set": {
+          "title_original": "Paisaje",
+          "lender": "Museo de Pontevedra",
+          "medium": "óleo sobre lienzo"
+        }
+      }
+    },
+    {
+      "target": "commons-176589434",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lo_Josep_d%27Alforja._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Shown in the Modernisme exhibition at the Castell de Vila-seca; holder not stated.",
+        "set": {
+          "title_original": "Lo Josep d'Alforja"
+        }
+      }
+    },
+    {
+      "target": "commons-176589435",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vista_de_la_catedral_de_Tarragona._Joaquim_Mir_Trinxet.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Castell de Vila-seca exhibition label: 1929, Museu d'Art Modern de la Diputació de Tarragona.",
+        "set": {
+          "title_original": "Vista de la catedral de Tarragona",
+          "year": "1929",
+          "lender": "Museu d'Art Modern de la Diputació de Tarragona"
+        }
+      }
+    },
+    {
+      "target": "commons-182965085",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_campo_di_zucche,_1917.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name; no Wikidata item.",
+        "set": {
+          "title_original": "Campo di zucche",
+          "year": "1917",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965088",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_i_santi_operai,_montserrat_1931.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name.",
+        "set": {
+          "title_original": "I santi operai",
+          "year": "1931",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965094",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_lo_specchio_della_chiesa,_alforja_(tarragona)_1926.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name.",
+        "set": {
+          "title_original": "Lo specchio della chiesa, Alforja",
+          "year": "1926",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965095",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_maspujols,_1910.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the file name.",
+        "set": {
+          "title_original": "Maspujols",
+          "year": "1910",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965099",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_monteserrat,_il_sentiero_della_grotta_santa,_1908-1909.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name.",
+        "set": {
+          "title_original": "Montserrat, il sentiero della grotta santa",
+          "year": "1908-1909",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965100",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_panorama,_anni_1910-1920.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name.",
+        "set": {
+          "title_original": "Panorama",
+          "year": "1910-1920",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965102",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_retro_della_casa,_1909_ca.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo; title as given in the (Italian) file name.",
+        "set": {
+          "title_original": "Retro della casa",
+          "year": "c. 1909",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-198715500",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:117_Museu_Morera_(Lleida),_planta_3,_Sense_t%C3%ADtol_(dibuix_d%27home),_de_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Drawing photographed in the Museu Morera (Lleida), floor 3.",
+        "set": {
+          "title_original": "Sense títol (dibuix d'home)",
+          "lender": "Museu Morera, Lleida",
+          "medium": "dibuix"
+        }
+      }
+    },
+    {
+      "target": "commons-21497325",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parc_del_Laberint_d%27Horta,_Joaquim_Mir_i_Trinxet,_Museu_de_Belles_Arts_de_Val%C3%A8ncia.JPG",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Description: oil on canvas, 60.4 x 73.1 cm, Museu de Belles Arts de València. A different, smaller version than the MNAC 'El laberint' (115.5 x 141.5 cm).",
+        "set": {
+          "title_original": "Parc del Laberint d'Horta",
+          "lender": "Museu de Belles Arts de València",
+          "medium": "oli sobre llenç",
+          "dimensions_cm": "60.4 x 73.1"
+        }
+      }
+    },
+    {
+      "target": "commons-22934208",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquin_Mir_El_Terreno.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "File 'El Terreno' (Palma de Mallorca); low resolution, holder unknown.",
+        "set": {
+          "title_original": "El Terreno"
+        }
+      }
+    },
+    {
+      "target": "commons-22934625",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elcastillodebellver.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Commons title 'El Castillo de Bellver de noche' (1902); holder unknown.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-23045770",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portada_del_n%C3%BAmero_2_de_la_revista_Quatre_Gats.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Cover illustration of the magazine Quatre Gats, no. 2 (1899); a print, not a painting.",
+        "set": {
+          "title_original": "Portada de Quatre Gats, núm. 2",
+          "medium": "il·lustració"
+        }
+      }
+    },
+    {
+      "target": "commons-46130882",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Arbre.png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: charcoal, 24 x 16 cm, inv. 450.",
+        "set": {
+          "title_original": "Arbre",
+          "lender": "Museu Deu",
+          "medium": "carbonet",
+          "dimensions_cm": "24 x 16"
+        }
+      }
+    },
+    {
+      "target": "commons-46130885",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Arbres.png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: pencil, 34 x 24 cm, inv. 453.",
+        "set": {
+          "title_original": "Arbres",
+          "lender": "Museu Deu",
+          "medium": "llapis",
+          "dimensions_cm": "34 x 24"
+        }
+      }
+    },
+    {
+      "target": "commons-46130887",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Paisatge.png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: oil on panel, 28 x 23 cm.",
+        "set": {
+          "title_original": "Paisatge",
+          "lender": "Museu Deu",
+          "medium": "oli sobre fusta",
+          "dimensions_cm": "28 x 23"
+        }
+      }
+    },
+    {
+      "target": "commons-46130888",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Paisatge_(inv_451).png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: 50 x 55 cm, inv. 451.",
+        "set": {
+          "title_original": "Paisatge",
+          "lender": "Museu Deu",
+          "dimensions_cm": "50 x 55"
+        }
+      }
+    },
+    {
+      "target": "commons-46130889",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Pisatge.png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: oil on panel, 20 x 20 cm (file name misspells 'Paisatge').",
+        "set": {
+          "title_original": "Paisatge",
+          "lender": "Museu Deu",
+          "medium": "oli sobre fusta",
+          "dimensions_cm": "20 x 20"
+        }
+      }
+    },
+    {
+      "target": "commons-46130892",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_%E2%80%94_Retrat_de_dona.png",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu Deu: charcoal, 49 x 38 cm, inv. 452.",
+        "set": {
+          "title_original": "Retrat de dona",
+          "lender": "Museu Deu",
+          "medium": "carbonet",
+          "dimensions_cm": "49 x 38"
+        }
+      }
+    },
+    {
+      "target": "commons-68820935",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Allegory_by_Joaquim_Mir_Trinxet,_Spanish,_c._1903,_oil_on_cloth_-_Meadows_Museum_-_Southern_Methodist_University_-_DSC05427.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Photographed in the Meadows Museum (SMU, Dallas): oil on cloth, c. 1903; possibly part of the Casa Trinxet decoration.",
+        "set": {
+          "title_original": "Allegory",
+          "year": "c. 1903",
+          "lender": "Meadows Museum, Southern Methodist University, Dallas",
+          "medium": "oil on cloth"
+        }
+      }
+    },
+    {
+      "target": "commons-9577705",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mir-VistaAleixar-2607sh.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "File 'Vista de l'Aleixar' (1907); holder unknown.",
+        "set": {
+          "title_original": "Vista de l'Aleixar"
+        }
+      }
+    },
+    {
+      "target": "commons-96527123",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portada_revista_hispania_59.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Painting 'Pescadors' reproduced on the cover of Revista Hispania no. 59 (July 1901); holder unknown.",
+        "set": {
+          "title_original": "Pescadors"
+        }
+      }
+    },
+    {
+      "target": "bm-6",
+      "source": "llm",
+      "source_url": "https://artsandculture.google.com/incognito/asset/fAEjIUu84xWy4w",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "No public image or Wikidata item; the only candidate is a different Casa Trinxet panel (see notes).",
+        "set": {}
+      }
+    },
+    {
+      "target": "bm-7",
+      "source": "llm",
+      "source_url": "https://www.museolazarogaldiano.es/sites/default/files/documentos/folleto_exposicion_nonell.pdf",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "No public image or Wikidata item; the only candidate is a different MNAC work (see notes).",
+        "set": {}
+      }
+    },
+    {
+      "target": "wd-Q18719640",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q18719640",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Its Wikidata data matches Google Arts & Culture (1903, 190 x 220 cm, Museu Abelló); Q27038065 is a duplicate item of it.",
+        "set": {}
+      }
+    },
+    {
+      "target": "wd-Q24195279",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q24195279",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Wikidata data agrees with Google Arts & Culture (1928, 85 x 110 cm, Fundació Pau Casals); the lender's image is all rights reserved, so link only.",
+        "set": {}
+      }
+    },
+    {
+      "target": "wd-Q27038069",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q27038069",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Wikidata data agrees with Google Arts & Culture ('Interior of the church Saint Vincent', 1914, Museu Abelló).",
+        "set": {}
+      }
+    },
+    {
+      "target": "wd-Q27510836",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q27510836",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Google Arts & Culture shows MNAC object number 010889-000, the same as Wikidata.",
+        "set": {}
+      }
+    },
+    {
+      "target": "wd-Q27665175",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q27665175",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "The merged Commons file names the same title and museum (Reina Sofía).",
+        "set": {}
+      }
+    },
+    {
+      "target": "web-mir-el-abismo",
+      "source": "llm",
+      "source_url": "https://www.vozpopuli.com/altavoz/cultura/el-museo-carmen-thyssen-barcelona-participa-con-tres-obras-en-una-exposicion-sobre-el-modernismo-catalan-en-munich.html",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Lent by the Museo Carmen Thyssen Barcelona (press report); no Wikidata item found.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-165802170",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona_MNAC_Mir_and_RigaltThe_Blue_Pool_darker.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "Derived file: a darkened copy of 'The Blue Pool' photo made as a background ('Obra derivada ... background')."
+      }
+    },
+    {
+      "target": "wd-Q27038065",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q27038065",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "Duplicate Wikidata item of Q18719640 'Coves de Mallorca' (same holder, title and year; that item has the size and image)."
+      }
+    },
+    {
+      "target": "wd-Q27514435",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q27514435",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "Duplicate Wikidata item of Q21849446 'Paisatge' (same MNAC inventory number 207738-000, same images)."
+      }
+    },
+    {
+      "target": "commons-106329843",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "File 'Puesta de sol' (Mallorca coves series per its description); holder unknown. Kept separate rather than guessing a match.",
+        "set": {
+          "title_original": "Puesta de sol"
+        }
+      }
+    },
+    {
+      "target": "commons-107558089",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paissatge_de_Maspujols,_de_Joaquim_Mir.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "File 'Paissatge de Maspujols'; may be MNAC 'Paisatge (Maspujols. Camp de Tarragona)' (Q27510829, no image): kept separate rather than risk a wrong merge.",
+        "set": {
+          "title_original": "Paisatge de Maspujols"
+        }
+      }
+    },
+    {
+      "target": "commons-12088481",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir_-_L%27arbre_gran.JPG",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "same_as",
+        "wikidata_id": "Q101246683",
+        "reason": "Commons title 'L'arbre gran. Sa Calobra' equals the Wikidata label exactly."
+      }
+    },
+    {
+      "target": "commons-182965089",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_mir,_la_grotta_incantata,_maiorca_1901.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Museu de Montserrat photo 'la grotta incantata, maiorca 1901'; may be 'La cala encantada' (Q21789834, 1903): kept separate rather than risk a wrong merge.",
+        "set": {
+          "title_original": "La grotta incantata, Maiorca",
+          "year": "1901",
+          "lender": "Museu de Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-11345782",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trinxet7.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Photo of a fragment of the Casa Trinxet murals in place (house demolished); which surviving panel it shows is unknown.",
+        "set": {
+          "title_original": "Decoració mural de la Casa Trinxet (fragment)",
+          "year": "c. 1903"
+        }
+      }
+    },
+    {
+      "target": "commons-12522433",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MIR7.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Detail of the Casa Trinxet murals; which panel is unknown.",
+        "set": {
+          "title_original": "Decoració mural de la Casa Trinxet (detall)",
+          "year": "c. 1903"
+        }
+      }
+    },
+    {
+      "target": "commons-12525137",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MIR5.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Detail of the Casa Trinxet murals; which panel is unknown.",
+        "set": {
+          "title_original": "Decoració mural de la Casa Trinxet (detall)",
+          "year": "c. 1903"
+        }
+      }
+    },
+    {
+      "target": "commons-12525151",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MIR2.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Detail of the Casa Trinxet murals; which panel is unknown.",
+        "set": {
+          "title_original": "Decoració mural de la Casa Trinxet (detall)",
+          "year": "c. 1903"
+        }
+      }
+    },
+    {
+      "target": "commons-11215935",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MirTrinxet-BrullVinoyoles-1413.jpg",
+      "checked_at": "2026-11-14",
+      "suggest": {
+        "kind": "keep",
+        "reason": "Mir's portrait of the painter Joan Brull, dedicated and signed 'n'en Brull Quim Mir' (AI triage pilot 2026-11-15; replaces the earlier reading as a photo of Mir)."
+      }
+    }
+  ]
+}

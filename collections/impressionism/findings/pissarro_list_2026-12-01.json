@@ -1,0 +1,436 @@
+{
+ "_note": "Pissarro: triage of the English Wikipedia list rows (List of paintings by Camille Pissarro) whose PDRS numbers no record held, by Claude in the working session (2026-12-01; no paid batches). 37 rows: 7 folded into Wikidata items (6 without a number, by the same image file; PDRS 280 into the VMFA's Quai du Pothuis, which Wikidata numbers 278, medium confidence), 30 kept as their own works. Also two Wikidata duplicate pairs with the same PDRS number folded, and a Strasbourg gallery view removed from a Pissarro and a Monet record. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wplist-camille-pissarro-pdrs-10",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-34",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-62",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-67",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-69",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q128333433",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Farmyard (Cour de ferme)' (PDRS 69) shows the same image file as Wikidata Q128333433, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-70",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q128602454",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Village corner, Women Chatting' (PDRS 70) shows the same image file as Wikidata Q128602454, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-71",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q128334575",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Entering a village' (PDRS 71) shows the same image file as Wikidata Q128334575, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-80",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-84",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-86",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-91",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-100",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-124",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-129",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-134",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q128334812",
+    "reason": "[Claude in-session triage, high confidence] The list row 'A Village through the Trees' (PDRS 134) shows the same image file as Wikidata Q128334812, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-144",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-153",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q127775886",
+    "reason": "[Claude in-session triage, high confidence] The list row 'The Road to Versailles, Louveciennes, after Rain' (PDRS 153) shows the same image file as Wikidata Q127775886, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-159",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-167",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-173",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-181",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-186",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (PDRS 186, All Saints' Church, Beulah Hill, Snow, 46 x 55). Not Wikidata Q21407963 'All Saints' Church, Beulah Hill' (17.5 x 22.5), a much smaller work."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-200",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-207",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (PDRS 207, Louveciennes, 1871, 90 x 116.5). Not Wikidata Q90598714 'Louveciennes' (1870, 45.8 x 55.7, PDRS 164)."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-221",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-226",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-242",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-244",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-253",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-261",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-271",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-280",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q85225164",
+    "reason": "[Claude in-session triage, medium confidence] The list row 'Quay of Pothuis, Pontoise' (PDRS 280, 1872, 45.1 x 55.2, Virginia Museum of Fine Arts) is Wikidata Q85225164 'Le Quai du Pothuis à Pontoise' (1872, 45 x 55.25, VMFA): same title, holder, size and image file. The list numbers it 280, Wikidata 278; which is right is not known from these sources, so the record keeps both (for contributing back). Folded so that the painting has one record."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-698",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-701",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q128335033",
+    "reason": "[Claude in-session triage, high confidence] The list row 'The Farm of Le Friche at Osny' (PDRS 701) shows the same image file as Wikidata Q128335033, which had no PDRS number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-773",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-867",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-camille-pissarro-pdrs-1047",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Camille_Pissarro",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Pissarro & Durand-Ruel Snollaerts number no other record holds; no Wikidata item shows its image file or has its title, year and size: Pissarro's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wd-Q104776324",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q104776324",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q42883067",
+    "reason": "[Claude in-session, high confidence] Q104776324 'Le Grand-Pont, Rouen' and Q42883067 'The Great Bridge, Rouen' are one painting of the Carnegie Museum of Art: same title, year (1896), size (73 x 92 / 74.3 x 92.4) and PDRS 1141. A duplicate pair on Wikidata; folded."
+   }
+  },
+  {
+   "target": "wd-Q121816070",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q121816070",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q21684243",
+    "reason": "[Claude in-session, high confidence] Q121816070 'Semeur et Laboureur' and Q21684243 'The Sower and the Ploughman, Montfoucault' are one painting: same title in French and English, year (1875), size (46 x 56) and PDRS 425. A duplicate pair on Wikidata; folded."
+   }
+  },
+  {
+   "target": "wd-Q19938741",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q19938741",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Musée_d'art_moderne_et_contemporain_de_Strasbourg_06.jpg"
+    ],
+    "factcheck_ok": [
+     "shared_image"
+    ],
+    "reason": "[Claude in-session, high confidence] Pissarro's The Little Factory (Strasbourg). The file Musée_d'art_moderne_et_contemporain_de_Strasbourg_06.jpg is a gallery view of the Strasbourg museum showing two paintings (Monet's and Pissarro's) on one wall; gallery views showing several works are not images of one work, so it is removed. The record's own photos stay."
+   }
+  },
+  {
+   "target": "wd-Q47510174",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q47510174",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Musée_d'art_moderne_et_contemporain_de_Strasbourg_06.jpg"
+    ],
+    "factcheck_ok": [
+     "shared_image"
+    ],
+    "reason": "[Claude in-session, high confidence] Monet's Champ d'avoine aux coquelicots (Strasbourg). The file Musée_d'art_moderne_et_contemporain_de_Strasbourg_06.jpg is a gallery view of the Strasbourg museum showing two paintings (Monet's and Pissarro's) on one wall; gallery views showing several works are not images of one work, so it is removed. The record's own photos stay."
+   }
+  }
+ ]
+}

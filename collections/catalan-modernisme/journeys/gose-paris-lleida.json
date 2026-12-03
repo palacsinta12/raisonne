@@ -1,0 +1,68 @@
+{
+  "id": "gose-paris-lleida",
+  "order": 4,
+  "title": "Xavier Gosé: Belle Époque Paris, seen from Lleida",
+  "subtitle": "An illustrator's short life between Barcelona's magazines and Paris's satirical press",
+  "artist": "Xavier Gosé",
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {
+      "title": "Xavier Gosé (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Xavier_Gosé"
+    }
+  ],
+  "stops": [
+    {
+      "place": "Alcalá de Henares",
+      "years": "1876",
+      "text": "Gosé was born in 1876 in Alcalá de Henares (Wikidata also lists Lleida as his birthplace). His father, an agronomist, died when he was four, and the family returned to Barcelona."
+    },
+    {
+      "place": "Barcelona",
+      "years": "1894–1900",
+      "text": "He enrolled at the Llotja in 1894 and studied with Josep Lluís Pellicer. From 1895 to 1898 he drew for magazines such as L'Esquella de la Torratxa, and in 1899 he showed his drawings at Els Quatre Gats.",
+      "works": {
+        "artists": [
+          "Xavier Gosé"
+        ],
+        "places": [
+          "Barcelona"
+        ]
+      }
+    },
+    {
+      "place": "Paris",
+      "years": "1900–1914",
+      "text": "In 1900 he moved to Paris. He drew caricatures for Le Rire and L'Assiette au Beurre, and for the German magazines Jugend and Simplicissimus: the Belle Époque seen from its cafés and boulevards. {count} works in the catalog.",
+      "works": {
+        "artists": [
+          "Xavier Gosé"
+        ],
+        "places": [
+          "Paris",
+          "Montmartre"
+        ]
+      }
+    },
+    {
+      "place": "Lleida",
+      "years": "1912–1915",
+      "text": "In 1912 he took part in a major exhibition of artists from the province of Lleida. When the First World War reached Paris he returned to Catalonia, and he died of tuberculosis in Lleida in 1915."
+    },
+    {
+      "place": "h-morera",
+      "years": "1915 to today",
+      "text": "That same year his paintings became the first major acquisition of the Museu d'Art Jaume Morera in Lleida. The museum holds {count} of his works in this catalog, most of them drawings known without a public image.",
+      "works": {
+        "artists": [
+          "Xavier Gosé"
+        ],
+        "places": [
+          "h-morera"
+        ],
+        "lens": "held"
+      }
+    }
+  ]
+}

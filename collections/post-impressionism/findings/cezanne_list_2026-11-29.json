@@ -1,0 +1,2407 @@
+{
+ "_note": "Cézanne records from the English Wikipedia list of paintings (Venturi, Rewald and FWN numbers), triaged by Claude in the session on 2026-11-29. Source llm.",
+ "findings": [
+  {
+   "target": "wplist-paul-c-zanne-r-768",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_C%C3%A9zanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q135416634",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row Mont Sainte-Victoire seen from Gardanne (R 768, Yokohama Museum of Art) is Wikidata Q135416634, which had no catalogue number: same title and holder. Folded so that it carries the numbers."
+   }
+  },
+  {
+   "target": "wikidata:Q64406825",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q64406825",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19904864",
+    "reason": "[Claude in-session triage, high confidence] Q64406825 and Q19904864 are both the Metropolitan Museum's Dish of Apples (Still life, bowl with apples), with the same Rewald, FWN and Venturi numbers (R 348, FWN 742, V 207) and size: a duplicate pair on Wikidata, folded into one record."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-fwn-766",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with FWN 766, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-1",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 3, R 1, FWN 560, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-10",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 10, FWN 566-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-103",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 76, R 103, FWN 406, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-104",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 77, R 104, FWN 405, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-105",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 82, R 105, FWN 407, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-11",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 15, R 11, FWN 568-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-112",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 95, R 112, FWN 416, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-114",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 114, R 114, FWN 901, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-116",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 81, R 116, FWN 403, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-117",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 117, FWN 415-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-118",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 78, R 118, FWN 417, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-12",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 8, R 12, FWN 567-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-122",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 122, FWN 591, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-123",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 93, R 123, FWN 593, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-124",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 94, R 124, FWN 592, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-13",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 13, FWN 571-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-130",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 44, R 130, FWN 46, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-131",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 45, R 131, FWN 50, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-135",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 109, R 135, FWN 420, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-14",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 9, R 14, FWN 570-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-141",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 85, R 141, FWN 421, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-148",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 148, FWN 426, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-15",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 10, R 15, FWN 573, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-155",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 87, R 155, FWN 605, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-160",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 160, FWN 904-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-162",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 115, R 162, FWN 604-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-17",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 28, R 17, FWN 2-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-175",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 130, R 175, FWN 427-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-178",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 227, R 178, FWN 430, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-18",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 18, FWN 569-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-181",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1520B, R 181, FWN 617, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-186",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 136, R 186, FWN 65, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-19",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 19, FWN 700, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-195",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 137, R 195, FWN 72-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-196",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 139, R 196, FWN 76, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-207",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 60, R 207, FWN 713-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-209",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 209, FWN 716-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-21",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 21, FWN 701-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-210",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 184, R 210, FWN 717, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-215",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1511, R 215, FWN 61-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-22",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 12, R 22, FWN 702, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-224",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 152, R 224, FWN 84, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-231",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1520A, R 231, FWN 905, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-232",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 232, FWN 629, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-236",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 236, FWN 619-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-238",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 246, R 238, FWN 632, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-239",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 244, R 239, FWN 633, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-241",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 241, FWN 624, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-242",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 279, R 242, FWN 635, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-243",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 243, FWN 623-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-246",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 230, R 246, FWN 625-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-25",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 31, R 25, FWN 4-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-250",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 272, R 250, FWN 908, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-253",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 271, R 253, FWN 911-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-255",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 259, R 255, FWN 912-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-257",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 264, R 257, FWN 917, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-26",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 99, R 26, FWN 575, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-260",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 274, R 260, FWN 925-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-262",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 261, R 262, FWN 929, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-268",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 464, R 268, FWN 90, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-27",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 27, FWN 18-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-272",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 305, R 272, FWN 98, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-276",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 169, R 276, FWN 103, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-277",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 171, R 277, FWN 99, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-285",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 236, R 285, FWN 643-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-289",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 112, R 289, FWN 645-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-290",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 223, R 290, FWN 646, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-298",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 250, R 298, FWN 648-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-301",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 249, R 301, FWN 651, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-304",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 205, R 304, FWN 728, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-306",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 306, FWN 725-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-309",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 285, R 309, FWN 440-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-31",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 31, FWN 7, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-314",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 199, R 314, FWN 731, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-316",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 181, R 316, FWN 733, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-317",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 215, R 317, FWN 734, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-318",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 216, R 318, FWN 735-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-319",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 186, R 319, FWN 736, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-32",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 32, FWN 576-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-329",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 196, R 329, FWN 744, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-33",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 33, FWN 588-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-331",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 194, R 331, FWN 752, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-334",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 191, R 334, FWN 756, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-339",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 203, R 339, FWN 763, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-34",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 34, FWN 8, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-347",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 349, R 347, FWN 753, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-35",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 35, FWN 9, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-351",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 659, R 351, FWN 113, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-352",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 506, R 352, FWN 723, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-353",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 505, R 353, FWN 724, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-357",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 350, R 357, FWN 764, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-358",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 269, R 358, FWN 919-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-36",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 36, FWN 10, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-360",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 381, R 360, FWN 923, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-361",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 267, R 361, FWN 920, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-366",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 382, R 366, FWN 941, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-367",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 257, R 367, FWN 937, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-37",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 37, FWN 11, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-370",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 549, R 370, FWN 914, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-372",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 378, R 372, FWN 654, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-373",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 377, R 373, FWN 655-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-374",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 124, R 374, FWN 652, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-379",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 166, R 379, FWN 115-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-38",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 38, FWN 12, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-381",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 162, R 381, FWN 117, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-382",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 295, R 382, FWN 111, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-388",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 177, R 388, FWN 110, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-39",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 39, FWN 581, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-396",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 427, R 396, FWN 121, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-40",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 40, FWN 582, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-402",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 148, R 402, FWN 137, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-41",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 41, FWN 583, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-410",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 319, R 410, FWN 146, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-411",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 577, R 411, FWN 452, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-422",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 351, R 422, FWN 748, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-433",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 353, R 433, FWN 775, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-44",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 44, FWN 17, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-449",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 390, R 449, FWN 936, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-45",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 30, R 45, FWN 14-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-450",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 263, R 450, FWN 930, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-454",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1517, R 454, FWN 659-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-455",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 379, R 455, FWN 656, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-457",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 537, R 457, FWN 658-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-46",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 46, FWN 15-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-463",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 282, R 463, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-466",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 281, R 466, FWN 457, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-467",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1522, R 467, FWN 459, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-469",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 469, FWN 784, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-470",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 198, R 470, FWN 783, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-476",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 360, R 476, FWN 792, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-481",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 364, R 481, FWN 793, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-488",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 178, R 488, FWN 162, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-489",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 315, R 489, FWN 164, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-49",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 36, R 49, FWN 21, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-492",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 313, R 492, FWN 165, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-493",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 318, R 493, FWN 179, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-494",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 322, R 494, FWN 171-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-497",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 154, R 497, FWN 168, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-503",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 175, R 503, FWN 178, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-506",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 442, R 506, FWN 180, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-51",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 51, FWN 24, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-512",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 453, R 512, FWN 184, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-519",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 405, R 519, FWN 192, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-52",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 33, R 52, FWN 26, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-520",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 296, R 520, FWN 186, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-527",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 298, R 527, FWN 206, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-528",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 469, R 528, FWN 203, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-529",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 529, FWN 298, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-53",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1510, R 53, FWN 20, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-533",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 533, R 533, FWN 467, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-537",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 459, R 537, FWN 221, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-540",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 540, FWN 205, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-542",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 439, R 542, FWN 207, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-544",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1525, R 544, FWN 210, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-55",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 55, FWN 27, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-553",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 543, R 553, FWN 944, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-559",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 559, FWN 803-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-563",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 504, R 563, FWN 801, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-579",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 534, R 579, FWN 470, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-586",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 518, R 586, FWN 477, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-589",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 589, FWN 667, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-59",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 59, FWN 584-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-60",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 60, FWN 30-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-609",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 486, R 609, FWN 229, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-614",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 628, R 614, FWN 246, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-62",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 40, R 62, FWN 32-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-624",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 629, R 624, FWN 250-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-63",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 38, R 63, FWN 33-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-633",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 633, FWN 261-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-638",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 354, R 638, FWN 810, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-64",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 39, R 64, FWN 34-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-643",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 584, R 643, FWN 675, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-646",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 507, R 646, FWN 811, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-647",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 613, R 647, FWN 816-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-648",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 603, R 648, FWN 818, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-65",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 65, FWN 35-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-66",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 46, R 66, FWN 36, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-660",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 513, R 660, FWN 828, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-67",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 67, FWN 37, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-671",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 562, R 671, FWN 498, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-689",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 652, R 689, FWN 267-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-694",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 654, R 694, FWN 272, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-70",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1509, R 70, FWN 391, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-704",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 567, R 704, FWN 501, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-72",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 18, R 72, FWN 390, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-728",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 638, R 728, FWN 287, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-73",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 21, R 73, FWN 392, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-737",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 609, R 737, FWN 845, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-745",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 708, R 745, FWN 677, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-747",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 541, R 747, FWN 948, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-75",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 22, R 75, FWN 395, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-752",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 388, R 752, FWN 951, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-759",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 647, R 759, FWN 289, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-77",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 23, R 77, FWN 397-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-778",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 778, FWN 300, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-779",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 779, FWN 510, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-780",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 780, FWN 513, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-783",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 711, R 783, FWN 688, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-785",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 709, R 785, FWN 690, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-788",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 678, R 788, FWN 512, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-79",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 79, FWN 31, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-798",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 772, R 798, FWN 307, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-8",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 8, FWN 565-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-802",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 596, R 802, FWN 862, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-816",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 752, R 816, FWN 867, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-819",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1526, R 819, FWN 312, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-850",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 685, R 850, FWN 527, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-858",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 723, R 858, FWN 977, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-86",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 86, FWN 39-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-863",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 863, FWN 961, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-865",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 727, R 865, FWN 964, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-866",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 729, R 866, FWN 965, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-868",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 868, FWN 969, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-869",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1523, R 869, FWN 970, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-87",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 116, R 87, FWN 589, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-870",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 870, FWN 967, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-871",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 871, FWN 971, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-872",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 872, FWN 695, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-874",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 874, FWN 975, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-875",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 748, R 875, FWN 868, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-879",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 879, FWN 329, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-88",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1513, R 88, FWN 47, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-886",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 886, FWN 331, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-889",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 789, R 889, FWN 340, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-891",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 756, R 891, FWN 880, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-897",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 710, R 897, FWN 694, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-898",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1611, R 898, FWN 539, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-91",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 91, FWN 45-TA, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-917",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 917, FWN 365, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-918",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 918, FWN 366, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-922",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 1533, R 922, FWN 371, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-923",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 923, FWN 373, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-924",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 924, FWN 372, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-935",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 741, R 935, FWN 885, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-948",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 716, R 948, FWN 544, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-951",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with V 717, R 951, FWN 545, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-c-zanne-r-96",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Cézanne",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Cézanne painting listed on Wikipedia with R 96, FWN 42, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  }
+ ]
+}

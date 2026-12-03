@@ -1,0 +1,397 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_012EJpr1AXcxLhcQWxRxfAj2. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-182965143",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_la_religiosa,_1925_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907070",
+        "reason": "[AI triage, high confidence] The record shows the same nun-in-doorway composition, signature and details as candidate La religiosa (c.1925) at the Museum of Montserrat, here photographed with its frame."
+      }
+    },
+    {
+      "target": "commons-182965145",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_prima_del_bagno,_1892-95.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a single framed painting of a woman undressing before a bath, signed R. Casas. Neither candidate matches it: one is an ink drawing of four men and the other is the tandem painting. The title, date and Montserrat museum come from the file name and description.",
+        "set": {
+          "title_original": "Prima del bagno",
+          "year": "1892-95",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-173255140",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Casas_1866%E2%80%931932_Cyclists%E2%80%99_Rest,_1896.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows cyclists resting under a tree in a landscape, a different composition from the candidate's tandem portrait of Casas and Romeu. Title, year and holder come from the file name and description.",
+        "set": {
+          "title_original": "Cyclists’ Rest",
+          "year": "1896",
+          "lender": "Colección Fundación Fran Daurel"
+        }
+      }
+    },
+    {
+      "target": "commons-176588716",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrat_de_Josep_Yxart._Santiago_Rusi%C3%B1ol_Prats.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a single portrait of Josep Yxart by Rusiñol, held by the Museu d'Història de Tarragona and shown at an exhibition. None of the candidates depicts this sitter; the one candidate image is a different self-portrait.",
+        "set": {
+          "title_original": "Retrat de Josep Yxart",
+          "lender": "Museu d'Història de Tarragona"
+        }
+      }
+    },
+    {
+      "target": "commons-179132035",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1912-02-27,_La_Tribuna,_Retratos,_El_caricaturista_del_esp%C3%ADritu_(cropped).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, medium confidence] The file is marked '(cropped)', so it is a derived copy of another Commons file: a newspaper page from La Tribuna (1912) carrying a printed reproduction of a portrait drawing. It is not an original catalog record of the work."
+      }
+    },
+    {
+      "target": "commons-176587949",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entre_dos_cap%C3%ADtols._Ramon_Casas_Carb%C3%B3.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23936387",
+        "reason": "[AI triage, high confidence] The record is an exhibition photo of the framed painting 'Entre dos capítols' (1890, MNAC). Its composition and signature match the candidate image exactly."
+      }
+    },
+    {
+      "target": "commons-182965130",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_autoritratto,_1900-20_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a painted self-portrait of Ramon Casas, and it matches neither candidate: one is a poster sketch of a woman in a shawl, the other a pen drawing of two men and a cart. The title, date and museum are taken from the file name and its category.",
+        "set": {
+          "title_original": "Autoritratto",
+          "year": "1900-20 ca.",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965131",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_club_delle_regate_di_barcellona,_1892_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907119",
+        "reason": "[AI triage, high confidence] The record is a framed photo of the same Regatta Club of Barcelona composition (c. 1892) at the Museum of Montserrat. It matches candidate wd-Q23907119 in image, title and holder."
+      }
+    },
+    {
+      "target": "commons-164285271",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CASAS_CARB%C3%93,_Ram%C3%B3n._Jochs_Florals_de_Barcelona,_Festes_del_Cinquentenari,_Maio_1908._(49757030287).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, medium confidence] The image is a scan of a printed reproduction of Casas's 1908 Jochs Florals poster, with the lettering digitally altered to read 'CINQVENTENARI' in white. That makes it an edited derivative copy, and it cannot be tied to any specific catalogued impression."
+      }
+    },
+    {
+      "target": "commons-182965140",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_la_parigina,_parigi_1900.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a framed oil-like painting of a seated woman in a red jacket on a turquoise chair, clearly different from the candidate's pastel sketch of a woman in a shawl holding a flower. The file name gives the title and year, and the description gives the Museum of Montserrat as holder.",
+        "set": {
+          "title_original": "La parigina",
+          "year": "1900",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-169731228",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Bohemian,_Poet_of_Monmartre_(Erik_Satie)_by_Ramon_Casas_-_detail.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The file shows a detail of Casas's portrait of Erik Satie, a painting not among the candidates; the only candidate is an unrelated poster sketch of a woman in a shawl. It is kept rather than rejected because nothing shows it is an edited copy of another file, though the 'detail' label suggests a crop.",
+        "set": {
+          "title_original": "The Bohemian, Poet of Montmartre (Erik Satie)"
+        }
+      }
+    },
+    {
+      "target": "commons-185523114",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Font_de_sant_Pasqual,_el_Genov%C3%A9s,_Santiago_Rusi%C3%B1ol,_museu_de_Belles_Arts_de_X%C3%A0tiva.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a photograph of a single framed painting signed S. Rusiñol, and its description gives the title, date, medium and holder. There are no candidates to match it to.",
+        "set": {
+          "title_original": "Font de sant Pasqual, el Genovés",
+          "year": "1920 - 1930",
+          "lender": "Museu de Belles Arts de Xàtiva - Casa de l'Ensenyança",
+          "medium": "oli sobre tela"
+        }
+      }
+    },
+    {
+      "target": "commons-176588707",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soldat._Ramon_Casas_Carb%C3%B3.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a painting of a soldier seen from behind, a single framed work by Casas. None of the candidates, which are portraits, posters or sketches, depicts this subject.",
+        "set": {
+          "title_original": "Soldat",
+          "year": "1895-1896",
+          "lender": "Museu Pau Casals"
+        }
+      }
+    },
+    {
+      "target": "commons-182965136",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_gitana_con_scialle_rosso,_1898_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a framed painting of a woman in a red shawl, signed R. Casas. Neither candidate matches: one is the tandem bicycle painting and the other is an ink drawing of men with a cart.",
+        "set": {
+          "title_original": "Gitana con scialle rosso",
+          "year": "1898 ca.",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-17012904",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elena-salvador05.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a full-length oil portrait of a woman in white signed S. Rusiñol, which matches none of the candidates. Those are two drawings showing different subjects and a Paris view of the Seine.",
+        "set": {
+          "title_original": "Doña Elena Salvador de Riquelme",
+          "year": "1896",
+          "lender": "Institut del Teatro Barcelona",
+          "medium": "oil"
+        }
+      }
+    },
+    {
+      "target": "commons-176587944",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pati_Blau._Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23935139",
+        "reason": "[AI triage, high confidence] The record is a gallery photo, taken at a temporary exhibition, of Pati Blau (1913, MNAC). Its title, year and holder match the candidate, and the image composition is identical."
+      }
+    },
+    {
+      "target": "commons-185057837",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas._Retrat_d_isabel_llorach._Museu_Historia_Catalunya.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A charcoal drawing of Isabel Llorach in knickerbockers and a hat, which differs from the 1901 MNAC oil portrait of her and from the other candidate drawings. The file name names the Museu d'Història de Catalunya as holder and the record gives 1906.",
+        "set": {
+          "title_original": "Retrat d'Isabel Llorach",
+          "year": "1906",
+          "lender": "Museu d'Història de Catalunya"
+        }
+      }
+    },
+    {
+      "target": "commons-186251157",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_caf%C3%A9_des_incoherents,_1889-90_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907333",
+        "reason": "[AI triage, high confidence] The record photographs the framed Café des Incohérents in the Museum of Montserrat. The composition matches the candidate exactly, signature included, and the holder is the same."
+      }
+    },
+    {
+      "target": "commons-176588709",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carles_Mani_i_Pere_Ferran._Santiago_Rusi%C3%B1ol_Prats.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27576637",
+        "reason": "[AI triage, high confidence] The record is an exhibition photo of the same drawing, with matching title, year and MNAC attribution. The composition, the cup, the glass and the signature are identical to the candidate's image."
+      }
+    },
+    {
+      "target": "commons-182965138",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_entrando_sul_palco,_1897.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a full-length painting of a woman in a white dress, signed R. Casas, which matches neither the carriage drawing nor the tandem painting. The file name gives the title and year, and the description places it in the Museum of Montserrat.",
+        "set": {
+          "title_original": "Entrando sul palco",
+          "year": "1897",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-176587955",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carro_amb_vuit_mules_de_tir._Ramon_Casas_Carb%C3%B3.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a single framed painting of a cart pulled by eight mules, photographed in an exhibition. All the candidates are portrait drawings, so none of them matches; the title, year and holder are taken from the file description.",
+        "set": {
+          "title_original": "Carro amb vuit mules de tir",
+          "year": "1889",
+          "lender": "Museu del Cau Ferrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965127",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_autoritratto,_1883_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a signed oil self-portrait of Ramon Casas in a hat, photographed at the Museum of Montserrat. None of the candidates matches it: they are a pastel poster sketch of a woman, an ink drawing of a horse and cart, and an imageless 1898 poster.",
+        "set": {
+          "title_original": "Autoritratto",
+          "year": "1883 ca.",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-16757268",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jose-riquelme-4b.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a standing man in a cape (the actor José Riquelme), while the candidate depicts a woman in white (Maria Riquelme). They are different paintings, possibly companion portraits.",
+        "set": {
+          "title_original": "El actor Don José Riquelme",
+          "year": "1896",
+          "lender": "Institut del Teatro Barcelona",
+          "medium": "oil"
+        }
+      }
+    },
+    {
+      "target": "commons-179131975",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1912-02-27,_La_Tribuna,_Retratos,_El_caricaturista_del_esp%C3%ADritu.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A portrait drawing credited 'Dibujo de Ramon Casas', reproduced in La Tribuna on 27 February 1912; it is a work by the artist and there are no candidates to match. The record does not state the drawing's original holder or medium.",
+        "set": {
+          "title_original": "Retratos. El caricaturista del espíritu",
+          "year": "1912"
+        }
+      }
+    },
+    {
+      "target": "commons-165942353",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1901,_Revista_Gr%C3%A1fica,_J._Luis_Pellicer,_R._Casas_(cropped).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record reproduces a full-length charcoal study of J. Luis Pellicer published in Revista Gráfica in 1901. The candidate wd-Q27546701 is a close-up head portrait of Pellicer in a hat, a different composition, so this is a different work.",
+        "set": {
+          "title_original": "J. Luis Pellicer",
+          "year": "1901",
+          "medium": "charcoal"
+        }
+      }
+    },
+    {
+      "target": "commons-182965133",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_cordovesa,_1900-20_ca.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907057",
+        "reason": "[AI triage, high confidence] The record shows the same painting as the Cordovesa at the Museum of Montserrat, with an identical composition and signature, only photographed with its frame. The title and holder also match."
+      }
+    },
+    {
+      "target": "commons-165942254",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1901,_Revista_Gr%C3%A1fica,_J._Luis_Pellicer,_R._Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a 1901 Revista Gráfica reproduction of a full-length charcoal study of J. Luis Pellicer by Casas. The candidate Pellicer portrait (Q27546701) is a close-up head in a hat, so it is a different composition; no candidate shows this full-length standing figure.",
+        "set": {
+          "title_original": "J. Luis Pellicer",
+          "year": "1901",
+          "medium": "Charcoal"
+        }
+      }
+    },
+    {
+      "target": "commons-176588710",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrat_d%27Enric_Borr%C3%A0s_interpretant_Manelic._Ramon_Casas_Carb%C3%B3.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows a full-length drawing of Borràs in costume as Manelic. The candidate Retrat d'Enric Borràs is a bust portrait in a suit, so it is a different image, and no other candidate matches.",
+        "set": {
+          "title_original": "Retrat d'Enric Borràs interpretant Manelic",
+          "year": "1910",
+          "lender": "Museu del Cau Ferrat"
+        }
+      }
+    },
+    {
+      "target": "commons-182965144",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_casas,_pla%C3%A7a_de_toros,_barcellona_1884,_arena_con_corrida.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907105",
+        "reason": "[AI triage, high confidence] The record image shows the same bullring painting, signed 'R. Casas 84', identical in composition to the candidate, and both are in the Museum of Montserrat; the record is a framed photo of it."
+      }
+    }
+  ]
+}

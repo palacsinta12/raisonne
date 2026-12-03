@@ -1,0 +1,32 @@
+{
+  "id": "van-gogh-north-to-south",
+  "order": 1,
+  "title": "Van Gogh: from the dark north to the light of Provence",
+  "subtitle": "Nuenen's weavers, Montmartre's windmills, Arles's yellow, the asylum garden, the fields of Auvers",
+  "artist": "Vincent van Gogh",
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {"title": "Vincent van Gogh (Wikipedia, en)", "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"}
+  ],
+  "stops": [
+    {"place": "Nuenen", "years": "1883–1885",
+     "text": "In December 1883 Van Gogh went to live with his parents in Nuenen, in North Brabant. Working outside and very quickly, he painted and drew the weavers and their cottages. His early work, mostly still lifes and peasant labourers, shows few signs of the colour to come.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Nuenen"]}},
+    {"place": "Antwerp", "years": "1885–1886",
+     "text": "In Antwerp he became interested in Japanese ukiyo-e woodblock prints and pinned them to the walls of his studio.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Antwerp"]}},
+    {"place": "Paris", "years": "1886–1888",
+     "text": "In March 1886 he moved in with his brother Theo in Montmartre and studied at Fernand Cormon's studio. He painted portraits, still lifes, views of the Moulin de la Galette (where Casas and Rusiñol had lived a few years before) and the banks of the Seine, and his colours grew brighter. He met Émile Bernard and Paul Gauguin.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Paris", "Montmartre", "Asnières-sur-Seine"]}},
+    {"place": "Arles", "years": "1888–1889",
+     "text": "In February 1888 he sought refuge in Arles, hoping to found an art colony. It was one of his most prolific periods, some 200 paintings and over 100 drawings and watercolours, rich in yellow, ultramarine and mauve: harvests, wheat fields, sunflowers. His friendship with Gauguin ended there, in the crisis in which he cut off part of his ear. {count} works in the catalog.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Arles"]}},
+    {"place": "Saint-Rémy-de-Provence", "years": "May 1889 – May 1890",
+     "text": "On 8 May 1889 he entered the asylum of Saint-Paul-de-Mausole in Saint-Rémy. The clinic and its garden became his main subjects, then, on supervised walks, cypresses and olive trees. Some works of this year swirl, like The Starry Night.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Saint-Rémy-de-Provence"]}},
+    {"place": "Auvers-sur-Oise", "years": "May–July 1890",
+     "text": "In May 1890 he moved to Auvers-sur-Oise, near Theo and in the care of Dr Paul Gachet. In July he painted Daubigny's Garden, perhaps his last work. On 27 July he shot himself; he died two days later.",
+     "works": {"artists": ["Vincent van Gogh"], "places": ["Auvers-sur-Oise"]}}
+  ]
+}

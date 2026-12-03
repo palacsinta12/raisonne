@@ -1,0 +1,453 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_016K7NC9ZgYvotF1SQxUj9oR. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-152818513",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Capvespre_by_Santiago_Rusi%C3%B1ol_-_MNAC.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23936205",
+        "reason": "[AI triage, high confidence] The file is titled 'Capvespre' at MNAC, and the image shows the same composition as the candidate: the village with its bell tower, the orange groves and the walled path on the right. The differences between the two images are only in colour and photography."
+      }
+    },
+    {
+      "target": "commons-147842983",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_02.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows an articulated metal shadow puppet credited to Ramon Casas and Josep Meifrèn, and none of the candidates (drawings and a poster sketch) depict this object. It is a collaborative work, but it is attributed to Casas.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-13610571",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Satie.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a charcoal drawing by Rusiñol of Erik Satie at the harmonium, and no candidate shows this subject. The garden study image is clearly different, and the male head study has no matching title or description, so it is kept as a separate work.",
+        "set": {
+          "title_original": "Satie playing the harmonium",
+          "year": "1891",
+          "medium": "charcoal"
+        }
+      }
+    },
+    {
+      "target": "commons-139248236",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1917-06-23,_La_Esfera,_Paisajes_espa%C3%B1oles.%E2%80%94Cipreses_(Granada),_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The magazine page reproduces a Rusiñol painting of cypresses in Granada. It is not the self-portrait candidate, and 1917 is only the date of the La Esfera issue, not of the painting.",
+        "set": {
+          "title_original": "Cipreses (Granada)"
+        }
+      }
+    },
+    {
+      "target": "commons-153863216",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Ombres_xineses_(Chinese_shadows)_by_Ramon_Casas_-_MNAC.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574351",
+        "reason": "[AI triage, high confidence] The record's title 'Ombres xineses' and image match candidate wd-Q27574351: the same figure before a lit window above a crowd, with the same marks. The record looks like a different, contrast-enhanced photo of that drawing."
+      }
+    },
+    {
+      "target": "commons-163113747",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas_(Pablo_Bosch_Barrau).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a painted portrait of Pablo Bosch Barrau, signed and dated 1905, and none of the candidates show this sitter. The record does not state a holder or medium.",
+        "set": {
+          "title_original": "Pablo Bosch Barrau",
+          "year": "1905"
+        }
+      }
+    },
+    {
+      "target": "commons-129391747",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_any_1922_cartell_de_lluita_contra_la_malaltia_tuberculosi.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is Casas's 1922 anti-tuberculosis poster for the Mancomunitat de Catalunya, so it is not candidate Q27517838, which is dated 1902. It is also clearly not the pen drawing of four men in Q27546530.",
+        "set": {
+          "title_original": "Cartell de lluita contra la malaltia tuberculosi",
+          "year": "1922"
+        }
+      }
+    },
+    {
+      "target": "commons-129390651",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_Jocs_Florals_de_Barcelona_maig_1908_Festes_del_Cinquantenari_-_MNAC.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27516250",
+        "reason": "[AI triage, medium confidence] The record image shows the same damage pattern (cracks, losses, stains in identical places) as the candidate Q27516250 image, so it is the same physical poster sheet; the other MNAC impressions have no images to compare."
+      }
+    },
+    {
+      "target": "commons-163333979",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alfonso_XIII_(1905).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows an equestrian portrait, which differs from the two candidate half-length portraits whose images are given. The candidates without a usable image (the 1888 regatta scene and the 1908 MNAC portrait) differ in date and nothing ties them to this image, so it is kept as a separate work.",
+        "set": {
+          "title_original": "Equestrian portrait of King Alfonso XIII",
+          "year": "1905"
+        }
+      }
+    },
+    {
+      "target": "commons-162171082",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1916-12-25,_La_Ilustraci%C3%B3n_Art%C3%ADstica,_Pablo_Bosch,_Ram%C3%B3n_Casas_(cropped).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, medium confidence] The file is marked '(cropped)', so it is a derived copy of another Commons file (a 1916 La Ilustración Artística page reproducing Casas's portrait of Pablo Bosch), not an original record of the work."
+      }
+    },
+    {
+      "target": "commons-147845384",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_08.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a photo of a single articulated shadow puppet (a cellist), credited by its file name to Ramon Casas and Josep Meifrèn. None of the candidates, which are drawings and a poster sketch, show this object.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-147641181",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:123_Museu_de_Maricel_(Sitges),_sala_9,_Jard%C3%AD_del_Faune,_de_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a single framed garden painting with a faun statue fountain, hung in the Museu de Maricel; none of the candidates (a poster, a postcard, a self-portrait) depict it.",
+        "set": {
+          "title_original": "Jardí del Faune",
+          "lender": "Museu de Maricel (Sitges)"
+        }
+      }
+    },
+    {
+      "target": "commons-147842160",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_01.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows an articulated shadow puppet by Ramon Casas and Josep Meifrèn, which is a distinct object not matching any candidate (drawings and a poster sketch). It is co-authored, but it is still a work involving Casas.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-147605451",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:054_Museu_del_Cau_Ferrat_(Sitges),_La_casa_de_pr%C3%A9stecs_i_Palau_abandonat,_de_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] The record is a room view of the Cau Ferrat showing several works (La casa de préstecs, Palau abandonat, drawings and a sculpture), not a single catalog work. The candidate image also shows a different scene, not the garden painting on the wall."
+      }
+    },
+    {
+      "target": "commons-147845274",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_06.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a photo of a single articulated shadow puppet credited to Ramon Casas and Josep Meifrèn, and it matches none of the candidates, which are drawings and a poster sketch. It is a co-attributed work, but Casas is named as an author, so I keep it as an object not yet in the catalog.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-138316307",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jacobo_Fitz-James_Stuart_y_Falc%C3%B3,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] A signed charcoal portrait drawing by Ramon Casas of Jacobo Fitz-James Stuart y Falcó. There are no candidates to match it against, so it is kept as a new work.",
+        "set": {
+          "title_original": "Jacobo Fitz-James Stuart y Falcó",
+          "medium": "Drawing on paper"
+        }
+      }
+    },
+    {
+      "target": "commons-129067638",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Donya_N.D._-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a 1910 magazine reproduction of a Casas painting of a woman in white with a plumed hat. None of the candidates, which are all portraits of men, show this image.",
+        "set": {
+          "title_original": "Donya N.D.",
+          "year": "1910"
+        }
+      }
+    },
+    {
+      "target": "commons-16158486",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sala_Sirenas_Hotel_Espa%C3%B1a.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows Casas's sgraffito mermaid mural in the Hotel Espanya dining room, which matches none of the candidate paintings. The 1903 date refers to Domènech i Montaner's renovation, not explicitly to the mural itself, so the year is left null.",
+        "set": {
+          "title_original": "Mural esgrafiat del saló menjador de l'Hotel Espanya",
+          "lender": "Hotel Espanya, Barcelona",
+          "medium": "sgraffito"
+        }
+      }
+    },
+    {
+      "target": "commons-147641178",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:120_Museu_de_Maricel_(Sitges),_sala_9,_Els_adelantos_del_segle_XIX,_de_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The photo shows a single tile panel by Ramon Casas, 'Els adelantos del segle XIX', on display in the Museu de Maricel. There are no candidates to match it against. The wall label's date and medium are not legible enough to state.",
+        "set": {
+          "title_original": "Els adelantos del segle XIX",
+          "lender": "Museu de Maricel (Sitges)"
+        }
+      }
+    },
+    {
+      "target": "commons-147843008",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_03.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows an articulated shadow puppet attributed to Ramon Casas and Josep Meifrèn, which is a physical object that matches none of the candidate drawings or poster sketch. It is kept as a separate work, although the authorship is shared.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-149462121",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_from_Catalogo_della_mostra_di_belle_arti_(IA_catalogodellamos00inte)_(page_599_crop).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The crop is a reproduction plate of a Rusiñol garden painting (a pool beneath trees with a balustrade and waterfall) from an exhibition catalogue. It matches neither the shown drawing nor the portrait, and the record does not identify it as the Alberca patio painting, whose image was not provided. The record states no title, date or holder for the painting itself.",
+        "set": {}
+      }
+    },
+    {
+      "target": "commons-153960491",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Quatres_Gats._Carrer_Montesion._Sombres_Artistiques,_segona_serie._Tots_els_dies_a_dos_quarts_de_d%C3%A8u_del_vespre,_Ed_Pere_Romeu_(l%27aven%C3%A7)_1898_-_MNAC.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A printed programme/poster for the Quatre Gats shadow-theatre series showing Pere Romeu, attributed to Casas and held at MNAC. It is a graphic work rather than a photo of the artist or a room view, and there are no candidates to match it against.",
+        "set": {
+          "title_original": "Quatre Gats. Sombres Artistiques, segona serie",
+          "year": "1898",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-147845375",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_07.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The file shows an articulated shadow puppet that the file name credits to Ramon Casas and Josep Meifrèn, and none of the candidates (drawings and a poster sketch) depict it. It is kept as a separate work, though it is a joint work with Meifrèn.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-147607376",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:116_Museu_de_Maricel_(Sitges),_sala_10,_pintures_de_Miquel_Utrillo_i_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] The record is a room view of Museu de Maricel, sala 10, showing several paintings by Miquel Utrillo and Santiago Rusiñol, not a single catalog work. It is also not the Fulls de la vida poster candidate."
+      }
+    },
+    {
+      "target": "commons-144970743",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rusinol_aranjuez.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows a white-leaved tree in front of a hedge arcade with circular flowerbeds, a composition that differs from both candidate images, and its stated size (122 x 150 cm) and date (1919) match no candidate. The unfinished 1931 MNAC landscape has no image and a different date.",
+        "set": {
+          "title_original": "The garden at Aranjuez",
+          "year": "1919",
+          "medium": "oil painting"
+        }
+      }
+    },
+    {
+      "target": "commons-147641182",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:124_Museu_de_Maricel_(Sitges),_sala_9,_en_primer_terme_Retrat_de_Lola_Vidal,_de_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] The file is a room view of sala 9 of the Museu de Maricel showing several paintings, with the Portrait of Lola Vidal only in the foreground. It is not a reproduction of a single work, and neither candidate matches."
+      }
+    },
+    {
+      "target": "commons-157464251",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Patio_in_Sitges.png",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a painting at the Minneapolis Institute of Arts, and its image differs from El pati blau. The similarly titled candidates are held by Cau Ferrat and MNAC, so they are different holders and likely different versions.",
+        "set": {
+          "title_original": "Patio in Sitges",
+          "year": "1892-94",
+          "lender": "Minneapolis Institute of Arts",
+          "medium": "oil on canvas"
+        }
+      }
+    },
+    {
+      "target": "commons-140888067",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apel%C2%B7les_Mestres_per_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a bust-length portrait of Apel·les Mestres in a beret, which differs from the full-length MNAC drawing (Q27538570). The other Mestres candidate (c. 1897-1899) has no image to compare and its date differs from the record's 1906, so this is treated as a separate work.",
+        "set": {
+          "title_original": "Apel·les Mestres",
+          "year": "1906"
+        }
+      }
+    },
+    {
+      "target": "commons-147845250",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_05.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows an articulated shadow puppet that the file name attributes to Ramon Casas and Josep Meifrèn, which makes it a distinct object that matches none of the candidate drawings or poster sketch. It is a joint work, but Casas is named as co-author, so it is kept.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-147843071",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shadow_puppet_by_Ramon_Casas_and_Josep_Meifr%C3%A8n_04.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The file shows an articulated shadow puppet credited to Ramon Casas and Josep Meifrèn, and none of the candidates (drawings and a poster sketch) depict this object. It is kept as a separate work even though it is a collaborative piece.",
+        "set": {
+          "title_original": "Shadow puppet"
+        }
+      }
+    },
+    {
+      "target": "commons-162170992",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1916-12-25,_La_Ilustraci%C3%B3n_Art%C3%ADstica,_Pablo_Bosch,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A 1916 magazine reproduction of Casas's oil portrait of Pablo Bosch, which shows the painting itself, and there are no candidates to match. The 1916 date belongs to the publication, not the painting, so the year is left null.",
+        "set": {
+          "title_original": "Retrato de D. Pablo Bosch",
+          "medium": "oil"
+        }
+      }
+    },
+    {
+      "target": "commons-157409807",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Interior_-_Ramon_Casas_MNAC.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q22919105",
+        "reason": "[AI triage, medium confidence] The record is titled 'Interior' at MNAC and shows a woman in black standing in a white room beside a bed, which fits candidate Q22919105, 'Interior (d'habitació)', 1890, held by MNAC. The other Interior candidates show a different yellow room, but no image of Q22919105 was supplied, so the match rests on title, holder and subject."
+      }
+    },
+    {
+      "target": "commons-147641177",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:121_Museu_de_Maricel_(Sitges),_sala_9,_Interior_de_Sitges,_de_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23936404",
+        "reason": "[AI triage, high confidence] The photo shows the same composition, figures, objects and signature as the MNAC Interior de Sitges; the label appears to credit the Museu Nacional d'Art de Catalunya, so this is a gallery photo of the same canvas on display at Maricel."
+      }
+    },
+    {
+      "target": "commons-147605460",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:078_Museu_del_Cau_Ferrat_(Sitges),_gran_sal%C3%B3,_perm%C3%B2dol,_vaixell_i_Granadina,_de_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] This is a room view of the great hall of the Cau Ferrat showing a corbel, a ship model, stained glass and Rusiñol's Granadina together, not a photograph of a single work."
+      }
+    },
+    {
+      "target": "commons-137131220",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_del_duque_de_Alba.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A charcoal portrait drawing signed by Casas of the Duke of Alba, shown at the Fundación Cajasol exhibition; none of the candidates depicts this sitter. The record's year 1900 is not stated in the file description, and the exhibition venue is a loan rather than the owner, so year and holder are left null.",
+        "set": {
+          "title_original": "Retrato de Jacobo Fitz-James Stuart y Falcó, duque de Alba"
+        }
+      }
+    }
+  ]
+}

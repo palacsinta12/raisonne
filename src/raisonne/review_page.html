@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalog Review</title>
+<style>
+:root {
+  --bg: #f7f5f1; --panel: #ffffff; --ink: #1d1b18; --muted: #6b655c; --line: #e3ded5;
+  --accent: #9a3b1f; --accent-ink: #ffffff; --ok: #2f6b3a; --warn: #8a5a00; --bad: #9b2226;
+  --chip: #efebe4; --sel: #f3e6df; --note: #fff6dc; --note-line: #e8d38f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #171614; --panel: #201f1c; --ink: #ece8e1; --muted: #a39d93; --line: #35322d;
+    --accent: #e0805d; --accent-ink: #1b1a17; --ok: #7cc48a; --warn: #e3b55a; --bad: #ef7d80;
+    --chip: #2b2925; --sel: #3a2a23; --note: #2f2a1b; --note-line: #6b5a26;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #171614; --panel: #201f1c; --ink: #ece8e1; --muted: #a39d93; --line: #35322d;
+  --accent: #e0805d; --accent-ink: #1b1a17; --ok: #7cc48a; --warn: #e3b55a; --bad: #ef7d80;
+  --chip: #2b2925; --sel: #3a2a23; --note: #2f2a1b; --note-line: #6b5a26;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--accent); }
+button { font: inherit; cursor: pointer; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 6px 12px; }
+button:hover { border-color: var(--accent); }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.app { display: grid; grid-template-columns: 340px 1fr; height: 100vh; }
+.side { border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; background: var(--panel); }
+.side header { padding: 14px 14px 8px; border-bottom: 1px solid var(--line); }
+.side h1 { font-size: 16px; margin: 0 0 8px; }
+.suggestion { border: 1px solid var(--accent); border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.filters button { padding: 3px 9px; font-size: 12px; background: var(--chip); border-color: transparent; }
+.filters button.on { background: var(--accent); color: var(--accent-ink); }
+input[type=search] { width: 100%; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); font: inherit; }
+.counts { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.list { overflow-y: auto; flex: 1; }
+.row { padding: 9px 14px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.row:hover { background: var(--chip); }
+.row.sel { background: var(--sel); }
+.row .t { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .m { font-size: 12px; color: var(--muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.badge { font-size: 11px; padding: 1px 6px; border-radius: 999px; background: var(--chip); color: var(--muted); white-space: nowrap; }
+.badge.needs_review { color: var(--warn); }
+.badge.auto_accepted { color: var(--ok); }
+.badge.confirmed { background: var(--ok); color: var(--panel); }
+.badge.excluded { color: var(--bad); }
+.badge.ex { color: var(--accent); }
+.main { overflow-y: auto; padding: 22px 28px 120px; min-width: 0; }
+.empty { color: var(--muted); margin-top: 20vh; text-align: center; }
+h2 { margin: 0 0 4px; font-size: 22px; }
+.sub { color: var(--muted); margin-bottom: 14px; }
+section { margin: 22px 0; }
+section h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 8px; }
+table.meta { border-collapse: collapse; width: 100%; max-width: 760px; }
+table.meta td { padding: 4px 8px 4px 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+table.meta td:first-child { color: var(--muted); width: 140px; }
+.src { font-size: 11px; color: var(--muted); margin-left: 6px; }
+.note { background: var(--note); border: 1px solid var(--note-line); border-radius: 6px; padding: 8px 10px; margin-bottom: 6px; overflow-wrap: anywhere; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.card.chosen { outline: 2px solid var(--ok); }
+.card .img { aspect-ratio: 4/3; background: var(--chip); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 12px; }
+.card .img img { width: 100%; height: 100%; object-fit: contain; }
+.card .body { padding: 8px 10px; font-size: 13px; display: flex; flex-direction: column; gap: 4px; flex: 1; overflow-wrap: anywhere; }
+.card .body .actions { margin-top: auto; padding-top: 6px; }
+.score { font-weight: 600; }
+.why { color: var(--muted); font-size: 12px; }
+.tier-excellent { color: var(--ok); font-weight: 600; }
+.tier-good { color: var(--ok); }
+.tier-basic { color: var(--warn); }
+.bar { position: fixed; bottom: 0; left: 340px; right: 0; background: var(--panel); border-top: 1px solid var(--line); padding: 10px 28px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.bar .hint { color: var(--muted); font-size: 12px; margin-left: auto; }
+.toast { position: fixed; top: 14px; right: 14px; background: var(--ink); color: var(--bg); padding: 8px 12px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; max-width: 60vw; }
+.toast.show { opacity: .95; }
+.toast.err { background: var(--bad); color: #fff; }
+.theme { position: absolute; top: 12px; right: 12px; padding: 2px 8px; font-size: 12px; }
+.side header { position: relative; }
+@media (max-width: 800px) {
+  .app { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; }
+  .side { border-right: 0; border-bottom: 1px solid var(--line); }
+  .main { padding: 16px 16px 140px; }
+  .bar { left: 0; padding: 10px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <header>
+      <h1>Catalog review</h1>
+      <button class="theme" id="theme" title="Toggle theme">◐</button>
+      <div class="filters" id="filters"></div>
+      <input type="search" id="q" placeholder="Search title, artist, id…">
+      <div class="counts" id="counts"></div>
+    </header>
+    <div class="list" id="list"></div>
+  </aside>
+  <main class="main" id="main"><div class="empty">Pick a record on the left. Keys: j / k to move.</div></main>
+</div>
+<div class="bar" id="bar" hidden></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const H = { "Content-Type": "application/json", "X-Raisonne-Review": "1" };
+const FILTERS = [
+  ["queue", "To review"], ["exhibition", "Exhibition"], ["notes", "Has notes"],
+  ["spot", "Spot-check sample"], ["noimage", "No image"], ["suggested", "Suggestions"], ["llm", "LLM-accepted"], ["auto_accepted", "Auto-accepted"], ["confirmed", "Confirmed"],
+  ["excluded", "Excluded"], ["all", "All"],
+];
+let works = [], view = [], filter = "queue", selected = null, current = null, spot = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+const link = (u, text) => safeUrl(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(text ?? u)}</a>` : esc(text ?? u);
+
+function toast(msg, err) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.className = "toast show" + (err ? " err" : "");
+  clearTimeout(t._h); t._h = setTimeout(() => t.className = "toast", 2600);
+}
+
+async function loadList() {
+  works = await (await fetch("/api/works")).json();
+  render();
+}
+
+function rank(w) {
+  return [w.excluded ? 1 : 0, w.exhibition ? 0 : 1, w.status === "needs_review" ? 0 : 1, w.notes ? 0 : 1, w.id];
+}
+function cmp(a, b) { const x = rank(a), y = rank(b); for (let i = 0; i < x.length; i++) { if (x[i] < y[i]) return -1; if (x[i] > y[i]) return 1; } return 0; }
+
+function sample() {
+  const pool = works.filter(w => w.status === "auto_accepted" && !w.excluded);
+  const out = [];
+  while (pool.length && out.length < 10) out.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0].id);
+  return new Set(out);
+}
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const f = {
+    queue: w => !w.excluded && w.status === "needs_review",
+    exhibition: w => w.exhibition,
+    notes: w => w.notes > 0,
+    spot: w => spot && spot.has(w.id),
+    noimage: w => !w.tier && !w.excluded,
+    auto_accepted: w => w.status === "auto_accepted" && !w.excluded,
+    suggested: w => !!w.suggestion && !w.excluded && w.status !== "confirmed",
+    llm: w => w.llm && w.status !== "confirmed",
+    confirmed: w => w.status === "confirmed",
+    excluded: w => w.excluded,
+    all: () => true,
+  }[filter];
+  view = works.filter(f).filter(w => !q || `${w.id} ${w.title} ${w.artist} ${w.wikidata_id}`.toLowerCase().includes(q)).sort(cmp);
+  document.getElementById("filters").innerHTML = FILTERS.map(([k, label]) =>
+    `<button data-f="${k}" class="${k === filter ? "on" : ""}">${label}</button>`).join("");
+  const c = s => works.filter(w => w.status === s && !w.excluded).length;
+  document.getElementById("counts").textContent =
+    `${view.length} shown · ${c("needs_review")} to review · ${c("auto_accepted")} auto · ${c("confirmed")} confirmed · ${works.filter(w => w.excluded).length} excluded`;
+  document.getElementById("list").innerHTML = view.map(w => `
+    <div class="row ${w.id === selected ? "sel" : ""}" data-id="${esc(w.id)}">
+      <div class="t">${esc(w.title || "(untitled)")}</div>
+      <div class="m">
+        <span>${esc(w.artist || "")}${w.year ? " · " + esc(w.year) : ""}</span>
+        <span class="badge ${w.excluded ? "excluded" : esc(w.status)}">${w.excluded ? "excluded" : esc(w.status.replace("_", " "))}</span>
+        ${w.exhibition ? '<span class="badge ex">exhibition</span>' : ""}
+        ${w.tier ? `<span class="badge">${esc(w.tier)}</span>` : '<span class="badge">no image</span>'}
+        ${w.notes ? `<span class="badge">${w.notes} note${w.notes > 1 ? "s" : ""}</span>` : ""}
+      </div>
+    </div>`).join("");
+}
+
+async function open(id) {
+  selected = id;
+  render();
+  const r = await fetch("/api/works/" + encodeURIComponent(id));
+  if (!r.ok) return toast("Could not load " + id, true);
+  current = await r.json();
+  show(current);
+  document.querySelector(`.row[data-id="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "nearest" });
+}
+
+function prov(w, name) {
+  const p = w.provenance[name];
+  return p ? `<span class="src">${esc(p.source)}</span>` : "";
+}
+
+function show(w) {
+  const s = w.summary;
+  const rows = [
+    ["Artist", "artist"], ["Title (exhibition)", "title_de"], ["Title (original)", "title_original"],
+    ["Year", "year"], ["Medium", "medium"], ["Dimensions (cm)", "dimensions_cm"], ["Lender", "lender"],
+    ["Exhibited in", "exhibited_in"], ["Excluded", "excluded"],
+  ].filter(([, k]) => w[k]).map(([l, k]) => `<tr><td>${l}</td><td>${esc(w[k])}${prov(w, k)}</td></tr>`).join("");
+  const wd = w.wikidata_id ? link("https://www.wikidata.org/wiki/" + w.wikidata_id, w.wikidata_id) + prov(w, "wikidata_id") : "—";
+  const cands = w.match_candidates.map((c, i) => {
+    const label = Object.entries(c.labels).map(([l, v]) => `${esc(v)} <span class="src">${esc(l)}</span>`).join("<br>");
+    return `<div class="card ${c.wikidata_id === w.wikidata_id ? "chosen" : ""}">
+      <div class="img">${c.thumbs[0] ? `<img loading="lazy" src="${esc(c.thumbs[0])}" alt="">` : "no image on Wikidata"}</div>
+      <div class="body">
+        <div><span class="score">#${i + 1} · ${esc(c.score)}</span> · ${link("https://www.wikidata.org/wiki/" + c.wikidata_id, c.wikidata_id)}</div>
+        <div>${label}</div>
+        <div class="why">${esc(c.reasons.join(", "))}</div>
+        <div class="actions"><button data-act="candidate" data-n="${i + 1}" ${s.status === "confirmed" ? "disabled" : ""}>Pick #${i + 1}</button></div>
+      </div></div>`;
+  }).join("");
+  const imgs = w.images.map(i => `<div class="card">
+      <div class="img"><img loading="lazy" src="${esc(i.thumb)}" alt=""></div>
+      <div class="body">
+        <div>${i.width_px ? `${i.width_px} × ${i.height_px}` : "size unknown"} ${i.tier ? `<span class="tier-${esc(i.tier)}">${esc(i.tier)}</span>` : ""}</div>
+        <div>${i.license_text ? esc(i.license_text) : '<span class="why">no license stated</span>'}</div>
+        <div class="why">${esc(i.via || i.kind)}</div>
+        <div>${link(i.source_page || i.url, "source page")} · ${link(i.url, "file")}${i.iiif_manifest ? " · " + link(i.iiif_manifest, "IIIF") : ""}</div>
+      </div></div>`).join("");
+  const links = w.links.map(l => `<li>${link(l.url)} <span class="src">${esc(l.kind)} · ${esc(l.via || l.source)}</span></li>`).join("");
+  const notes = w.notes.map(n => `<div class="note">${esc(n).replace(/\[(https?:[^\]\s]+)\]/g, (_, u) => "[" + link(u.replace(/&amp;/g, "&"), "source") + "]")}</div>`).join("");
+
+  document.getElementById("main").innerHTML = `
+    <h2>${esc(s.title)}</h2>
+    <div class="sub">${esc(w.artist || "")} · <code>${esc(w.id)}</code> ·
+      <span class="badge ${esc(s.status)}">${esc(s.status.replace("_", " "))}</span>
+      ${w.collections.map(c => `<span class="badge">${esc(c)}</span>`).join(" ")}
+      ${w.merged_from.length ? `<span class="src">merged from ${esc(w.merged_from.join(", "))}</span>` : ""}</div>
+    ${notes ? `<section><h3>Notes</h3>${notes}</section>` : ""}
+    <section><h3>Record</h3><table class="meta">${rows}<tr><td>Wikidata</td><td>${wd}</td></tr></table></section>
+    ${cands ? `<section><h3>Wikidata candidates</h3><div class="cards">${cands}</div></section>` : ""}
+    <section><h3>Images (${w.images.length})</h3>${imgs ? `<div class="cards">${imgs}</div>` : `<div class="why">${esc(w.image_note || "none yet")}</div>`}</section>
+    ${links ? `<section><h3>Links</h3><ul>${links}</ul></section>` : ""}`;
+
+  const done = s.status === "confirmed";
+  const bar = document.getElementById("bar");
+  bar.hidden = false;
+  bar.innerHTML = `
+    ${w.suggestion && !done ? suggestionBox(w.suggestion) : ""}
+    <button class="primary" data-act="confirm" ${done || w.excluded ? "disabled" : ""}>Confirm record</button>
+    <button data-act="no_match" ${done ? "disabled" : ""}>No Wikidata match</button>
+    ${w.excluded ? `<button data-act="include" ${done ? "disabled" : ""}>Include again</button>`
+                 : `<button data-act="exclude" ${done ? "disabled" : ""}>Exclude…</button>`}
+    ${w.exhibited_in ? `<button data-act="remove_from_exhibition" ${done ? "disabled" : ""}>Not in exhibition</button>` : ""}
+    <button data-act="note">Add note…</button>
+    ${done ? `<button data-act="reopen">Reopen…</button>` : ""}
+    <span class="hint">j / k next / previous · after picking a candidate, run <code>python -m raisonne images</code></span>`;
+}
+
+function suggestionBox(s) {
+  const what = { same_as: `Same work as Wikidata ${esc(s.wikidata_id || "")}`, keep: "Keep as its own work",
+                 not_a_work: "Not a catalog work (exclude)" }[s.kind] || esc(s.kind);
+  const fields = Object.entries(s.set || {}).map(([k, v]) => `<div class="why">${esc(k)}: ${esc(v)}</div>`).join("");
+  const buttons = s.applied
+    ? `<button class="primary" data-act="confirm">Looks right (confirm)</button><button data-act="reject_suggestion">Undo</button>`
+    : `<button class="primary" data-act="accept_suggestion">Accept suggestion</button><button data-act="reject_suggestion">Reject</button>`;
+  return `<div class="suggestion"><strong>${s.applied ? "Applied automatically" : "Suggestion"} (${esc(s.source || "llm")}):</strong> ${what}
+    <div class="why">${esc(s.reason || "")}</div>${fields}
+    <div class="actions">${buttons}</div></div>`;
+}
+
+async function act(action, extra = {}) {
+  if (!current) return;
+  const body = { action, ...extra };
+  if (action === "confirm") {
+    const w = current;
+    const msg = `Confirm ${w.id}?\n\n${w.title_de || w.title_original}\nWikidata: ${w.wikidata_id || "none"}\n\nYou have checked the match, metadata, image and license.`;
+    if (!window.confirm(msg)) return;
+    body.answer = "yes";
+  }
+  if (action === "exclude") {
+    const reason = prompt("Why exclude? (e.g. duplicate of wd-Q…, not an artwork, wrong artist)");
+    if (!reason) return;
+    body.reason = reason;
+  }
+  if (action === "reopen") {
+    const reason = prompt(`Reopen ${current.id}? It goes back to review and can be changed again.
+
+Why? (e.g. duplicate of wd-Q…)`);
+    if (!reason) return;
+    body.reason = reason;
+    body.answer = "yes";
+  }
+  if (action === "note") {
+    const text = prompt("Note");
+    if (!text) return;
+    body.text = text;
+  }
+  const r = await fetch("/api/works/" + encodeURIComponent(current.id), { method: "POST", headers: H, body: JSON.stringify(body) });
+  const out = await r.json();
+  if (!r.ok) return toast(out.error || "failed", true);
+  toast(out.log);
+  const before = current.id;
+  current = out.work;
+  if (current.id !== before) { await loadList(); show(current); return; }  // merged into another record
+  const i = works.findIndex(w => w.id === current.id);
+  if (i >= 0) works[i] = current.summary;
+  show(current);
+  render();
+}
+
+function step(d) {
+  if (!view.length) return;
+  const i = view.findIndex(w => w.id === selected);
+  const next = view[Math.max(0, Math.min(view.length - 1, i < 0 ? 0 : i + d))];
+  if (next) open(next.id);
+}
+
+document.addEventListener("click", e => {
+  const f = e.target.closest("[data-f]");
+  if (f) { filter = f.dataset.f; if (filter === "spot") spot = sample(); render(); return; }
+  const row = e.target.closest(".row");
+  if (row) return open(row.dataset.id);
+  const a = e.target.closest("[data-act]");
+  if (a && !a.disabled) act(a.dataset.act, a.dataset.n ? { n: Number(a.dataset.n) } : {});
+});
+document.getElementById("q").addEventListener("input", render);
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input, textarea")) return;
+  if (e.key === "j") step(1);
+  if (e.key === "k") step(-1);
+});
+document.getElementById("theme").addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+  try { localStorage.setItem("theme", root.dataset.theme); } catch (_) {}
+});
+try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (_) {}
+loadList();
+</script>
+</body>
+</html>

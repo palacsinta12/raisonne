@@ -1,0 +1,159 @@
+{
+  "id": "mir-light",
+  "order": 1,
+  "title": "Joaquim Mir: a life chasing light",
+  "subtitle": "From Barcelona to the cliffs of Mallorca, the Camp de Tarragona and the sea at Vilanova",
+  "artist": "Joaquim Mir",
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {
+      "title": "Joaquim Mir i Trinxet (Viquipèdia, ca)",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Mir_i_Trinxet"
+    },
+    {
+      "title": "Joaquim Mir (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Joaquim_Mir"
+    }
+  ],
+  "stops": [
+    {
+      "place": "Barcelona",
+      "years": "1873–1899",
+      "text": "Mir was born in Barcelona in 1873. He studied at the Llotja and painted with the Colla del Safrà, alongside his school friend Isidre Nonell, Ricard Canals and Ramon Pichot.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Barcelona"
+        ],
+        "to": 1899
+      }
+    },
+    {
+      "place": "Madrid",
+      "years": "1899",
+      "text": "In 1899 he went to Madrid to study and copy the old masters at the Prado, and that year won a second prize at the National Exhibition of Fine Arts.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Madrid"
+        ]
+      }
+    },
+    {
+      "place": "Mallorca",
+      "years": "1899–1904",
+      "text": "At the end of 1899 he went to Mallorca with Santiago Rusiñol and settled at Sa Calobra. Working in isolation, he let colour take over until forms nearly dissolved: some of his most original paintings come from these years.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Mallorca",
+          "Palma"
+        ],
+        "to": 1905
+      }
+    },
+    {
+      "place": "Reus",
+      "years": "1904–1906",
+      "text": "The Mallorca years ended in a crisis (the sources give 1904 or 1905). Mir was taken to the Institut Pere Mata, the psychiatric hospital in Reus.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Reus"
+        ]
+      }
+    },
+    {
+      "place": "L'Aleixar",
+      "years": "1906–1913",
+      "text": "From 1906 he lived in the village of L'Aleixar, at Cal Xon, and painted it and nearby Maspujols and Alforja: {count} works in the catalog.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "L'Aleixar",
+          "Maspujols",
+          "Alforja"
+        ]
+      }
+    },
+    {
+      "place": "Montserrat",
+      "years": "1911 and after",
+      "text": "A first, fruitful stay at Montserrat in 1911 was followed by many painting campaigns. The monks came to call him the painter of the Virgin.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Montserrat"
+        ]
+      }
+    },
+    {
+      "place": "Mollet del Vallès",
+      "years": "1913",
+      "text": "In 1913, for family reasons, he moved to Mollet del Vallès, where he painted the interior of the church of Sant Vicenç.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Mollet del Vallès",
+          "Santa Perpètua de la Mogoda",
+          "Montornès del Vallès"
+        ]
+      }
+    },
+    {
+      "place": "Caldes de Montbui",
+      "years": "1918",
+      "text": "In 1918 he moved on to Caldes de Montbui.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Caldes de Montbui"
+        ]
+      }
+    },
+    {
+      "place": "Vilanova i la Geltrú",
+      "years": "1921–1940",
+      "text": "In 1921 he married and settled in Vilanova i la Geltrú, in the house now called Casa Mir. He lived there for almost a third of his life and is buried in the town. {count} works in the catalog were painted here or nearby in Canyelles.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Vilanova i la Geltrú",
+          "Canyelles"
+        ]
+      }
+    },
+    {
+      "place": "Andorra",
+      "years": "1932–1934",
+      "text": "He spent painting stays in Andorra in 1932, 1933 and 1934, and showed the Andorran work at the Sala Parés in Barcelona in 1934.",
+      "works": {
+        "artists": [
+          "Joaquim Mir"
+        ],
+        "places": [
+          "Andorra"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "_note": "Morisot (2026-12-01): the one possible duplicate Wikidata pair, weighed by Claude in the working session. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {"target": "wd-Q63928683", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q63928683", "checked_at": "2026-12-01",
+   "suggest": {"kind": "keep", "reason": "[Claude in-session, high confidence] Le jardin à Bougival (1884, Musée Marmottan Monet) is not Eugène Manet et sa fille dans le jardin de Bougival (1881, Q63928680): different titles, years and photos, though both are 73 x 92 and Wikidata gives both inventory number 6018, an error on one of them."}},
+  {"target": "wd-Q63928680", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q63928680", "checked_at": "2026-12-01",
+   "suggest": {"kind": "keep", "reason": "[Claude in-session, high confidence] Eugène Manet et sa fille dans le jardin de Bougival (1881, Musée Marmottan Monet) is its own work; Le jardin à Bougival (1884, Q63928683) shares its inventory number 6018 on Wikidata but is another painting."}}
+ ]
+}

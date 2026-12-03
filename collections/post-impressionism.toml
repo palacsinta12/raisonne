@@ -1,0 +1,113 @@
+# A collection: a movement, exhibition or museum the catalog covers.
+# Pilot of a second movement (owner, 2026-11-21: "post impressionist pilot absolutely nice").
+# Three painters, discovered through Wikidata only: their Commons category trees are huge (Van Gogh's
+# holds thousands of files, many of them photos and derivative works), so the pilot leaves Commons
+# categories and Europeana out and relies on each Wikidata item's own image (P18).
+id = "post-impressionism"
+kind = "movement"
+name = "Post-Impressionism"
+title = "After Impressionism: colour, structure and the night"
+description = """A pilot of a second movement: Van Gogh's colour, Seurat's dots and Toulouse-Lautrec's \
+Montmartre, the same Paris where Casas and Rusiñol lived at the Moulin de la Galette. From Wikidata and \
+Wikimedia Commons, linked to the best images, never copied."""
+sources = ["wikidata"]
+# Display titles in English first, then the painters' own languages (owner, 2026-11-30: "the most important is to
+# find it by English ... and language of origin"); every other label and alias is kept as an alternative title.
+title_langs = ["en", "fr", "nl", "de", "it", "es", "ca"]
+
+[[artists]]
+name = "Vincent van Gogh"
+wikidata_id = "Q5582"
+discover = true
+# Completeness is measured against Hulsker (JH, 1996 edition; numbers run JH 1 to JH 2125, the highest
+# Wikidata holds, checked 2026-11-21) and de la Faille (F, 1970; numbering has gaps, so no size).
+# Rows of these English Wikipedia lists whose F or JH number no record holds become records (source web,
+# needs_review until triaged); plan approved 2026-11-21, built 2026-11-29.
+wikipedia_lists = ["List of works by Vincent van Gogh", "List of drawings by Vincent van Gogh"]
+# The Van Gogh Museum's object pages give F and JH numbers (discover/vgm.py; added 2026-11-29).
+museum_sources = ["vangoghmuseum"]
+catalogues = [
+  { code = "JH", wikidata_id = "Q19833315", size = 2125 },
+  { code = "F", wikidata_id = "Q17280421" },
+]
+
+[[artists]]
+name = "Henri de Toulouse-Lautrec"
+wikidata_id = "Q82445"
+discover = true
+# Completeness (added 2026-11-29): Wikidata holds Sugana's numbers (1986, Q113997040) on 117 works; Dortu's
+# catalogue (1971, Q113997047: P paintings, D drawings, about 5,000 numbers) is on one item only and is not
+# online, so the gap cannot be listed number by number. No size: Sugana's numbering has letter suffixes.
+catalogues = [
+  { code = "S", wikidata_id = "Q113997040" },
+]
+
+[[artists]]
+name = "Georges Seurat"
+wikidata_id = "Q34013"
+discover = true
+# Completeness (added 2026-11-29): Courthion 1980 (C, the numbers of the English Wikipedia list of paintings,
+# 1 to 215; not on Wikidata), Dorra & Rewald 1959 (DR), Minervino 1972 (M, drawings as "D.."), the 1990
+# catalogue (G90) and de Hauke 1961 (H, only a few items carry it). No sizes: the numberings have gaps.
+wikipedia_lists = [{ page = "List of paintings by Georges Seurat", code = "C" }]
+catalogues = [
+  { code = "C" },
+  { code = "DR", wikidata_id = "Q113996992" },
+  { code = "M", wikidata_id = "Q113996999" },
+  { code = "G90", wikidata_id = "Q113996998" },
+  { code = "H", wikidata_id = "Q15966867" },
+]
+
+# M9, added 2026-11-29 (owner: "Go ahead"): Cézanne, discovered like the pilot painters through Wikidata, plus
+# the English Wikipedia list of paintings (V, R and FWN numbers). Completeness against Rewald 1996 (R, the
+# paintings, numbered 1 to 954); FWN is the online Feilchenfeldt-Warman-Nash catalogue (paintings,
+# watercolours and drawings), V Venturi 1936, O Orienti 1970.
+[[artists]]
+name = "Paul Cézanne"
+wikidata_id = "Q35548"
+discover = true
+wikipedia_lists = ["List of paintings by Paul Cézanne"]
+catalogues = [
+  { code = "R", wikidata_id = "Q64354386", size = 954 },
+  { code = "FWN", wikidata_id = "Q63489514" },
+  { code = "V", wikidata_id = "Q64406718" },
+  { code = "O", wikidata_id = "Q113997011" },
+]
+
+# M9, added 2026-11-29: Gauguin, through Wikidata and the English Wikipedia list of paintings, whose "Cat. no."
+# column gives Wildenstein 1964 numbers ("W. 561"), for 1873-1888 also the Wildenstein 2002 number after a
+# slash ("W. 274/299"), and Sugana 1972 ("S. 381"); checked against Wikidata on 2026-11-29. No size: the
+# 1964 numbering is not continuous.
+[[artists]]
+name = "Paul Gauguin"
+wikidata_id = "Q37693"
+discover = true
+wikipedia_lists = [{ page = "List of paintings by Paul Gauguin", slash = { W = "W2002" } }]
+catalogues = [
+  { code = "W", wikidata_id = "Q15088284" },
+  { code = "W2002", wikidata_id = "Q35709898" },
+  { code = "S", wikidata_id = "Q35710350" },
+]
+
+# M9, added 2026-11-29: Signac, through Wikidata (247 works) and the English Wikipedia list of paintings, whose
+# bare "Catalogue Number" is Cachin's (Françoise Cachin, Signac: catalogue raisonné de l'œuvre peint, 2000;
+# the image files say "FC 5"). The original title is the image caption.
+[[artists]]
+name = "Paul Signac"
+wikidata_id = "Q151573"
+discover = true
+wikipedia_lists = [{ page = "List of paintings by Paul Signac", code = "FC" }]
+catalogues = [
+  { code = "FC", wikidata_id = "Q113997036" },
+]
+
+# M9, added 2026-11-30: Émile Bernard, through Wikidata (1,938 works, 1,737 paintings, 1,508 with an image);
+# 1,164 carry numbers of Luthi's catalogue raisonné (Jean-Jacques Luthi, Émile Bernard: instigateur de l'école
+# de Pont-Aven, 1982). No Wikipedia list.
+[[artists]]
+name = "Émile Bernard"
+wikidata_id = "Q264193"
+discover = true
+catalogues = [
+  { code = "L", wikidata_id = "Q140635498" },
+]

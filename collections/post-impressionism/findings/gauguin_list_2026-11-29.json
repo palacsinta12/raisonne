@@ -1,0 +1,938 @@
+{
+ "_note": "Gauguin records from the English Wikipedia list of paintings (Wildenstein 1964/2002 and Sugana numbers), triaged by Claude in the session on 2026-11-29. Source llm.",
+ "findings": [
+  {
+   "target": "wplist-paul-gauguin-w-268",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q115978527",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row is Wikidata Q115978527, which had no catalogue number: same title in translation, holder and year (Path down to the Aven / Camí avall de Pont-Aven, Ordrupgaard, 1888). Folded so that it carries the numbers."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-304",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q115978645",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row is Wikidata Q115978645, which had no catalogue number: same title in translation, holder and year (Vendanges à Arles (Misères humaines), Ordrupgaard, 1888). Folded so that it carries the numbers."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-333",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q121096719",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row is Wikidata Q121096719, which had no catalogue number: same title in translation, holder and year (Breton Eve I, McNay Art Museum, 1889). Folded so that it carries the numbers."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-102",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 102, W2002 130, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-103",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 103, W2002 124, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-107",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 107, W2002 138, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-114",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 114, W2002 133, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-119",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 119, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-120",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 120, W2002 143, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-126",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 126, W2002 114, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-147",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 147, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-148",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 148, W2002 161, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-149",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 149, W2002 163, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-151",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 151, W2002 197, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-156",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 156, W2002 200, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-158",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 158, W2002 192, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-164",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 164, W2002 214, S 23, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-165",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 165, W2002 183, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-17",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 17, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-172",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 172, W2002 186, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-176",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 176, W2002 164, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-178",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 178, W2002 170, S 25, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-195",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 195, W2002 227, S 44, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-20",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 20, W2002 34, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-209",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 209, W2002 239, S 37, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-230",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 230, W2002 244, S 71, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-231",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 231, W2002 243, S 72, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-242",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 242, W2002 292, S 129, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-253",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 253, W2002 313, S 91, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-254",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 254, W2002 267, S 92, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-260",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 260, W2002 269, S 82, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-264",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 264, W2002 300, S 96, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-266",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 266, W2002 276, S 98, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-271",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 271, S 102, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-274",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 274, W2002 299, S 105, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-276",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 276, W2002 283, S 83, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-277",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 277, W2002 274, S 107, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-278",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 278, W2002 307, S 108, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-279",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 279, W2002 284, S 109, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-284",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 284, W2002 289, S 116, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-287",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 287, W2002 260, S 119, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-292",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 292, W2002 262, S 124, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-294",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 294, W2002 321, S 126, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-3",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 3, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-31",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 31, W2002 52, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-310",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 310, W2002 324, S 135, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-311",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 311, S 134, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-325",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 325, S 153, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-337",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 337, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-341",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 341, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-343",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 343, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-344",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 344, S 161, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-345",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 345, S 190, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-35",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 35, W2002 53, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-350",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 350, S 163, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-353",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 353, S 169, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-360",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 360, S 177, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-362",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 362, S 184, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-367",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 367, S 168, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-370",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 370, W2002 281, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-371",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 371, S 186, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-38bis",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 38bis, W2002 54, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-392",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 392, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-394",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 394, S 234, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-40",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 40, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-419",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 419, S 247, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-436",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 436, S 257, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-445",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 445, S 269, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-48",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 48, W2002 61, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-49",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 49, W2002 62, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-500",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 500, S 326, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-503",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 503, S 325, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-52",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 52, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-527",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 527, S 345, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-55",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 55, W2002 74, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-551",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 551, S 361, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-560",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 560, S 382, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-580",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 580, S 402, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-587",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 587, S 408, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-594",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 594, S 414, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-599",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 599, S 427, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-618",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 618, S 445, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-627",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 627, S 450, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-633",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 633, S 458, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-7",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 7, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-81",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 81, W2002 151, S 12, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-84",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 84, W2002 99, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-85",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 85, W2002 103, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-89",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 89, W2002 100, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-9",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 9, W2002 36, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-90",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 90, W2002 107, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-91",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 91, W2002 108, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-paul-gauguin-w-94",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Gauguin painting listed on Wikipedia with W 94, W2002 153, S 13, numbers no other record holds; no record without a number shares its title and holder or its image file."
+   }
+  }
+ ]
+}

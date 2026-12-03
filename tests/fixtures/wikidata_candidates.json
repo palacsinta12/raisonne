@@ -1,0 +1,1312 @@
+{
+ "Hermen Anglada Camarasa": [
+  {
+   "wikidata_id": "Q21789797",
+   "labels": {
+    "en": "Woman from Granada",
+    "es": "Granadina",
+    "ca": "Granadina"
+   },
+   "years": [
+    1914,
+    1915
+   ],
+   "dims_cm": [
+    [
+     195.5,
+     125.5
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "156066-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27572738",
+   "labels": {
+    "en": "Butterfly at night",
+    "ca": "Papallona de nit"
+   },
+   "years": [
+    1913
+   ],
+   "dims_cm": [
+    [
+     198.0,
+     105.5
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "156073-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q106528501",
+   "labels": {
+    "es": "Baile Gitano"
+   },
+   "years": [
+    1914
+   ],
+   "dims_cm": [],
+   "collections": [
+    "Museo Carmen Thyssen Málaga",
+    "Carmen Thyssen Museum",
+    "Museo Carmen Thyssen"
+   ],
+   "inventory": [],
+   "images": [
+    "Baile gitano b.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27941442",
+   "labels": {
+    "es": "Naturaleza muerta bajo un emparrado",
+    "en": "Still Life under a Grapevine",
+    "ca": "Natura morta sota un emparrat"
+   },
+   "years": [
+    1934
+   ],
+   "dims_cm": [],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "156068-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q23936257",
+   "labels": {
+    "es": "Mariposa nocturna",
+    "ca": "Papallona de nit",
+    "en": "Nightbird"
+   },
+   "years": [],
+   "dims_cm": [],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "156073-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q23935205",
+   "labels": {
+    "es": "Retrato de Magda Jocelyn",
+    "en": "Portrait of Magda Jocelyn",
+    "ca": "Retrat de Magda Jocelyn"
+   },
+   "years": [],
+   "dims_cm": [],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "108410-000"
+   ],
+   "images": [],
+   "commons_category": null
+  }
+ ],
+ "Pablo Picasso": [
+  {
+   "wikidata_id": "Q22329824",
+   "labels": {
+    "en": "Head of a Young Woman"
+   },
+   "years": [
+    1906
+   ],
+   "dims_cm": [
+    [
+     54.0,
+     42.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [
+    "DE02357"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q55431027",
+   "labels": {
+    "en": "Guitar and Glass"
+   },
+   "years": [
+    1911
+   ],
+   "dims_cm": [
+    [
+     53.0,
+     42.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art, Arquitectura i Disseny",
+    "National Museum of Art, Architecture and Design",
+    "Museo Nacional de Arte, Arquitectura y Diseño"
+   ],
+   "inventory": [
+    "NG.M.01260"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q3929376",
+   "labels": {
+    "fr": "Jeune Garçon au cheval",
+    "en": "Boy Leading a Horse",
+    "de": "Pferd führender Jüngling"
+   },
+   "years": [
+    1906
+   ],
+   "dims_cm": [
+    [
+     220.3,
+     130.6
+    ]
+   ],
+   "collections": [
+    "Museum of Modern Art",
+    "Museo de Arte Moderno",
+    "Museu d'Art Modern de Nova York"
+   ],
+   "inventory": [
+    "575.1964"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q104585989",
+   "labels": {
+    "fr": "Les Deux Frères",
+    "en": "The Two Brothers",
+    "de": "Nackte Jungens"
+   },
+   "years": [
+    1906
+   ],
+   "dims_cm": [
+    [
+     141.4,
+     97.1
+    ]
+   ],
+   "collections": [
+    "Museu d'Art de Basilea",
+    "Kunstmuseum Basel",
+    "Museo de Arte de Basilea"
+   ],
+   "inventory": [
+    "G 1967.8"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q134384120",
+   "labels": {
+    "fr": "Buste de femme, 1907"
+   },
+   "years": [
+    1907
+   ],
+   "dims_cm": [
+    [
+     54.0,
+     41.0
+    ]
+   ],
+   "collections": [
+    "Moderna Museet"
+   ],
+   "inventory": [
+    "NM 5770"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q133825168",
+   "labels": {
+    "fr": "Homme, femme et enfant",
+    "de": "Mann, Frau und Kind",
+    "en": "Man, Woman and Child"
+   },
+   "years": [
+    1906
+   ],
+   "dims_cm": [
+    [
+     115.7,
+     88.9
+    ]
+   ],
+   "collections": [
+    "Museu d'Art de Basilea",
+    "Kunstmuseum Basel",
+    "Museo de Arte de Basilea"
+   ],
+   "inventory": [
+    "G 1967.11"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q1121039",
+   "labels": {
+    "fr": "Le Moulin de la Galette",
+    "es": "Le Moulin de la Galette",
+    "en": "Le Moulin de la Galette",
+    "de": "Le Moulin de la Galette"
+   },
+   "years": [
+    1900
+   ],
+   "dims_cm": [
+    [
+     89.7,
+     116.8
+    ]
+   ],
+   "collections": [
+    "Museu Guggenheim",
+    "Solomon R. Guggenheim Museum",
+    "Museo Solomon R. Guggenheim"
+   ],
+   "inventory": [
+    "78.2514.34"
+   ],
+   "images": [],
+   "commons_category": null
+  }
+ ],
+ "Santiago Rusiñol": [
+  {
+   "wikidata_id": "Q27667842",
+   "labels": {
+    "es": "Jardí d'Aranjuez. Glorieta II (Jardín de Aranjuez. Glorieta II)",
+    "en": "Jardí d'Aranjuez. Glorieta II (The Garden at Aranjuez. Arbor II)"
+   },
+   "years": [
+    1907
+   ],
+   "dims_cm": [
+    [
+     105.0,
+     134.5
+    ]
+   ],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [
+    "AS12046"
+   ],
+   "images": [
+    "Aranjuez Garden, Arbor, II, by Santiago Rusiñol, 1907, oil on canvas - Museo Nacional Centro de Arte Reina Sofía - Madrid, Spain - DSC08499.JPG"
+   ],
+   "commons_category": "Garden of Aranjuez (roundabout II) by Santiago Rusiñol"
+  },
+  {
+   "wikidata_id": "Q109587318",
+   "labels": {
+    "es": "El claustro de Sant Benet de Bages"
+   },
+   "years": [
+    1907
+   ],
+   "dims_cm": [
+    [
+     77.5,
+     97.5
+    ]
+   ],
+   "collections": [],
+   "inventory": [],
+   "images": [
+    "Santiago Rusiñol - El claustro de Sant Benet de Bages.JPG"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27667850",
+   "labels": {
+    "es": "Retrat de Sarah Bernhardt (Retrato de Sarah Bernhardt)",
+    "en": "Retrat de Sarah Bernhardt (Portrait of Sarah Bernhardt)"
+   },
+   "years": [],
+   "dims_cm": [
+    [
+     33.0,
+     37.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [
+    "AS12057"
+   ],
+   "images": [
+    "Rusiñol MNCARS.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27667826",
+   "labels": {
+    "en": "Faune vell (Old Faun)",
+    "es": "Faune vell (Fauno viejo)"
+   },
+   "years": [
+    1911
+   ],
+   "dims_cm": [
+    [
+     118.0,
+     146.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [
+    "AS12047"
+   ],
+   "images": [
+    "The Old Faun by Santiago Rusiñol, 1912, oil on canvas - Museo Nacional Centro de Arte Reina Sofía - Madrid, Spain - DSC08496.JPG"
+   ],
+   "commons_category": "The Old Faun by Santiago Rusiñol"
+  },
+  {
+   "wikidata_id": "Q123511443",
+   "labels": {
+    "es": "Faune vell (Fauno viejo)"
+   },
+   "years": [
+    1911
+   ],
+   "dims_cm": [],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [],
+   "images": [
+    "1907 Rusinol Garten von Aranjuez anagoria.JPG"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27667823",
+   "labels": {
+    "es": "Muralla verda. Sa Coma, V (Muralla verde. Sa Coma, V)",
+    "en": "Muralla verda. Sa Coma, V (Green Wall. Sa Coma, V)",
+    "ca": "Muralla verda"
+   },
+   "years": [
+    1904
+   ],
+   "dims_cm": [
+    [
+     95.0,
+     105.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Museu Reina Sofia"
+   ],
+   "inventory": [
+    "AS11700"
+   ],
+   "images": [
+    "Rusiñol en MNCARS.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q11931061",
+   "labels": {
+    "fr": "Les cuisines du Moulin de la Galette",
+    "en": "The kitchens of the Moulin de la Galette",
+    "ca": "Laboratori de la Galette"
+   },
+   "years": [
+    1890
+   ],
+   "dims_cm": [
+    [
+     97.5,
+     130.5
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "010897-000"
+   ],
+   "images": [
+    "(Barcelona) Laboratory of La Galette by Santiago Rusiñol - MNAC.jpg"
+   ],
+   "commons_category": "Laboratory of La Galette by Santiago Rusiñol - MNAC"
+  },
+  {
+   "wikidata_id": "Q23936159",
+   "labels": {
+    "ca": "Retrat de Miquel Utrillo",
+    "en": "Portrait of Miquel Utrillo",
+    "fr": "Portrait of Miquel Utrillo à l'entrée du Moulin de la Galette",
+    "es": "Retrato de Miquel Utrillo"
+   },
+   "years": [
+    1890
+   ],
+   "dims_cm": [
+    [
+     222.5,
+     151.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "011384-000"
+   ],
+   "images": [
+    "(Barcelona) Retrat de Miquel Utrillo by Santiago Rusiñol in MNAC.jpg"
+   ],
+   "commons_category": "Portrait of Miquel Utrillo at the entrance of the Moulin de la Galette"
+  },
+  {
+   "wikidata_id": "Q24049227",
+   "labels": {
+    "ca": "El Parc del Moulin de la Galette/Pati de Montmartre"
+   },
+   "years": [
+    1891
+   ],
+   "dims_cm": [
+    [
+     60.0,
+     49.0
+    ]
+   ],
+   "collections": [
+    "Museu del Cau Ferrat",
+    "Cau Ferrat Museum",
+    "Museo Cau Ferrat"
+   ],
+   "inventory": [
+    "30.808"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q23935691",
+   "labels": {
+    "fr": "Entrée du parc du Moulin de la Galette",
+    "es": "Entrada al parque del Moulin de la Galette",
+    "en": "Entrance to the Park of the Moulin de la Galette",
+    "ca": "Entrada al parc del Moulin de la Galette"
+   },
+   "years": [
+    1891
+   ],
+   "dims_cm": [
+    [
+     33.5,
+     41.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "045267-000"
+   ],
+   "images": [
+    "(Barcelona) Entrada al parc del Moulin de la Galette - Santiago Rusiñol MNAC.jpg"
+   ],
+   "commons_category": "Le Moulin de la Galette 1891 by Santiago Rusiñol"
+  }
+ ],
+ "Ramon Casas": [
+  {
+   "wikidata_id": "Q24276148",
+   "labels": {
+    "ca": "Moulin de la Galette"
+   },
+   "years": [
+    1901,
+    1902
+   ],
+   "dims_cm": [
+    [
+     143.5,
+     140.5
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "25"
+   ],
+   "images": [
+    "Casas-CL-MoulinGalette.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q24276058",
+   "labels": {
+    "ca": "Cos de ball"
+   },
+   "years": [
+    1901,
+    1902
+   ],
+   "dims_cm": [
+    [
+     146.5,
+     168.0
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "17"
+   ],
+   "images": [
+    "Casas-CL-CosBall.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q24276051",
+   "labels": {
+    "ca": "Cor de monges"
+   },
+   "years": [
+    1901,
+    1902
+   ],
+   "dims_cm": [
+    [
+     144.0,
+     129.0
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "23"
+   ],
+   "images": [
+    "Casas-CL-CorMonges.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q18719593",
+   "labels": {
+    "es": "Sardanas en la fuente de san Roque de Olot",
+    "de": "Sardanes an der Font de Sant Roc in Olot",
+    "ca": "Sardanes a la font de Sant Roc a Olot"
+   },
+   "years": [
+    1901,
+    1903
+   ],
+   "dims_cm": [
+    [
+     144.0,
+     201.0
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "21"
+   ],
+   "images": [
+    "Sardanes a la font de Sant Roc a Olot.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q24288588",
+   "labels": {
+    "ca": "Sala de descans"
+   },
+   "years": [
+    1901,
+    1902
+   ],
+   "dims_cm": [
+    [
+     145.5,
+     128.5
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "19"
+   ],
+   "images": [
+    "Casas-CL-SalaDescans.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q24275975",
+   "labels": {
+    "es": "El antepalco",
+    "en": "The Anteroom",
+    "ca": "L'avantllotja"
+   },
+   "years": [
+    1901,
+    1902
+   ],
+   "dims_cm": [
+    [
+     143.5,
+     98.0
+    ]
+   ],
+   "collections": [
+    "Cercle del Liceu",
+    "Círculo del Liceo"
+   ],
+   "inventory": [
+    "24"
+   ],
+   "images": [
+    "Casas-CL-Avantsala.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q8208907",
+   "labels": {
+    "fr": "Au Moulin de la Galette",
+    "es": "Au Moulin de la Galette",
+    "en": "Au Moulin de la Galette",
+    "ca": "Au Moulin de la Galette"
+   },
+   "years": [
+    1892
+   ],
+   "dims_cm": [
+    [
+     117.0,
+     90.0
+    ]
+   ],
+   "collections": [
+    "Museo de Montserrat",
+    "Museu de Montserrat",
+    "Museum of Montserrat"
+   ],
+   "inventory": [
+    "200397",
+    "200.397"
+   ],
+   "images": [
+    "Au Moulin de la Galette.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27546610",
+   "labels": {
+    "ca": "Estudi per al quadre «Ramon Casas i Pere Romeu en un tàndem»"
+   },
+   "years": [
+    1897
+   ],
+   "dims_cm": [
+    [
+     21.5,
+     31.6
+    ]
+   ],
+   "collections": [
+    "Drawing Section",
+    "Secció de Dibuix"
+   ],
+   "inventory": [
+    "026909-D"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q17276493",
+   "labels": {
+    "fr": "Intérieur du Moulin de la Galette",
+    "es": "Interior del Moulin de la Galette",
+    "en": "Moulin de la Galette Interior",
+    "ca": "Interior del Moulin de la Galette"
+   },
+   "years": [
+    1890
+   ],
+   "dims_cm": [
+    [
+     7.85,
+     69.0
+    ],
+    [
+     78.5,
+     69.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "214988-000"
+   ],
+   "images": [
+    "(Barcelona) Interior del Moulin de la Galette - Ramon Casas - MNAC.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q4889277",
+   "labels": {
+    "fr": "Ramon Casas et Pere Romeu sur un tandem",
+    "es": "Ramon Casas y Pere Romeu en un tándem",
+    "en": "Ramon Casas and Pere Romeu on a Tandem",
+    "de": "Ramon Casas und Pere Romeu auf einem Tandem",
+    "ca": "Ramon Casas i Pere Romeu en un tàndem"
+   },
+   "years": [
+    1897
+   ],
+   "dims_cm": [
+    [
+     188.0,
+     215.5
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "069806-000"
+   ],
+   "images": [
+    "15-10-27-Els Quatre Gats-RalfR-WMA 2740a.jpg"
+   ],
+   "commons_category": "Ramon Casas i Pere Romeu en un tàndem"
+  },
+  {
+   "wikidata_id": "Q8240370",
+   "labels": {
+    "fr": "Bal du Moulin de la Galette",
+    "es": "Bal du Moulin de la Galette",
+    "en": "Bal du Moulin de la Galette",
+    "ca": "Bal du Moulin de la Galette"
+   },
+   "years": [
+    1890
+   ],
+   "dims_cm": [
+    [
+     100.0,
+     81.4
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya",
+    "Museu del Cau Ferrat",
+    "Cau Ferrat Museum",
+    "Museo Cau Ferrat"
+   ],
+   "inventory": [
+    "32.032"
+   ],
+   "images": [
+    "Ramon Casas i Carbó, 1890-91 - Baile en el Moulin de la Galette.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q109408032",
+   "labels": {
+    "es": "Asidua del Moulin de la Galette",
+    "en": "Frequenter of Moulin de la Galette",
+    "ca": "Assídua al Moulin de la Galette"
+   },
+   "years": [
+    1891
+   ],
+   "dims_cm": [],
+   "collections": [],
+   "inventory": [],
+   "images": [
+    "Assídua al Moulin de la Galette - Ramon Casas.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q6745856",
+   "labels": {
+    "fr": "La procession du Corpus Christi au départ de l'église Santa Maria del Mar",
+    "es": "Procesión del Corpus de la Iglesia de Santa María",
+    "en": "The Corpus Christi Procession Leaving the Church of Santa Maria del Mar",
+    "ca": "Sortida de la processó del Corpus de l'església de Santa Maria"
+   },
+   "years": [
+    1897
+   ],
+   "dims_cm": [
+    [
+     115.5,
+     196.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "115",
+    "010903-000"
+   ],
+   "images": [
+    "(Barcelona) Corpus. Sortida de la processó de l'església de Santa Maria by Ramon Casas - MNAC.jpg"
+   ],
+   "commons_category": "Corpus. Sortida de la processó de l'església de Santa Maria by Ramon Casas at Museu Nacional d'Art de Catalunya"
+  },
+  {
+   "wikidata_id": "Q7289817",
+   "labels": {
+    "fr": "Ramon Casas et Pere Romeu en automobile",
+    "en": "Ramon Casas and Pere Romeu in an Automobile",
+    "ca": "Ramon Casas i Pere Romeu en un automòbil"
+   },
+   "years": [
+    1901
+   ],
+   "dims_cm": [
+    [
+     208.0,
+     291.0
+    ]
+   ],
+   "collections": [
+    "Museo Nacional de Arte de Cataluña",
+    "Museu Nacional d'Art de Catalunya"
+   ],
+   "inventory": [
+    "214453-000"
+   ],
+   "images": [
+    "Ramon Casas - Ramon Casas and Pere Romeu in an Automobile - Google Art Project.jpg"
+   ],
+   "commons_category": "Ramon Casas i Pere Romeu en un automòbil"
+  },
+  {
+   "wikidata_id": "Q27546615",
+   "labels": {
+    "ca": "Retrat de Torquat Tasso (Museu Nacional d'Art de Catalunya, inv 026927-D)"
+   },
+   "years": [
+    1897
+   ],
+   "dims_cm": [
+    [
+     29.5,
+     21.7
+    ]
+   ],
+   "collections": [
+    "Drawing Section",
+    "Secció de Dibuix"
+   ],
+   "inventory": [
+    "026927-D"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q9011078",
+   "labels": {
+    "fr": "Enric Borràs en Manelic",
+    "es": "Enric Borràs en Manelic",
+    "en": "Eric Borràs as Manelic",
+    "ca": "Enric Borràs en Manelic"
+   },
+   "years": [
+    1897
+   ],
+   "dims_cm": [
+    [
+     200.0,
+     140.0
+    ]
+   ],
+   "collections": [
+    "Centre de Documentació i Museu de les Arts Escèniques"
+   ],
+   "inventory": [],
+   "images": [
+    "Enric Borràs en Manelic Angel Guimera de Ramon Casas-MAE-75667.jpg"
+   ],
+   "commons_category": null
+  }
+ ],
+ "Joaquim Mir": [
+  {
+   "wikidata_id": "Q27038065",
+   "labels": {
+    "ca": "Coves de Mallorca. Decoració de la casa Trinxet"
+   },
+   "years": [
+    1903
+   ],
+   "dims_cm": [],
+   "collections": [
+    "Museu Abelló",
+    "Abelló Museum",
+    "Museo Abelló"
+   ],
+   "inventory": [
+    "2182"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q18719640",
+   "labels": {
+    "ca": "Coves de Mallorca"
+   },
+   "years": [
+    1903
+   ],
+   "dims_cm": [
+    [
+     190.0,
+     220.0
+    ]
+   ],
+   "collections": [
+    "Museu Abelló",
+    "Abelló Museum",
+    "Museo Abelló"
+   ],
+   "inventory": [],
+   "images": [
+    "Coves de Mallorca.jpg"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q24068104",
+   "labels": {
+    "ca": "Torrent de Pareis"
+   },
+   "years": [
+    1904
+   ],
+   "dims_cm": [
+    [
+     77.0,
+     99.0
+    ]
+   ],
+   "collections": [
+    "Museu Deu"
+   ],
+   "inventory": [
+    "MD55"
+   ],
+   "images": [
+    "Joaquim Mir — Torrent de Pareis.png"
+   ],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q23500160",
+   "labels": {
+    "es": "La piedra del lago",
+    "en": "The Rock in the Pond",
+    "ca": "El roc de l'estany"
+   },
+   "years": [
+    1903
+   ],
+   "dims_cm": [
+    [
+     102.0,
+     128.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "010891-000"
+   ],
+   "images": [
+    "(Barcelona) El roc de l'estany - Joaquim Mir - Museu Nacional d'Art de Catalunya.jpg"
+   ],
+   "commons_category": "The rock of the pond by Joaquim Mir - MNAC"
+  },
+  {
+   "wikidata_id": "Q27574015",
+   "labels": {
+    "ca": "El roc de l'estany"
+   },
+   "years": [
+    1903
+   ],
+   "dims_cm": [
+    [
+     102.0,
+     128.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "010891-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q101244754",
+   "labels": {
+    "ca": "La Cala de Sant Vicenç"
+   },
+   "years": [
+    1902
+   ],
+   "dims_cm": [],
+   "collections": [
+    "Museo de Montserrat",
+    "Museu de Montserrat",
+    "Museum of Montserrat"
+   ],
+   "inventory": [
+    "468"
+   ],
+   "images": [
+    "Montserrat Museum Mir St Vincenç's Cove.jpg"
+   ],
+   "commons_category": null
+  }
+ ],
+ "Isidre Nonell": [
+  {
+   "wikidata_id": "Q27510852",
+   "labels": {
+    "ca": "Bust de gitana"
+   },
+   "years": [
+    1905
+   ],
+   "dims_cm": [
+    [
+     73.4,
+     61.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "004640-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27510861",
+   "labels": {
+    "ca": "Gracieta"
+   },
+   "years": [
+    1907
+   ],
+   "dims_cm": [
+    [
+     73.0,
+     60.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "065620-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27505030",
+   "labels": {
+    "ca": "Estudi"
+   },
+   "years": [
+    1901
+   ],
+   "dims_cm": [
+    [
+     54.0,
+     73.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "004654-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27576303",
+   "labels": {
+    "fr": "tête de gitane",
+    "ca": "Cap de gitana (Museu Nacional d'Art de Catalunya, inv 004659-000)"
+   },
+   "years": [
+    1904
+   ],
+   "dims_cm": [
+    [
+     60.0,
+     50.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "004659-000"
+   ],
+   "images": [
+    "(Barcelona) Cap de gitana 1904 - Isidre Nonell - Museu Nacional d'Art de Catalunya.jpg"
+   ],
+   "commons_category": "Cap de gitana - Isidre Nonell - Museu Nacional d'Art de Catalunya"
+  },
+  {
+   "wikidata_id": "Q23936502",
+   "labels": {
+    "es": "Busto de gitana",
+    "en": "Bust of a Gypsy Woman",
+    "ca": "Bust de gitana"
+   },
+   "years": [],
+   "dims_cm": [],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "004640-000"
+   ],
+   "images": [],
+   "commons_category": null
+  },
+  {
+   "wikidata_id": "Q27510889",
+   "labels": {
+    "ca": "Bust de gitana (Museu Nacional d'Art de Catalunya, inv 038447-000)"
+   },
+   "years": [
+    1910
+   ],
+   "dims_cm": [
+    [
+     57.5,
+     45.0
+    ]
+   ],
+   "collections": [
+    "Museu Nacional d'Art de Catalunya",
+    "Museo Nacional de Arte de Cataluña"
+   ],
+   "inventory": [
+    "038447-000"
+   ],
+   "images": [],
+   "commons_category": null
+  }
+ ]
+}

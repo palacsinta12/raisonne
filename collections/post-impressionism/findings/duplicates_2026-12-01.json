@@ -1,0 +1,67 @@
+{
+ "_note": "Possible duplicate Wikidata items (two items with one inventory number in one collection), weighed by Claude in the working session (2026-12-01). None is a duplicate: one is a recto and verso of one panel, two are inventory-number errors on Wikidata. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wd-Q24051057",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24051057",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": ["Van_Gogh_-_Stilleben_mit_Steingut,_Bierglas_und_Flaschen.jpeg"],
+    "reason": "[Claude in-session, high confidence] Van Gogh's Self-Portrait (F 178v, JH 1198, Kunstmuseum Den Haag) is painted on the back of Still Life with Pots, Jar and Bottles (F 178r, JH 528, Q25308639): one panel (inventory 1000199), two works, so two records. The still life's photo, found through the inventory number, is removed here."
+   }
+  },
+  {
+   "target": "wd-Q25308639",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q25308639",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": ["Van_Gogh_-_Selbstbildnis.jpeg"],
+    "reason": "[Claude in-session, high confidence] Van Gogh's Still Life with Pots, Jar and Bottles (F 178r, JH 528) is the recto of the panel whose verso is the Self-Portrait (F 178v, JH 1198, Q24051057): two works, two records. The self-portrait's photo, found through the shared inventory number, is removed here."
+   }
+  },
+  {
+   "target": "wd-Q76424043",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q76424043",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Gauguin's Poplars (1883, W 88) and Coastal Landscape from Martinique (1887, W 217, Q76424040) are different paintings of the Ny Carlsberg Glyptotek; Wikidata gives both inventory number MIN 1825, an error on one of them. Each keeps its own photo."
+   }
+  },
+  {
+   "target": "wd-Q76424040",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q76424040",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Gauguin's Coastal Landscape from Martinique (1887, W 217) is its own work; Poplars (Q76424043, W 88) shares its inventory number MIN 1825 on Wikidata but is another painting."
+   }
+  },
+  {
+   "target": "wd-Q118218332",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q118218332",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Toulouse-Lautrec's A Laborer at Céleyran (1882) and Chasseur on horseback (1879, Q118181440) are different works of the Musée Toulouse-Lautrec; Wikidata gives both inventory number MTL 4 (a Commons file name gives MTL.4 to the Chasseur). Each keeps its own photo."
+   }
+  },
+  {
+   "target": "wd-Q118181440",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q118181440",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Toulouse-Lautrec's Chasseur à cheval (1879, MTL 4 in its Commons file name) is its own work; A Laborer at Céleyran (Q118218332) shares the inventory number on Wikidata but is another work."
+   }
+  }
+ ]
+}

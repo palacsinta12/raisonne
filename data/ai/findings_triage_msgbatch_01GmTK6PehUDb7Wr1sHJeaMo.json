@@ -1,0 +1,237 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01GmTK6PehUDb7Wr1sHJeaMo. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21955558",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Portrait_of_Salvador_Robert_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27534596",
+        "reason": "[AI triage, high confidence] The record image is the same drawing as candidate wd-Q27534596, with identical inscriptions ('nº 4', 'Nº 3441', '26789') and the same stains; both are titled as a portrait of Salvador Robert. The differing dates (1895 vs 1890) are a metadata discrepancy, not a different object."
+      }
+    },
+    {
+      "target": "commons-21874795",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Raimon_Casellas-_027332-D_021405.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546748",
+        "reason": "[AI triage, high confidence] The file name gives MNAC inventory 027332-D, which matches candidate wd-Q27546748's title (inv 027332-D). The record image, a nearly square charcoal and sepia portrait, also fits that candidate's 41.7 x 43 cm size."
+      }
+    },
+    {
+      "target": "commons-21928932",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Waiting_for_Customers_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a pencil drawing of a café interior with two seated figures, marked 'No 3446'. It does not match the oil painting 'Interior de Sitges' or the single-figure portrait drawings among the candidates, so it is a separate work.",
+        "set": {
+          "title_original": "Waiting for Customers",
+          "year": "1891"
+        }
+      }
+    },
+    {
+      "target": "commons-21930396",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Portrait_of_Pere_Ferran_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538401",
+        "reason": "[AI triage, high confidence] The image is identical to wd-Q27538401, matching the same profile pose, the crossed-out inscription, the '(nº 1)' and 'Ferran' notes, and inventory no. 3445. The square format also agrees with the candidate's 31.7 x 31.5 cm size."
+      }
+    },
+    {
+      "target": "commons-21874799",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Raimon_Casellas-_041468-D_006756.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546716",
+        "reason": "[AI triage, high confidence] The record image shows the same charcoal portrait of Raimon Casellas as candidate wd-Q27546716, with identical signatures and the same inventory number 41468 in the corner. It is only a slightly differently cropped photo."
+      }
+    },
+    {
+      "target": "commons-21874808",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Ruperto_Chap%C3%AD-_027639-D_006631.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536340",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal and pastel portrait of Ruperto Chapí, with matching strokes and foxing spots. The file name also names MNAC and Chapí, which agrees with the candidate."
+      }
+    },
+    {
+      "target": "commons-21929552",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Portrait_of_Santiago_Rusi%C3%B1ol_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546692",
+        "reason": "[AI triage, high confidence] The image is the same charcoal drawing of Rusiñol with a pipe, with identical composition and signature placement, and the same 1900 date as candidate wd-Q27546692."
+      }
+    },
+    {
+      "target": "commons-21926304",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Seated_Man_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A signed and dated 1882 drawing of a seated bearded man; the 1882 Sabadell 'Retrat masculí' drawing could be it, but that candidate has no image and nothing in the record confirms its holder. The other candidates are different works (a painted boy, 1890 drawings).",
+        "set": {
+          "title_original": "Seated Man",
+          "year": "1882"
+        }
+      }
+    },
+    {
+      "target": "commons-21874785",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Miquel_Utrillo,_Ramon_Casas_i_Leandre_Galceran-_027827-D_006653.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538453",
+        "reason": "[AI triage, high confidence] The images show the same charcoal drawing of three men with the 'Pèl & Ploma' inscription, signature and 1900 date, and the same stains on the paper. The file name names the same sitters, Utrillo, Casas and Galceran, at MNAC."
+      }
+    },
+    {
+      "target": "commons-21874811",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_senyora_de_Joaquim_Cabot-_027643-D_006635.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536040",
+        "reason": "[AI triage, high confidence] The record image is the same pastel portrait of Joaquim Cabot's wife, signed 'Paris 6.1900', with identical composition and foxing as candidate Q27536040; only the crop differs slightly."
+      }
+    },
+    {
+      "target": "commons-21921219",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas-_MNAC-_Toros_(Cavalls_morts)_o_A_l%27estiu,_tota_cuca_viu.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows the MNAC painting of bulls and dead horses in a bullring, which is not among the candidates. The Barceloneta bullring candidate is a different work at Montserrat, and the visible '86' signature date is not stated in the record text, so year is left null.",
+        "set": {
+          "title_original": "Toros (Cavalls morts) o A l'estiu, tota cuca viu",
+          "lender": "Museu Nacional d'Art de Catalunya"
+        }
+      }
+    },
+    {
+      "target": "commons-21955628",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_After_the_War._The_Sad_Home_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a signed Rusiñol drawing of a seated young man in a blue jacket with an old woman behind him. None of the candidates shows this subject: the two shown images (boats on the Seine, a lunette with a woman in a garden) clearly differ, and the other candidates' titles describe different subjects.",
+        "set": {
+          "title_original": "After the War. The Sad Home",
+          "year": "1895"
+        }
+      }
+    },
+    {
+      "target": "commons-21956022",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Portrait_of_Alfredo_Sainati_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27576645",
+        "reason": "[AI triage, high confidence] The record image is a tighter crop of the same drawing as wd-Q27576645, with the same figure, signature and red inventory number; the titles also match (Portrait of Alfredo Sainati). The year difference (1898 vs 1890) is a metadata discrepancy, not a different object."
+      }
+    },
+    {
+      "target": "commons-21926828",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Female_Figure_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27535987",
+        "reason": "[AI triage, high confidence] The record's image is the same charcoal drawing as candidate Q27535987: the woman in a black hat, the signature and the inscription all match, and the title 'Female Figure' and the year 1900 agree."
+      }
+    },
+    {
+      "target": "commons-21929480",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Celebrations_in_Toulon_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a watercolour-and-pencil sketch of a woman with a fan in a crowd. None of the candidates match it: they are portraits of men and a painting of a car.",
+        "set": {
+          "title_original": "Celebrations in Toulon",
+          "year": "1900"
+        }
+      }
+    },
+    {
+      "target": "commons-21926549",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Rustic_Courtyard_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The pencil drawing of a tiled-roof shed with stacked baskets and a ladder, signed 'S. Rusiñol 1880', does not match the balcony drawing or the harbour painting. The third candidate is a garden study dated 1891, which conflicts with the record's 1880 date.",
+        "set": {
+          "title_original": "Rustic Courtyard",
+          "year": "1880"
+        }
+      }
+    },
+    {
+      "target": "commons-21874807",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Ramon_Casas-_027268-D_E.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a charcoal-and-pastel portrait drawing of a bearded man with a pipe, signed and dated 1908, which matches none of the candidates (a tandem painting, an ink sketch of a cart, a full-length painting). The description names only MNAC as holder and gives no title, so the title is left null; the visible 1908 date is not stated in the record text, so year is also null.",
+        "set": {
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21929528",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Gateway_Arch_and_Wall._Granada_(%3F)_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27535081",
+        "reason": "[AI triage, high confidence] Same drawing: identical arch, figure, 'Subida a las oficinas' sign, inventory 40296 and 'Nº 1.959' marks; the title is the English form of 'Arc i mur de portal. Granada [?]'."
+      }
+    },
+    {
+      "target": "commons-21874787",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Pau_Casals-_027622-D_006612.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The file shows a charcoal portrait drawing of Pau Casals by Ramon Casas held at MNAC (027622-D), and there are no candidates to match it against. The medium is not stated in the record, so it is left blank.",
+        "set": {
+          "title_original": "Pau Casals",
+          "lender": "MNAC"
+        }
+      }
+    }
+  ]
+}

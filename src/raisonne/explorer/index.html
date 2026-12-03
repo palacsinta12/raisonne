@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raisonné</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js" defer></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+  <!-- Which collection: #col=<id> (default: the first). Each collection's data is its own file. -->
+  <script src="collections.js"></script>
+  <script>
+    (function () {
+      var L = window.MX_COLLECTIONS || [], c = new URLSearchParams(location.hash.slice(1)).get("col");
+      if (c === "random" && L.length) c = L[Math.floor(Math.random() * L.length)].id;   // the screensaver's choice
+      if (!L.some(function (x) { return x.id === c; })) c = L.length ? L[0].id : null;
+      window.MX_COLLECTION = c;
+      document.write('<script src="' + (c ? "data-" + c + ".js" : "data.js") + '"><\/script>');
+      // a saved slideshow played by the screensaver: its playlist (a local file the screensaver wrote)
+      var list = new URLSearchParams(location.hash.slice(1)).get("list");
+      if (list && /^file:\/\/\/[^"<>]+\.js$/.test(list)) document.write('<script src="' + list + '"><\/script>');
+    })();
+  </script>
+  <script src="map.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <button class="brand" id="home" title="Home">Raisonné</button>
+    <div class="colpick-wrap">
+      <button class="colpick" id="colpick" hidden aria-haspopup="true" aria-expanded="false"></button>
+      <div class="colmenu" id="colmenu" hidden role="menu"></div>
+    </div>
+    <nav class="chips" id="artists" aria-label="Artists"></nav>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search title, place, museum, year" autocomplete="off" aria-label="Search">
+      <kbd>/</kbd>
+    </div>
+    <div class="seg" id="views" role="tablist" aria-label="View">
+      <button data-view="wall" role="tab">Wall</button>
+      <button data-view="timeline" role="tab">Timeline</button>
+      <button data-view="unseen" role="tab">Unseen</button>
+      <button data-view="map" role="tab">Map</button>
+    </div>
+    <div class="tools">
+      <button class="icon" id="slideshow" title="Slideshow of this view (p)" aria-label="Slideshow">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="icon" id="shuffle" title="Shuffle (s)" aria-label="Shuffle">
+        <svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
+      <button class="icon" id="toggle-filters" title="Filters" aria-label="Filters" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg></button>
+      <button class="icon" id="theme" title="Light / dark" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon" id="help" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">?</button>
+    </div>
+  </header>
+
+  <section class="filters" id="filters" hidden>
+    <label class="range">Years
+      <input type="number" id="from" min="1880" max="1945" step="1" aria-label="From year">
+      <span>–</span>
+      <input type="number" id="to" min="1880" max="1945" step="1" aria-label="To year">
+    </label>
+    <label>Kind
+      <select id="kind"><option value="">All (without magazine illustrations)</option><option value="painting">Paintings</option><option value="drawing">Drawings</option><option value="poster">Posters</option><option value="print">Prints</option><option value="illustration">Magazine illustrations</option><option value="other">Other</option></select>
+    </label>
+    <label>Museum or owner
+      <select id="museum"><option value="">Any</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="hires"> High-res only (3,000 px+)</label>
+    <label class="check"><input type="checkbox" id="flagged"> Only AI-identified records</label>
+    <button class="link" id="reset">Reset filters</button>
+    <span class="count" id="count"></span>
+  </section>
+
+  <section class="hero" id="hero"></section>
+  <main id="content" tabindex="-1"></main>
+  <footer class="site-foot" id="foot" hidden></footer>
+
+  <section class="mapview" id="mapview" hidden aria-label="Map">
+    <div class="map" id="map"></div>
+    <div class="map-veil" aria-hidden="true"></div>
+    <div class="maphud">
+      <div class="seg" id="lens" role="tablist" aria-label="Map lens">
+        <button data-lens="made" role="tab">Painted here</button>
+        <button data-lens="held" role="tab">Hangs here now</button>
+      </div>
+      <p id="mapnote"></p>
+    </div>
+    <button class="map-journeys" id="map-journeys" title="Journeys (j)">
+      <svg viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18c6 0 3-12 10-12"/></svg>Journeys</button>
+    <aside class="jcard" id="jcard" aria-label="Journey" aria-live="polite"></aside>
+    <button class="icon solid map-home" id="map-home" title="Back to the overview" aria-label="Back to the overview">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+    <aside class="mapdrawer" id="mapdrawer" aria-label="Place"></aside>
+  </section>
+
+  <div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Painting">
+    <div class="viewer-bg" id="viewer-bg"></div>
+    <div class="osd" id="osd"></div>
+    <div class="noimage" id="noimage" hidden></div>
+    <div class="loading" id="loading" hidden><span></span></div>
+    <div class="vtools left">
+      <button class="icon solid" id="close" title="Close (Esc)" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <span class="pos" id="pos"></span>
+    </div>
+    <div class="vtools right">
+      <button class="icon solid" id="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="icon solid" id="zoom-out" title="Zoom out (-)" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <button class="icon solid" id="zoom-home" title="Fit (0)" aria-label="Fit to screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="icon solid" id="fullscreen" title="Full screen (f)" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M21 8V3h-5M3 16v5h5M16 21h5v-5"/></svg></button>
+      <button class="icon solid" id="download" title="Download this version (d)" aria-label="Download" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+      <button class="icon solid" id="play" title="Slideshow (p)" aria-label="Slideshow"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="icon solid" id="info" title="Details (i)" aria-label="Details"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+    </div>
+    <div class="dlmenu" id="dlmenu" hidden role="menu" aria-label="Download"></div>
+    <div class="caption" id="caption" hidden aria-live="polite"></div>
+    <aside class="stopcard" id="stopcard" hidden aria-live="polite" aria-label="Journey stop"></aside>
+    <div class="minimap" id="minimap" hidden><svg viewBox="0 0 220 150" aria-label="The journey's route"></svg></div>
+    <div class="showbar" id="showbar" hidden aria-label="Slideshow controls">
+      <button class="icon solid" data-show="prev" title="Previous (←)" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <button class="icon solid" data-show="pause" id="show-pause" title="Pause (space)" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+      <button class="icon solid" data-show="next" title="Next (→)" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      <label>Every <select id="show-secs"><option value="8">8 s</option><option value="15">15 s</option><option value="30">30 s</option><option value="60">60 s</option><option value="other">Other…</option></select>
+        <input type="number" id="show-secs-other" min="3" max="600" step="1" hidden aria-label="Seconds per painting"><span id="show-secs-unit" hidden>s</span></label>
+      <label class="jonly">Story <select id="show-story"><option value="full">Full</option><option value="title">Title only</option><option value="off">Off</option></select></label>
+      <label class="check jonly"><input type="checkbox" id="show-minimap"> Minimap</label>
+      <label class="nojourney">Order <select id="show-order"><option value="view">As shown</option><option value="shuffle">Shuffled</option><option value="chrono">By date</option></select></label>
+      <label>Caption <select id="show-caption"><option value="short">Short</option><option value="full">More info</option><option value="off">Off</option></select></label>
+      <label class="check"><input type="checkbox" id="show-kb"> Pan &amp; zoom</label>
+      <button class="icon solid" data-show="export" title="Save this slideshow as a Windows screensaver" aria-label="Save as screensaver"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+      <button class="icon solid" data-show="stop" title="Stop the slideshow (Esc)" aria-label="Stop"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <button class="nav prev" id="prev" title="Previous (←)" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button class="nav next" id="next" title="Next (→)" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    <div class="versions" id="versions" hidden aria-label="Other images of this painting"></div>
+    <aside class="panel" id="panel"></aside>
+  </div>
+
+  <div class="help" id="helpbox" hidden role="dialog" aria-label="Keyboard shortcuts">
+    <div class="help-card">
+      <h2>Keyboard</h2>
+      <dl>
+        <dt>/</dt><dd>Search</dd>
+        <dt>s</dt><dd>Shuffle the wall</dd>
+        <dt>m</dt><dd>Map</dd>
+        <dt>j</dt><dd>Journeys (← → and space while one plays)</dd>
+        <dt>r</dt><dd>Open a random painting</dd>
+        <dt>← →</dt><dd>Previous / next painting</dd>
+        <dt>[ ]</dt><dd>Other images of the same painting</dd>
+        <dt>+ − 0</dt><dd>Zoom in, out, fit</dd>
+        <dt>i</dt><dd>Show or hide details</dd>
+        <dt>f</dt><dd>Full screen</dd>
+        <dt>d</dt><dd>Download the image on screen</dd>
+        <dt>p</dt><dd>Slideshow of the current view (space pauses, c changes the caption)</dd>
+        <dt>Esc</dt><dd>Close</dd>
+      </dl>
+      <button class="link" id="help-close">Close</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

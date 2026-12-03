@@ -1,0 +1,12 @@
+name: modernisme
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - requests==2.34.2
+      - pytest==9.2.0
+      - pypdf==6.1.1
+      - anthropic==2.8.0
+      - -e .

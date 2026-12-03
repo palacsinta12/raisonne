@@ -1,0 +1,743 @@
+{
+ "_note": "Post-Impressionism spot-check by Claude in the working session (owner decision 2026-11-29: AI does the spot-checks). Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wd-Q106603505",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q106603505",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q110279115",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q110279115",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11691842",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11691842",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11695203",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11695203",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11751767",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11751767",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11751769",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11751769",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11770759",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11770759",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q11796784",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q11796784",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q128579929",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q128579929",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (artwork series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q131406490",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q131406490",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q153117",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q153117",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q157541",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q157541",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q16581472",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q16581472",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q16952452",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q16952452",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (artwork series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q17003932",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q17003932",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q17023954",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q17023954",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q2271805",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q2271805",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q2335084",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q2335084",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q24036676",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24036676",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q24063173",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24063173",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q25411517",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q25411517",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q2714571",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q2714571",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (artistic type, painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q28729610",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q28729610",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3399534",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3399534",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3555854",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3555854",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3694590",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3694590",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3794133",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3794133",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3955068",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3955068",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q4807462",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q4807462",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q4827250",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q4827250",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q5002906",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q5002906",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q5168586",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q5168586",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q5175552",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q5175552",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q5326908",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q5326908",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q602980",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q602980",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q6507323",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q6507323",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q6707826",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q6707826",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q6906074",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q6906074",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7087213",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7087213",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7125091",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7125091",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7125093",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7125093",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7158404",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7158404",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series, study), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7232361",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7232361",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (Wikimedia list article, painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q724377",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q724377",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7400771",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7400771",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7402375",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7402375",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7446844",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7446844",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7617208",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7617208",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7617209",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7617209",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7774378",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7774378",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7837720",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7837720",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7932134",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7932134",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7973327",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7973327",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q7991819",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q7991819",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q838798",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q838798",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9165890",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9165890",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9209961",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9209961",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9265309",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9265309",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9358842",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9358842",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9366338",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9366338",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (artwork series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q9372583",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q9372583",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q130012282",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q130012282",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q130006774",
+    "reason": "[Claude in-session spot-check, high confidence] Q130012282 and Q130006774 have the same title (Nude Study of an Old Man, Père Bainville) and the same image file: a duplicate pair on Wikidata, folded into one record."
+   }
+  },
+  {
+   "target": "wd-Q26492712",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q26492712",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q28541116",
+    "reason": "[Claude in-session spot-check, high confidence] Q26492712 and Q28541116 are both Toulouse-Lautrec's The Two Friends (1894) at the National Gallery, London, 47.9 x 34 cm (one gives the size turned): a duplicate pair on Wikidata, folded into the record with the image."
+   }
+  },
+  {
+   "target": "wd-Q13433027",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q13433027",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q17277950",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q17277950",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q3494409",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3494409",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q64273469",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q64273469",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q64500298",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q64500298",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (painting series), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q65129441",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q65129441",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a series (Wikimedia list article), a group of works rather than one object; it has no catalogue raisonné number, and the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q28668172",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q28668172",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] Wikidata describes this item as a painting series (Gauguin's self-portraits), a group of works rather than one object; the paintings in it have their own records."
+   }
+  },
+  {
+   "target": "wd-Q106838473",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q106838473",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "not_a_work",
+    "reason": "[Claude in-session spot-check, high confidence] A sketchbook page dated 1907, four years after Gauguin's death, whose title says it was drawn 'nach dem Gemälde von Paul Gauguin' (after Gauguin's painting Te aa no areois): a copy by another hand, not a Gauguin work."
+   }
+  },
+  {
+   "target": "wd-Q114708955",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q114708955",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "shared_image"
+    ],
+    "reason": "[Claude in-session spot-check, high confidence] Gauguin's Petit breton nu. Two of its Commons images are behind-the-scenes photos of the 2023 Cologne exhibition 'Von Dürer bis van Gogh' (Bührle collection) that also show Cézanne's Boy in the Red Vest; both records are genuine works, so the shared photos are not a conflict."
+   }
+  },
+  {
+   "target": "wd-Q2270805",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q2270805",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "shared_image"
+    ],
+    "reason": "[Claude in-session spot-check, high confidence] Cézanne's The Boy in the Red Vest. Two of its Commons images are exhibition photos that also show Gauguin's Petit breton nu (Cologne, 'Von Dürer bis van Gogh', 2023); both are genuine works."
+   }
+  }
+ ]
+}

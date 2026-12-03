@@ -1,0 +1,351 @@
+{
+  "batches": [
+    {
+      "id": "msgbatch_01LQ1zVcBxdafSwPyuh8JaCH",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261114T235955Z",
+      "requests_file": "requests_triage_20261114T235941Z.jsonl",
+      "requests": 30,
+      "estimate_usd": 0.399,
+      "status": "failed",
+      "findings_file": null,
+      "usage": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_usd": 0.0,
+      "errors": [
+        "all 30 requests: invalid_request_error 'Unable to download the file' (image URLs on upload.wikimedia.org)"
+      ],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01TFTLQ39BEr8KzFQqQgAP3H",
+      "job": "describe",
+      "model": "claude-opus-5-5",
+      "created": "20261115T000005Z",
+      "requests_file": "requests_describe_20261114T235956Z.jsonl",
+      "requests": 20,
+      "estimate_usd": 0.203,
+      "status": "failed",
+      "findings_file": null,
+      "usage": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_usd": 0.0,
+      "errors": [
+        "all 20 requests: invalid_request_error 'Unable to download the file' (image URLs on upload.wikimedia.org)"
+      ],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_013ad8Y6D8VJBri9LYh6uZe1",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T001218Z",
+      "requests_file": "requests_triage_20261115T001058Z.jsonl",
+      "requests": 30,
+      "estimate_usd": 0.399,
+      "status": "collected",
+      "counts": {
+        "succeeded": 30,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_013ad8Y6D8VJBri9LYh6uZe1.json",
+      "usage": {
+        "input": 144036,
+        "output": 4750
+      },
+      "cost_usd": 0.3356,
+      "errors": [],
+      "eval": {
+        "agree": 11,
+        "disagree": [
+          "commons-12088450: expected keep, got same_as (The image matches the same painting of a girl seated on the Montjuïc hillside, with the same title and the 1896 date recorded for wd-Q111079456. The Wikidata items Q111079456 and Q101246724 appear to describe the same work too; Q111079456 is chosen because its date matches the record.)",
+          "commons-12525137: expected keep, got same_as (The record image is identical in composition to candidate commons-11345782 (balustraded staircase, red flowers, green tree mass, reflections, white blossoms), so it is a different file of the same Casa Trinxet mural fragment.)",
+          "commons-11345782: expected keep, got same_as (The image shows the same Casa Trinxet mural fragment as commons-12525137: the balustraded staircase with red urns, the green tree mass under the arch, the water reflection and the pale flowers in the foreground all match. The record is simply a different photo or crop of it.)",
+          "commons-11215935: expected not_a_work, got keep (The record shows a portrait of Joan Brull painted and dedicated by Joaquim Mir; the image is signed 'n'en Brull Quim Mir'. The only candidate is a marine and does not match.)"
+        ]
+      }
+    },
+    {
+      "id": "msgbatch_01SNG1izh763u8H8q97kpFco",
+      "job": "describe",
+      "model": "claude-opus-5-5",
+      "created": "20261115T001249Z",
+      "requests_file": "requests_describe_20261115T001220Z.jsonl",
+      "requests": 20,
+      "estimate_usd": 0.203,
+      "status": "collected",
+      "counts": {
+        "succeeded": 20,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_describe_msgbatch_01SNG1izh763u8H8q97kpFco.json",
+      "usage": {
+        "input": 42706,
+        "output": 5720
+      },
+      "cost_usd": 0.1426,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01BDUV5v4c8tx4mKDrBYq8G9",
+      "job": "describe",
+      "model": "claude-opus-5-5",
+      "created": "20261115T132750Z",
+      "requests_file": "requests_describe_20261115T130451Z.jsonl",
+      "requests": 400,
+      "estimate_usd": 4.049,
+      "status": "collected",
+      "counts": {
+        "succeeded": 400,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_describe_msgbatch_01BDUV5v4c8tx4mKDrBYq8G9.json",
+      "usage": {
+        "input": 864063,
+        "output": 99103
+      },
+      "cost_usd": 2.7192,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_014DFZEpB9FDhGZU9CZV7ZbR",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133647Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 27,
+      "estimate_usd": 0.43,
+      "status": "collected",
+      "counts": {
+        "succeeded": 27,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_014DFZEpB9FDhGZU9CZV7ZbR.json",
+      "usage": {
+        "input": 192078,
+        "output": 4402
+      },
+      "cost_usd": 0.4282,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_016K7NC9ZgYvotF1SQxUj9oR",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133712Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 35,
+      "estimate_usd": 0.557,
+      "status": "collected",
+      "counts": {
+        "succeeded": 35,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_016K7NC9ZgYvotF1SQxUj9oR.json",
+      "usage": {
+        "input": 218190,
+        "output": 5146
+      },
+      "cost_usd": 0.4878,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_012EJpr1AXcxLhcQWxRxfAj2",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133737Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 29,
+      "estimate_usd": 0.461,
+      "status": "collected",
+      "counts": {
+        "succeeded": 29,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_012EJpr1AXcxLhcQWxRxfAj2.json",
+      "usage": {
+        "input": 209883,
+        "output": 4621
+      },
+      "cost_usd": 0.466,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01Ee4XJgRKo6MhUaFJim54dr",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133802Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 30,
+      "estimate_usd": 0.477,
+      "status": "collected",
+      "counts": {
+        "succeeded": 30,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01Ee4XJgRKo6MhUaFJim54dr.json",
+      "usage": {
+        "input": 192256,
+        "output": 4060
+      },
+      "cost_usd": 0.4251,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01TCQNYgDsHqaCdV4N9H53rw",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133827Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 24,
+      "estimate_usd": 0.382,
+      "status": "collected",
+      "counts": {
+        "succeeded": 24,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01TCQNYgDsHqaCdV4N9H53rw.json",
+      "usage": {
+        "input": 182710,
+        "output": 3140
+      },
+      "cost_usd": 0.3968,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01GmTK6PehUDb7Wr1sHJeaMo",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133851Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 19,
+      "estimate_usd": 0.302,
+      "status": "collected",
+      "counts": {
+        "succeeded": 19,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01GmTK6PehUDb7Wr1sHJeaMo.json",
+      "usage": {
+        "input": 171420,
+        "output": 2776
+      },
+      "cost_usd": 0.3706,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01SYDXiuusygQ2U42VSdSQxa",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133915Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 24,
+      "estimate_usd": 0.382,
+      "status": "collected",
+      "counts": {
+        "succeeded": 24,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01SYDXiuusygQ2U42VSdSQxa.json",
+      "usage": {
+        "input": 188300,
+        "output": 3389
+      },
+      "cost_usd": 0.4105,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01MQgRkbpLLsZvZeamQj8cTQ",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T133939Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 25,
+      "estimate_usd": 0.398,
+      "status": "collected",
+      "counts": {
+        "succeeded": 25,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01MQgRkbpLLsZvZeamQj8cTQ.json",
+      "usage": {
+        "input": 194513,
+        "output": 3353
+      },
+      "cost_usd": 0.4226,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_0174HzEmvu968xuhQUwZKg4F",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T134004Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 26,
+      "estimate_usd": 0.414,
+      "status": "collected",
+      "counts": {
+        "succeeded": 26,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_0174HzEmvu968xuhQUwZKg4F.json",
+      "usage": {
+        "input": 196757,
+        "output": 3445
+      },
+      "cost_usd": 0.428,
+      "errors": [],
+      "eval": null
+    },
+    {
+      "id": "msgbatch_01DspwufADBKNPHuVnGFZ6tp",
+      "job": "triage",
+      "model": "claude-opus-5-5",
+      "created": "20261115T134013Z",
+      "requests_file": "requests_triage_20261115T132907Z.jsonl",
+      "requests": 11,
+      "estimate_usd": 0.175,
+      "status": "collected",
+      "counts": {
+        "succeeded": 11,
+        "errored": 0,
+        "processing": 0
+      },
+      "findings_file": "findings_triage_msgbatch_01DspwufADBKNPHuVnGFZ6tp.json",
+      "usage": {
+        "input": 71317,
+        "output": 1408
+      },
+      "cost_usd": 0.1567,
+      "errors": [],
+      "eval": null
+    }
+  ]
+}

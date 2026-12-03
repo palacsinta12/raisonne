@@ -1,0 +1,1725 @@
+{
+ "_note": "Caillebotte: triage of the English Wikipedia list rows (List of paintings by Gustave Caillebotte) whose Berhaut 1994 numbers no record held, by Claude in the working session (2026-12-01; no paid batches). 163 rows: 7 folded into Wikidata items that had no Berhaut number (4 by the same image file, 3 by title, holder, size and year or by comparing photos), 156 kept as their own works (3 at medium confidence: a similar unnumbered Wikidata item without an image). No row reuses a sibling's photo. B 96 is claimed by two list rows; Roofs under the Snow (Orsay, Q1857132) is right: the 'Partie de bateau' row is a duplicate of the B 122 row (same photo, size and Orsay link), and Wikidata gives Partie de bateau B 122. Three Wikidata records lose photos of other works that their Commons categories hold (studies and versions). Source llm: applied automatically and flagged, never confirmed. Spot-check (2026-12-01, 25 random records with images, seed 20261201): every image shows the work its title describes; two Wikidata duplicate pairs found on the way were folded (Man at His Bath; Bank of the Seine near Argenteuil, Tel Aviv).",
+ "findings": [
+  {
+   "target": "wplist-gustave-caillebotte-b-11",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-12",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-13",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-14",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-15",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-16",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-20",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-22",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-24",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-29",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-31",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-33a",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 33a, studies for Les raboteurs de parquet, a drawing of three kneeling men). Its photo was also on the Orsay painting's record (Q1766454) through the painting's Commons category; it is removed there, not here."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-38",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-41",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-42",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-46",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-47",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-48",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 48, a partial study for Le Pont de l'Europe). Its photo was also on the Geneva painting's record (Q2335560) through that painting's Commons category; it is removed there, not here."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-50",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 50, sketch for Le Pont de l'Europe, 65 x 81). Its photo was also on the Kimbell painting's record (Q26836142) through that painting's Commons category; it is removed there, not here."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-53",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q139693973",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Les peintres en bâtiment' (B 53, 1877, 89 x 116, private collection) names the same image file as Wikidata Q139693973 'Peintres en bâtiments' (1877, 89.3 x 116), which had no Berhaut number; the smaller version (60 x 73) is B 52 on Wikidata. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-54",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-55",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-59",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-62",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-63",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-65",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-66",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-68",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-71",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-72",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-73",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-74",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-77",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-78",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-82",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-84",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-85",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-90",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-91",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-93",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, medium confidence] Own work (B 93, 'Paysage urbain sous la neige', 40 x 52, private collection). Wikidata Q78833107 'Snowy Landscape' (c. 1878, 40 x 50, Collection Rau for UNICEF) is similar in size but has no image and another holder, so it is not folded; it may be the same painting."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-94",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-97",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, medium confidence] Own work (B 97, 'Vue de toits, Paris', 1878, 60 x 73). Wikidata Q78833038 'Snow-covered Roofs' (1878, 60 x 72.5, Collection Rau) has no image to compare; its size equals B 95 'Toits sous la neige' (Q123822040, 60 x 72.5), so it is more likely B 95 than this row. Not folded."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-98",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-99",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 99, 'Rue Halévy, vue d'un balcon', 60 x 73, private collection). Not Wikidata Q108479139 (Barberini, 54 x 65.5): the two photos show different views."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-101",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-102",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-104",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-105",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-106",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-108",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-109",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-110",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-112",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-113",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-115",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-116",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-117",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-124",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-126",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-128",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-130",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-133",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-134",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-135",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-136",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-141",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-143",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-150",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-152",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-153",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-155",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-159",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-160",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-161",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-163",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-165",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-166",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-167",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-168",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-169",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-170",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-171",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-172",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-173",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q114833865",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Pommiers au bord de la mer, Trouville' (B 173, 65 x 54) has the title of Wikidata Q114833865 (1880, no number); the list's black-and-white catalogue photo and the item's colour photo show the same composition (an apple tree on a slope above the sea). Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-174",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-175",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-176",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-178",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-181",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-187",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-188",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-189",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-190",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-191",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-192",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-197",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-200",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-205",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-206",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-208",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-209",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-210",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-211",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-212",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-213",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 213, 62 x 75). Not Wikidata Q135882447 or Q116143398 (both upright, two different sailing-boat views): the photos differ."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-216",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-217",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-218",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 218). Not Wikidata Q123859808 'Prairie au Pont d'Argenteuil' (same size): the photos show different subjects."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-219",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-221",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-222",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-224",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-225",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-227",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-228",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-230",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-231",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-233",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q116143385",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Jardin à Trouville' (B 233, 27 x 35, Wallraf-Richartz Museum) names the Wallraf photo of Wikidata Q116143385 'Garden at Trouville' (c. 1882, 27.5 x 35.5, Wallraf-Richartz): same title, holder and size. Wikidata gives that item B 232, the number the list gives to the private 'Un jardin à Trouville' (65 x 82, Q114833845, also B 232 on Wikidata); Wikidata's 232 on the Wallraf item is probably wrong (left as found, for contributing back). Folded so that the record carries B 233."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-234",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-235",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 235, 65 x 54). Not Wikidata Q66207502 'Avenue of the Villa des Fleurs in Trouville' (60 x 73): the photos show different compositions."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-237",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-241",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-243",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-245",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q108886512",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Côte de boeuf' (B 245, 38 x 55) shows the same image file as Wikidata Q108886512 'Rib of Beef' (c. 1882), which had no Berhaut number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-246",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-247",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-248",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-249",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-250",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-254",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-256",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-257",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-258",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-261",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-265",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-266",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-267",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-269",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-270",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 270, 73 x 60, upright). Not Wikidata Q66207502 'Avenue of the Villa des Fleurs in Trouville' (60 x 73, landscape format): the photos show different compositions."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-271",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-272",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-274",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-275",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-276",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-277",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-278",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, medium confidence] Own work (B 278, 'Bateau au mouillage, sur la Seine à Argenteuil', 65 x 54, private collection). Wikidata Q94016643 'Bateau à l'ancre sur la Seine, Argenteuil' (1890, 65 x 50, Musée Pissarro, Pontoise) has a similar title but no image, another size and holder; not folded."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-279",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-282",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q85567625",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Faisans et bécasses sur une table de marbre' (B 282, 1883, 51 x 81, Museum of Fine Arts, Springfield) is Wikidata Q85567625 'Game Birds and Lemons' (also 'Pheasants and Woodcocks on a Marble Table'; 1883, 50.8 x 81.3, Springfield), which had no Berhaut number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-284",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-288",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-303",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-304",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q126938495",
+    "reason": "[Claude in-session triage, high confidence] The list row 'La berge du Petit Gennevilliers' (B 304, 38 x 46) shows the same image file as Wikidata Q126938495 'Les Bords de Seine au Petit Gennevilliers', which had no Berhaut number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-310",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-312",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-313",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-317",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-322",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-386",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-390",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q134955407",
+    "reason": "[Claude in-session triage, high confidence] The list row 'Fabriques à Argenteuil' (B 390, 1888) shows the same image file as Wikidata Q134955407 'Factories in Argenteuil' (1888), which had no Berhaut number. Folded so that the record carries the number."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-391",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-408",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] Own work (B 408, 65 x 82). Not Wikidata Q135882447 or Q116143398 (both upright): the photos differ."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-409",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wplist-gustave-caillebotte-b-546",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Gustave_Caillebotte",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Wikipedia list row with a Berhaut 1994 number no other record holds; no Wikidata item shows its image file or has its title, year and size: Caillebotte's own work, not yet on Wikidata."
+   }
+  },
+  {
+   "target": "wd-Q1766454",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q1766454",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Brooklyn_Caillebotte_floorscrapers.jpg",
+     "Caillebotte_étude_1875.jpg",
+     "Caillebotte-raboteurs_study.jpg",
+     "Gustave_Caillebotte_-_Les_raboteurs_de_parquet_(étude).jpg",
+     "Gustave_Caillebotte_-_Study_of_a_Balcony_Railing_Viewed_through_a_Window.jpg",
+     "Gustave_Caillebotte_-_Study_of_a_Kneeling_Floor-Scraper,_Bare-Chested,_Viewed_from_the_Front.jpg",
+     "Gustave_Caillebotte_-_Study_of_a_Kneeling_Floor-Scraper,_in_Profile,_Facing_Left_(Drawing).jpg",
+     "Gustave_Caillebotte_-_Study_of_a_Kneeling_Floor-Scraper,_in_Profile,_Facing_Left_-_Drawing.jpg",
+     "Gustave_Caillebotte_-_Study_of_an_Seated_Man_Viewed_from_the_Front.jpg",
+     "Gustave_Caillebotte_-_Study_of_three_kneeling_men_-_dessin.jpg",
+     "Gustave_Caillebotte_-_Study_of_two_Floor-Scrapers_-_drawing.jpg",
+     "Gustave_Caillebotte_-_Three_Studies_of_Floor-Scrapers_-_Two_Studies_of_Hands,_Study_of_a_Kneeling_Man_from_Front.jpg",
+     "Gustave_Caillebotte_-_Two_Studies_of_a_Young_Man_Seated,_in_Profile,_Facing_left.jpg",
+     "Gustave_Caillebotte_-_Two_Studies_of_Floor_Scrapers,_Seated_Man_from_the_Front,_Kneeling_Man_in_Three-Quater_Rear_View,_Facing_Left.jpg",
+     "Gustave_Caillebotte-Floor-scrapers_(1876).jpg"
+    ],
+    "reason": "[Claude in-session triage, high confidence] Les raboteurs de parquet (Musée d'Orsay, B 34). Its Commons category also holds the preparatory drawings, the oil study (B 33, Q63435557), the drawing B 33a and the 1876 second version (B 35, Q123856106, also the Brooklyn exhibition photo); those files show other works and are removed here. The Orsay painting's own photos and details stay."
+   }
+  },
+  {
+   "target": "wd-Q2335560",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q2335560",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Caillebotte_-_Étude_pour_Le_Pont_de_l'Europe_(Study_for_Le_Pont_de_l'Europe),_1876.tif",
+     "Caillebotte-PontdeL'Europe-Rennes.jpg",
+     "G._Caillebotte_-_Le_pont_de_l'Europe.jpg",
+     "Gustave_Caillebotte_-_Le_pont_de_l_Europe_etude_partielle.jpg",
+     "Gustave_Caillebotte_-_Le_Pont_de_l'Europe,_étude_partielle.jpg",
+     "Gustave_Caillebotte,_Esquisse_du_Pont_de_l'Europe.jpg",
+     "Gustave_caillebotte,_studio_per_il_pont_d'europe,_1876,_01.jpg",
+     "Gustave_caillebotte,_studio_per_il_pont_d'europe,_1876,_02.jpg",
+     "Gustave_caillebotte,_studio_per_il_pont_d'europe,_1876,_03.jpg"
+    ],
+    "reason": "[Claude in-session triage, high confidence] Le Pont de l'Europe (Petit Palais, Geneva, B 49). Its Commons category also holds the studies: Rennes (B 43, Q22132722), Buffalo (B 44, Q77507588), B 45 (Q47466453), the partial study B 48 and exhibition photos of a framed study ('studio per il pont d'europe'); those files show other works and are removed here. The Geneva photo stays."
+   }
+  },
+  {
+   "target": "wd-Q26836142",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q26836142",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Gustave_caillebotte_le_pont_de_leurope_esquisse.jpg"
+    ],
+    "reason": "[Claude in-session triage, high confidence] On the Pont de l'Europe (Kimbell, B 51). The sketch file in its Commons category is the list's B 50 (esquisse, 65 x 81, private collection), another work; removed here."
+   }
+  },
+  {
+   "target": "wd-Q26505678",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q26505678",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q16995784",
+    "reason": "[Claude in-session spot-check, high confidence] Q26505678 'Man at his Bath' (1884, 144.8 x 114.3, National Gallery, no image) is Caillebotte's Man at His Bath, Q16995784 (1884, 144.8 x 114.3, Museum of Fine Arts Boston since 2011, B 286 on Wikidata): same title, year and exact size; Caillebotte painted one such picture. A duplicate item (probably from a London loan); folded."
+   }
+  },
+  {
+   "target": "wd-Q124724903",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q124724903",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q142101705",
+    "reason": "[Claude in-session spot-check, high confidence] Q124724903 'Les bords de la Seine près d'Argenteuil' and Q142101705 'Bank of the Seine near Argenteuil' are both 1888, Tel Aviv Museum of Art, and their photos show the same painting (trees on a bank, the river and a red-roofed house beyond). A duplicate pair on Wikidata; folded into the item with more titles."
+   }
+  }
+ ]
+}

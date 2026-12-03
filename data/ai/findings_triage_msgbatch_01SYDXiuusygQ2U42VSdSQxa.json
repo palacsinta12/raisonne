@@ -1,0 +1,279 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01SYDXiuusygQ2U42VSdSQxa. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21963206",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Ignasi_Igl%C3%A9sias-_027543-D_006526.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525530",
+        "reason": "[AI triage, high confidence] Both images show the same drawing of Ignasi Iglésias, down to the same signature and the inventory number 27543 in the corner. The file name's MNAC number 027543-D also matches."
+      }
+    },
+    {
+      "target": "commons-21963220",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Josep_Cusachs-_027323-D_006482.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574381",
+        "reason": "[AI triage, high confidence] The record's image shows the same full-length charcoal portrait of Josep Cusachs as the candidate, with identical pose, stains and signature placement. The subject and MNAC file name also match the candidate."
+      }
+    },
+    {
+      "target": "commons-21963215",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joan_Garriga-_114901-D_007543.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The file shows a signed charcoal portrait drawing by Ramon Casas of Joan Garriga, held at MNAC, and there are no candidates to match it against. The year and medium are left empty because the record text does not state them; the date visible in the signature is not used.",
+        "set": {
+          "title_original": "Joan Garriga",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963174",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Antoni_de_Ferrater-_027320-D_065159.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536428",
+        "reason": "[AI triage, high confidence] The record is an MNAC portrait of Antoni de Ferrater, and its image matches the candidate drawing exactly. The figure, the green tie, the yellow glove and the 'Donatiu de l'autor' label are all the same."
+      }
+    },
+    {
+      "target": "commons-21959897",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Village_Street._Granada_(%3F)_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538362",
+        "reason": "[AI triage, high confidence] The images are identical: the same graphite drawing of a stepped street with the same signature, inventory number 40294 and 'Nº1.953' marking. The record's title is the English translation of the candidate's Catalan title, and both are dated 1895."
+      }
+    },
+    {
+      "target": "commons-21963179",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Benoit_Constant_Coquelin-_027532-D_006513.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538566",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Coquelin, with the same stains and the same 'Donatiu de l'autor' label, and the record's title names the same sitter at MNAC."
+      }
+    },
+    {
+      "target": "commons-21963223",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Josep_Llimona-_027286-D_006441.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538593",
+        "reason": "[AI triage, high confidence] The images are identical: the same full-length charcoal portrait of Josep Llimona, with the same signature and the same 'Donatiu de l'autor' label. The file name also names Josep Llimona and MNAC, which fits the candidate."
+      }
+    },
+    {
+      "target": "commons-21959912",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Female_Figure_in_Red_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27575001",
+        "reason": "[AI triage, high confidence] The record's image is the same drawing as candidate wd-Q27575001, with the same composition, stains and inventory mark 41212. The title 'Female Figure in Red' (1900) translates the candidate's 'Figura femenina en vermell' (1900)."
+      }
+    },
+    {
+      "target": "commons-21963204",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Henry_Lerolle-_027636-D_006628.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525505",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Henry Lerolle, with the same signature placement and the same stroke pattern. The file name (MNAC, Henry Lerolle, 027636-D) matches the candidate."
+      }
+    },
+    {
+      "target": "commons-21963171",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Anselmo_Fern%C3%A1ndez-_034809-D_006656.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536650",
+        "reason": "[AI triage, high confidence] The record's image is identical to the candidate's charcoal-and-pastel portrait of Anselmo Fernández, down to the same inventory number 34809 under the signature. The file name names Anselmo Fernández and the year matches (1905)."
+      }
+    },
+    {
+      "target": "commons-21963213",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jean-Antoine_Injalber-_027326-D_006485.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536360",
+        "reason": "[AI triage, high confidence] The images are identical: the same charcoal full-length portrait with the same signature placement and 'Donatiu de l'autor' label. The file name names Jean-Antoine Injalbert and MNAC, which matches the candidate."
+      }
+    },
+    {
+      "target": "commons-21963197",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Eusebi_Corominas-_027551-D_006535.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536446",
+        "reason": "[AI triage, high confidence] The record's file name names Eusebi Corominas at MNAC with an MNAC inventory number, and its image is visibly the same drawing as candidate wd-Q27536446: the same seated pose, chair and signature placement."
+      }
+    },
+    {
+      "target": "commons-21963184",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Celest%C3%AD_Galceran-_027634-D_006626.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536475",
+        "reason": "[AI triage, high confidence] The record's file name names Celestí Galceran at MNAC, and its image shows the same drawing as the candidate, with the same 'Donatiu de l'autor' label and the same signature placement."
+      }
+    },
+    {
+      "target": "commons-21963175",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Baldomer_Galofre-_027272-D_006423.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538568",
+        "reason": "[AI triage, high confidence] The file name names Baldomer Galofre at MNAC, and the image is identical to the candidate charcoal portrait, with the same pose, stains, fold lines and signature."
+      }
+    },
+    {
+      "target": "commons-21963181",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Carles_Costa-_027548-D_006531.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536413",
+        "reason": "[AI triage, high confidence] The record's file name names Carles Costa at MNAC, and its image is the same charcoal full-length portrait as the candidate, with the identical signature and 'Donatiu de l'autor' label."
+      }
+    },
+    {
+      "target": "commons-21959739",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Portrait_of_Gen%C3%ADs_Muntaner_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27516444",
+        "reason": "[AI triage, medium confidence] The record names the same sitter, Genís Muntaner, as wd-Q27516444, and the near-square conté drawing fits that candidate's 22.5 x 20.2 cm size. The dates differ (1895 vs 1890) and that candidate's image was not available to compare, while the two pictured candidates show other sitters."
+      }
+    },
+    {
+      "target": "commons-21963164",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Amadeu_Hurtado-_027594-D_006582.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536253",
+        "reason": "[AI triage, high confidence] The record shows the same charcoal portrait of Amadeu Hurtado, dated 1909, as candidate wd-Q27536253. The signature, the foxing pattern and the 'Donatiu de l'autor' label all match."
+      }
+    },
+    {
+      "target": "commons-21963216",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joan_Gay-_027621-D_006611.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] A single charcoal portrait drawing by Ramon Casas held at MNAC, titled Joan Gay in the file name. There are no candidates to match it against.",
+        "set": {
+          "title_original": "Joan Gay",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963211",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Ignasi_Janer-_027603-D_006593.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536365",
+        "reason": "[AI triage, high confidence] The images show the same charcoal and pastel portrait, with identical foxing spots, signature and label at lower left. The file name names Ignasi Janer and MNAC, which matches the candidate."
+      }
+    },
+    {
+      "target": "commons-21963194",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Enric_de_Fuentes-_027553-D_006538.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536495",
+        "reason": "[AI triage, high confidence] The record's file name names Enric de Fuentes at MNAC, and its image matches the candidate drawing exactly, including the same inventory number 27553 and the 'Donatiu de l'autor' label."
+      }
+    },
+    {
+      "target": "commons-21963161",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Albert_de_Sic%C3%ADlia_Llanas-_027560-D_006546.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525413",
+        "reason": "[AI triage, high confidence] The file name names Albert de Sicília Llanas at MNAC, and the image is the same caped figure with the same signature as candidate wd-Q27525413. The record's year (1897) differs from the candidate's (1890), but the image shows the same object."
+      }
+    },
+    {
+      "target": "commons-21963186",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Charles_Cottet-_027330-D_006489.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525438",
+        "reason": "[AI triage, high confidence] The record's image shows the same charcoal portrait of Charles Cottet as the candidate, with identical stains, the same 1900 date and signature, and the same 'Donatiu de l'autor' label. The file name also names Charles Cottet and MNAC."
+      }
+    },
+    {
+      "target": "commons-21963158",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Adri%C3%A0_Gual-_027324-D_006483.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a standing portrait of a single man in a bowler hat and cape (Adrià Gual), clearly a different work from the tandem painting candidate.",
+        "set": {
+          "title_original": "Adrià Gual",
+          "year": "1897",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963188",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Enric_Galwey-_027329-D_006488.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525451",
+        "reason": "[AI triage, high confidence] The record shows the same drawing as the candidate, with an identical composition, the same signature placement and the same 'Donatiu de l'autor' label. The file name also names Enric Galwey at MNAC, matching the candidate's title and drawing section."
+      }
+    }
+  ]
+}

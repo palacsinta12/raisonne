@@ -1,0 +1,12 @@
+{
+ "_note": "Renoir (2026-12-03): series items excluded before matching as for Monet and Pissarro, and the one strong fact check weighed, by Claude in the working session. Fezzi numbers on two items are left as found (different works: Wikidata errors, listed in SPEC). Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {"target": "wd-Q40601174", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q40601174", "checked_at": "2026-12-03",
+   "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Blonde Bather) as a painting series with two parts, the 1881 Clark painting and the 1882 Agnelli painting (Q56418117, Q56418174), which have their own records."}},
+  {"target": "wd-Q15875649", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q15875649", "checked_at": "2026-12-03",
+   "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item ('La Dance' collection) as a series of works: Renoir's three dance paintings, which have their own records."}},
+  {"target": "wd-Q130383471", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q130383471", "checked_at": "2026-12-03",
+   "suggest": {"kind": "keep", "factcheck_ok": ["after_death"],
+    "reason": "[Claude in-session, high confidence] L'Ombre is a bronze sculpture (Wikidata: sculpture, bronze; Musée d'Orsay / Lille). Renoir's sculptures were made with Richard Guino and cast in bronze, some after his death in 1919; 1921 is the date of this object, not an error."}}
+ ]
+}

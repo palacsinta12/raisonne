@@ -1,0 +1,352 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01Ee4XJgRKo6MhUaFJim54dr. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21873638",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jacinto_Benavente-_027581-D_006569.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536371",
+        "reason": "[AI triage, high confidence] The record's image is the same charcoal and pastel portrait of Jacinto Benavente as the candidate, with identical pose, signature and stains, only cropped slightly differently. The file name also names Jacinto Benavente at MNAC."
+      }
+    },
+    {
+      "target": "commons-21873016",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Salvador_Alarma-_027308-D_006466.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538538",
+        "reason": "[AI triage, high confidence] The record's image is the same drawing as the Wikidata candidate's portrait of Salvador Alarma. The pose, signature placement, foxing and 'Donatiu de l'autor' label all match."
+      }
+    },
+    {
+      "target": "commons-21855057",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas-Retrat_de_Manolo_Hugu%C3%A9.jpeg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574376",
+        "reason": "[AI triage, high confidence] The record's title matches the candidate's title, and the image shows the same full-length figure in a hat with the same pose, colouring and signature placement."
+      }
+    },
+    {
+      "target": "commons-19072437",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol-_Carrer%C3%B3_de_Rouen.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q19162494",
+        "reason": "[AI triage, high confidence] The record image shows the same composition, signature and details as candidate Carrer de Rouen (1889). It has the same title and year, so it is another photo of the same painting."
+      }
+    },
+    {
+      "target": "commons-21873636",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Gonzalo_Bilbao-_027261-D_006410.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536330",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Gonzalo Bilbao, with the same foxing spots and signature placement. The file name also names Gonzalo Bilbao and MNAC, matching the candidate."
+      }
+    },
+    {
+      "target": "commons-21873629",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Bonaventura_Bassegoda-_027310-D_006468.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536421",
+        "reason": "[AI triage, high confidence] The images show the same drawing, with an identical pose, stains, signature and 'Donatiu de l'autor' label; the file name also names Bonaventura Bassegoda at MNAC."
+      }
+    },
+    {
+      "target": "commons-186251170",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_la_valle_delle_arance,_biniaraix,_maiorca,_1901-1902.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907294",
+        "reason": "[AI triage, high confidence] The images show the identical composition (Biniaraix village, orange groves, path, cypresses), and the record's title and holder (Museum of Montserrat) match the candidate; only the stated date differs slightly."
+      }
+    },
+    {
+      "target": "commons-186251165",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_il_porto_di_s%C3%B2ller,_maiorca_1903.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907287",
+        "reason": "[AI triage, high confidence] The file name gives the Port of Sóller, Mallorca, 1903, and its category places it in the Museum of Montserrat, matching the title, year and holder of wd-Q23907287. The image shows a single framed painting of that subject."
+      }
+    },
+    {
+      "target": "commons-194880745",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woman_from_Granada_(1895),_by_Santiago_Rusi%C3%B1ol.png",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a standing woman in a shawl on a terrace with cypresses, which does not match any candidate image or title. The drawing and the Generalife painting are different subjects.",
+        "set": {
+          "title_original": "La Granadina",
+          "year": "1895"
+        }
+      }
+    },
+    {
+      "target": "commons-186251167",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_il_signor_bafill_a_sitges,_1892.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907318",
+        "reason": "[AI triage, high confidence] The record's file name ('il signor bafill a sitges, 1892', Museum of Montserrat) matches the candidate's title, year and holder, and the image shows the same composition and signature, only framed."
+      }
+    },
+    {
+      "target": "commons-21385114",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:120_Novel%C2%B7la_rom%C3%A0ntica,_de_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23935109",
+        "reason": "[AI triage, high confidence] The record is a gallery photo of Novel·la romàntica (1894) at the Palau Nacional, home of MNAC. The image matches the candidate's composition exactly."
+      }
+    },
+    {
+      "target": "commons-21385092",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:119_Pati_blau_d%27Arenys_de_Munt,_de_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23935139",
+        "reason": "[AI triage, high confidence] The record is a gallery photo of the framed painting with its label, and the composition is identical to the MNAC 'Pati blau' (1913). Title and year also match."
+      }
+    },
+    {
+      "target": "commons-186251160",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_crepuscolo,_ile_saint-louis_(parigi),_1890.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907173",
+        "reason": "[AI triage, high confidence] The record is a framed photo of the same painting (identical composition, signature, title, year 1890 and Museum of Montserrat holder) as candidate Q23907173."
+      }
+    },
+    {
+      "target": "commons-198715497",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:116_Museu_Morera_(Lleida),_planta_3,_Sense_t%C3%ADtol_(dona_amb_mant%C3%B3),_de_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a drawing of a woman in a shawl shown at Museu Morera, and it matches none of the candidates. Those are a male self-portrait, a postcard and a poster.",
+        "set": {
+          "title_original": "Sense títol (dona amb mantó)",
+          "lender": "Museu Morera (Lleida)"
+        }
+      }
+    },
+    {
+      "target": "commons-186251169",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_interno,_la_cerdanya_1891.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a photo of a signed Rusiñol oil interior, a man at a door and a seated woman, in the Museum of Montserrat. The only candidate is a postcard held at a different museum, so this is not the same work.",
+        "set": {
+          "title_original": "Interno, la Cerdanya",
+          "year": "1891",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-21873631",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Dion%C3%ADs_Baixeras-_027269-D_006420.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546764",
+        "reason": "[AI triage, high confidence] The record's image is identical to the candidate's: the same charcoal portrait of Dionís Baixeras, with the same signature, '09' date and foxing stains. The file name also names Dionís Baixeras at MNAC."
+      }
+    },
+    {
+      "target": "commons-19680449",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas-_MNAC-_Interior_del_Moulin_de_la_Galette.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q17276493",
+        "reason": "[AI triage, high confidence] The file name 'Ramon Casas- MNAC- Interior del Moulin de la Galette' matches the title and holder (MNAC) of candidate Q17276493. The image, a café interior with figures at a table, fits that work and differs from the Liceu and Montserrat versions."
+      }
+    },
+    {
+      "target": "commons-21873627",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Bartomeu_Amengual-_027604-D_006594.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546759",
+        "reason": "[AI triage, high confidence] The file name names Bartomeu Amengual at MNAC, and the image is the same charcoal portrait as the candidate. It has the same signature, the same 'Donatiu de l'autor' label and the same inventory number."
+      }
+    },
+    {
+      "target": "commons-186251161",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_il_generalife,_granada_1898.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907274",
+        "reason": "[AI triage, high confidence] The file name gives Il Generalife, Granada, 1898, in the Museum of Montserrat, which matches candidate wd-Q23907274 (El Generalife. Granada, 1898, Museu de Montserrat). The image's landscape proportions also fit its 93 x 110 cm size."
+      }
+    },
+    {
+      "target": "commons-21873324",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Valent%C3%AD_Almirall-_027577-D_006565.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538532",
+        "reason": "[AI triage, high confidence] The record image is identical to the candidate drawing of Valentí Almirall, with the same foxing spots, signature, 'Donatiu de l'autor' stamp and inventory number 27577. The title matches as well."
+      }
+    },
+    {
+      "target": "commons-186251171",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_monte_calvario_di_soneja,_1901.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907281",
+        "reason": "[AI triage, high confidence] The file name gives 'monte calvario di soneja, 1901' at the Museum of Montserrat, which matches the candidate 'Calvari de Soneja' (1901, Museu de Montserrat). The image shows a single framed painting signed S. Rusiñol."
+      }
+    },
+    {
+      "target": "commons-21873621",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Azor%C3%ADn-_027587-D_006575.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a charcoal portrait drawing of Azorín held at MNAC (027587-D), clearly a different work from the tandem painting candidate.",
+        "set": {
+          "title_original": "Azorín",
+          "lender": "Museu Nacional d'Art de Catalunya"
+        }
+      }
+    },
+    {
+      "target": "commons-21873619",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Aureliano_de_Beruete-_027291-D_006446.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538546",
+        "reason": "[AI triage, high confidence] The record shows the same 1905 charcoal portrait of Aureliano de Beruete as the candidate, with the same signature and date placement and the same paper marks. The record image is only a tighter crop of that drawing."
+      }
+    },
+    {
+      "target": "commons-186251174",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_rue_de_l%27abreuvoir,_parigi_montmartre_1890.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The image shows a Montmartre street scene by Rusiñol that matches none of the candidates, which are a postcard, a self-portrait and a palace interior. The title, year and holder are taken from the file name and description.",
+        "set": {
+          "title_original": "Rue de l'Abreuvoir, Paris Montmartre",
+          "year": "1890",
+          "lender": "Museum of Montserrat"
+        }
+      }
+    },
+    {
+      "target": "commons-21385068",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:117_Interior_del_Moulin_de_la_Galette,_de_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q17276493",
+        "reason": "[AI triage, high confidence] The record photographs a single framed painting in the Palau Nacional (home of MNAC), and its file name and wall label read 'Interior del Moulin de la Galette' by Ramon Casas. This matches candidate wd-Q17276493, which has that title and is held by MNAC."
+      }
+    },
+    {
+      "target": "commons-21873639",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joaqu%C3%ADn_%C3%81lvarez_Quintero-_027582-D_006570.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546745",
+        "reason": "[AI triage, high confidence] The file names Joaquín Álvarez Quintero at MNAC, and the image matches candidate Q27546745 exactly: same pose, red bow tie, signature and donation label."
+      }
+    },
+    {
+      "target": "commons-186251177",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_rue_norvins,_parigi_montmartre_1890.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907180",
+        "reason": "[AI triage, high confidence] The file name gives Rue Norvins, Montmartre, 1890 at the Museum of Montserrat, which matches the candidate's title, year and holder. The image shows the same composition as the candidate's image, photographed in its frame."
+      }
+    },
+    {
+      "target": "commons-21873618",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Albert_Bastardas-_027651-D_006643.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546760",
+        "reason": "[AI triage, high confidence] The record image is the same charcoal portrait of Albert Bastardas as the candidate, with the same stains, signature, yellow strokes and the same MNAC inventory label (027651-D). The year differs (1905 vs 1900), but the images show one object."
+      }
+    },
+    {
+      "target": "commons-186251163",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusi%C3%B1ol,_chiostro_di_tarragona,_1897.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q23907201",
+        "reason": "[AI triage, high confidence] The record's file name (Tarragona cloister, 1897, Museum of Montserrat) matches the candidate's title, year and holder. The image shows the same fountain composition as the candidate, photographed in its frame."
+      }
+    },
+    {
+      "target": "commons-21873634",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Fernando_%C3%81lvarez_de_Sotomayor-_027257-D_006406.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538597",
+        "reason": "[AI triage, high confidence] The record's file name names Fernando Álvarez de Sotomayor at MNAC, and its image matches the candidate drawing exactly: the same pose, the same charcoal strokes and the same signature with '905'."
+      }
+    }
+  ]
+}

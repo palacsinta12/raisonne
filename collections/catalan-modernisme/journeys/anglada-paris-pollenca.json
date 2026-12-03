@@ -1,0 +1,73 @@
+{
+  "id": "anglada-paris-pollenca",
+  "order": 5,
+  "title": "Anglada Camarasa: from Paris nights to the light of Pollença",
+  "subtitle": "Gaslight, dancers and colour, and a long life on Mallorca",
+  "artist": "Hermen Anglada Camarasa",
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {
+      "title": "Hermenegildo Anglada Camarasa (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Hermenegildo_Anglada_Camarasa"
+    }
+  ],
+  "stops": [
+    {
+      "place": "Barcelona",
+      "years": "1871–1894",
+      "text": "Anglada Camarasa was born in Barcelona in 1871 and studied at the Llotja. His early work carries the clear academic imprint of his teacher, Modest Urgell.",
+      "works": {
+        "artists": [
+          "Hermen Anglada Camarasa"
+        ],
+        "places": [
+          "Barcelona"
+        ]
+      }
+    },
+    {
+      "place": "Paris",
+      "years": "from 1894",
+      "text": "In 1894 he moved to Paris and studied at the Académie Julian. Following Degas and Toulouse-Lautrec he turned to night scenes and interiors, painted in intense colours that announce Fauvism; his decorative style has been compared to Klimt's.",
+      "works": {
+        "artists": [
+          "Hermen Anglada Camarasa"
+        ],
+        "places": [
+          "Paris",
+          "Montmartre"
+        ]
+      }
+    },
+    {
+      "place": "Sevilla",
+      "text": "Spanish subjects run through his Paris years too; in the catalog, Sevilla appears in his titles.",
+      "works": {
+        "artists": [
+          "Hermen Anglada Camarasa"
+        ],
+        "places": [
+          "Sevilla",
+          "Granada",
+          "Valencia"
+        ]
+      }
+    },
+    {
+      "place": "Port de Pollença",
+      "years": "to 1959",
+      "text": "He spent his later life on Mallorca and died at Pollença in 1959. A bronze bust of him stands on the Pine Walk at Port de Pollença.",
+      "works": {
+        "artists": [
+          "Hermen Anglada Camarasa"
+        ],
+        "places": [
+          "Port de Pollença",
+          "Pollença",
+          "Mallorca"
+        ]
+      }
+    }
+  ]
+}

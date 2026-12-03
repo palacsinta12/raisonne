@@ -1,0 +1,235 @@
+{
+  "_note": "Monet: Wikidata items typed 'painting series' (Q15727816), found 2026-11-30 before matching the Wikipedia list rows. A series is a group of works, not one object; its paintings have their own records and Wildenstein numbers. Excluded so no painting is folded into one (Charing Cross Bridge once took seven W numbers). Source llm: applied automatically and flagged, never confirmed.",
+  "findings": [
+    {
+      "target": "wd-Q468623",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q468623",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Houses of Parliament series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q557000",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q557000",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Haystacks) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q637414",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q637414",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Rouen Cathedral Series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q733458",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q733458",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Poplars) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q1189907",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q1189907",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Water Lilies) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q1650049",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q1650049",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Le Bassin Aux Nymphéas) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q2923904",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q2923904",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Bras de Seine près de Giverny) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q3795196",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q3795196",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Waterloo Bridge series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q5074352",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q5074352",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Charing Cross Bridge) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q49985736",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q49985736",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Gare Saint-Lazare (Monet series)) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q97165557",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q97165557",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Q97165557) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q106935356",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q106935356",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Rio della Salute (Artistic theme)) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q107723414",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q107723414",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Series of paintings called \"The Morning\" or \"Mornings on the Seine\") as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q85786607",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q85786607",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Mount Kolsaas series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q114436175",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q114436175",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Palazzo Contarini) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q129097749",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q129097749",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Boulevard des Capucines) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q131741852",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q131741852",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Cliffs at Étretat) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q55587546",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q55587546",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (San Giorgio Maggiore) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q55859732",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q55859732",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Le Grand Canal series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q137927465",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q137927465",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Monet's Customs House paintings) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q137927466",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q137927466",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (La Seine à Jeufosse series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q139491263",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q139491263",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Le Palais Ducal) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    },
+    {
+      "target": "wd-Q67168675",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q67168675",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session, high confidence] Wikidata types this item (Bordighera series) as a painting series, a group of works rather than one object; it has no Wildenstein number, and the paintings in it have their own records."
+      }
+    }
+  ]
+}

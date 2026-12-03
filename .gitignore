@@ -1,0 +1,11 @@
+__pycache__/
+.cache/
+.venv/
+.env
+*.egg-info/
+build/
+data/**/*.pdf
+site/
+data/ai/requests_*.jsonl
+collections/**/*.pdf
+site-public/

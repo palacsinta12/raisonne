@@ -1,0 +1,9 @@
+{
+  "_note": "Pissarro: the two Wikidata items typed 'painting series' (2026-12-01), excluded before matching as for Monet and Sisley. Source llm: applied automatically and flagged, never confirmed.",
+  "findings": [
+    {"target": "wd-Q61751200", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q61751200", "checked_at": "2026-12-01",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Rue de l'Épicerie, Rouen) as a painting series, a group of works rather than one object; the paintings in it have their own records."}},
+    {"target": "wd-Q110197346", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q110197346", "checked_at": "2026-12-01",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Boulevard Montmartre, a series of 14 paintings, 1897) as a painting series, a group of works rather than one object; the paintings in it have their own records."}}
+  ]
+}

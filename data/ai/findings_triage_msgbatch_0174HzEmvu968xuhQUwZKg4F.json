@@ -1,0 +1,303 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_0174HzEmvu968xuhQUwZKg4F. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21965263",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Emili_Fern%C3%A1ndez,_dit_Napoleon-_027637-D_006629.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536478",
+        "reason": "[AI triage, high confidence] The images show the same charcoal drawing of Emili Fernández 'Napoleon', with identical signatures, the 'Donatiu de l'autor' stamp and inventory number 27637. The record's MNAC listing matches the candidate's subject."
+      }
+    },
+    {
+      "target": "commons-21965274",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Feliu_Mestres-_027288-D_006443.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536396",
+        "reason": "[AI triage, high confidence] The images show the identical drawing of Feliu Mestres, with the same signature, cane, stains and 'Donatiu de l'autor' label, and the file name names Feliu Mestres at MNAC."
+      }
+    },
+    {
+      "target": "commons-21965304",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jaume_Mass%C3%B3_i_Torrents-_027552-D_006537.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538530",
+        "reason": "[AI triage, high confidence] The record's file name names the sitter Jaume Massó i Torrents and MNAC, and the image is identical to the candidate, down to the signature, the 'Donatiu de l'autor' label and the inventory number 27552."
+      }
+    },
+    {
+      "target": "commons-21963292",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_%C3%80ngel_Guimer%C3%A0-_027542-D_065162.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538552",
+        "reason": "[AI triage, high confidence] The record image is the same charcoal portrait of Àngel Guimerà as the candidate, with identical composition, signature and inventory number 027542 visible at lower right, and both are held at MNAC."
+      }
+    },
+    {
+      "target": "commons-21965278",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Maspons-_027561-D_006547.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536291",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Francesc Maspons, with the same signature, stains and 'Donatiu de l'autor' label. The record's MNAC file name also matches the candidate's title."
+      }
+    },
+    {
+      "target": "commons-21965261",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Eliseu_Meifr%C3%A8n-_039042-D_006672.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525456",
+        "reason": "[AI triage, high confidence] The file name gives MNAC inventory 039042-D, matching the candidate's inventory number. The images are identical, including the 'Donatiu de l'autor' label and the 39042 mark."
+      }
+    },
+    {
+      "target": "commons-21965302",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Isidre_Nonell-_027322-D_006480.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574362",
+        "reason": "[AI triage, high confidence] The image is identical to the candidate's charcoal portrait of Isidre Nonell, which shows the same figure, the same signature placement and the same paper marks. The file name also names Isidre Nonell and MNAC."
+      }
+    },
+    {
+      "target": "commons-21965256",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Eduard_Marquina-_027566-D_006552.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538629",
+        "reason": "[AI triage, high confidence] The record is a photo of the same MNAC drawing of Eduard Marquina seated on the armchair; the pose, the damage at the left edge, the signature and the stamp all match the candidate image."
+      }
+    },
+    {
+      "target": "commons-21965329",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joaquim_Mir-_027331-D_006490.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is an MNAC portrait of Joaquim Mir, while the candidate is held by the Biblioteca Museu Víctor Balaguer. The images differ noticeably: the tie pattern differs, and the candidate has an extra mark at the left, so this is likely a different version.",
+        "set": {
+          "title_original": "Joaquim Mir",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965289",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Matheu-_027617-D_006606.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546694",
+        "reason": "[AI triage, high confidence] The images show the same charcoal portrait of Francesc Matheu, with an identical signature and the same inventory mark 027617. The file name also names Matheu and MNAC."
+      }
+    },
+    {
+      "target": "commons-21965264",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Enric_Morera-_027623-D_006614.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536471",
+        "reason": "[AI triage, high confidence] The images show the same charcoal drawing of Enric Morera, with identical pose, signature placement and paper stains, and the record's MNAC inventory-style filename fits the candidate's MNAC Drawing Section holding."
+      }
+    },
+    {
+      "target": "commons-21965326",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joaquim_Malats-_027610-D_006600.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538537",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Joaquim Malats, with the same signature, the 'Donatiu de l'autor' label and inventory number 27610, which matches the MNAC file name."
+      }
+    },
+    {
+      "target": "commons-21965249",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Arcadi_Mas_i_Fondevila-_027287-D_006442.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536292",
+        "reason": "[AI triage, high confidence] The images are identical: the same standing figure, signature and 'Donatiu de l'autor' label, so this is another photo of the same MNAC drawing of Arcadi Mas i Fondevila. The record's 1923 date conflicts with the candidate's 1890, but the image match is decisive."
+      }
+    },
+    {
+      "target": "commons-21965293",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Miquel_i_Badia-_027327-D_006486.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536431",
+        "reason": "[AI triage, high confidence] The images show the identical pastel portrait of Francesc Miquel i Badia, with the same signature and the same 'Donatiu de l'autor' label, and the file name names the same sitter at MNAC."
+      }
+    },
+    {
+      "target": "commons-21965270",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Eugeni_d%27Ors-_027305-D_006463.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27516468",
+        "reason": "[AI triage, medium confidence] The file names Eugeni d'Ors and MNAC with drawing inventory 027305-D. It matches the catalogued charcoal and pastel portrait 'Retrat d'Eugeni d'Ors' held by MNAC's Drawing Section. That candidate's image was not provided, so the match rests on the metadata."
+      }
+    },
+    {
+      "target": "commons-21965267",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Ettore_Paladini-_027826-D_006652.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538458",
+        "reason": "[AI triage, high confidence] The record image is the same charcoal portrait of Ettore Paladini as the candidate, with identical stains and the inventory number 27826 in the corner, and the file name names Ettore Paladini and MNAC."
+      }
+    },
+    {
+      "target": "commons-21965237",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Antoni_Nicolau-_027619-D_006608.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538574",
+        "reason": "[AI triage, high confidence] The images show the same charcoal drawing of a seated bearded man, with identical stains, paper damage and signature placement, and the file name identifies the sitter as Antoni Nicolau at MNAC, matching the candidate."
+      }
+    },
+    {
+      "target": "commons-21965324",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joan_Moles-_027596-D_006584.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] A charcoal-style portrait drawing signed by Casas, which the file name identifies as Joan Moles at MNAC (027596-D). There are no candidates to match it against.",
+        "set": {
+          "title_original": "Joan Moles",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965307",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jaume_Pahissa-_027249-D_006397.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536373",
+        "reason": "[AI triage, high confidence] Both images show the same charcoal and pastel portrait of Jaume Pahissa, with identical stains, composition and signature at lower left. The file name names the sitter and MNAC, which matches the candidate's Drawing Section."
+      }
+    },
+    {
+      "target": "commons-21965277",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Maci%C3%A0-_027598-D_058092.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536216",
+        "reason": "[AI triage, high confidence] The images show the same charcoal portrait of Francesc Macià, with an identical signature placement, label strip and inventory number (027598-D) at the bottom corners. The record and the candidate also share the artist and the subject."
+      }
+    },
+    {
+      "target": "commons-21965314",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joan_Maragall-_027609-D_006599.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536270",
+        "reason": "[AI triage, high confidence] Both images show the identical charcoal portrait of Joan Maragall with the same signature, the 'Donatiu de l'autor' label, and inventory number 27609, matching the MNAC file name."
+      }
+    },
+    {
+      "target": "commons-21965259",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Eliseu_Meifr%C3%A8n-_027279-D_006434.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538621",
+        "reason": "[AI triage, high confidence] File name gives MNAC inventory 027279-D, matching candidate wd-Q27538621, and the image is the same full-length pastel portrait of Eliseu Meifrèn with identical signature and inventory mark."
+      }
+    },
+    {
+      "target": "commons-21965299",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Hermenegild_Miralles-_027319-D_006478.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536345",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Hermenegild Miralles, with the same stains, signature and 'Donatiu de l'autor' label. The file name also names the same sitter and MNAC."
+      }
+    },
+    {
+      "target": "commons-21965252",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Daniel_Ortiz,_dit_Doys_o_Elid%C3%A1n-_027550-D_006534.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] Single charcoal portrait drawing by Ramon Casas held at MNAC; there are no candidates to match against.",
+        "set": {
+          "title_original": "Daniel Ortiz, dit Doys o Elidán",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21965284",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Masriera-_027254-D_006403.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536343",
+        "reason": "[AI triage, high confidence] The images show the same drawing: the seated man in a hat on a chair, with identical stains, the oval mark and the signature. Both records title it as the portrait of Francesc Masriera by Ramon Casas, and the file name places it at MNAC."
+      }
+    },
+    {
+      "target": "commons-21965310",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joan_Man%C3%A9n-_027612-D_006602.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a charcoal portrait drawing of Joan Manén held at MNAC, which is clearly a different work from the tandem painting candidate. The file name gives the sitter and the holder, but no date or medium is stated.",
+        "set": {
+          "title_original": "Joan Manén",
+          "lender": "Museu Nacional d'Art de Catalunya"
+        }
+      }
+    }
+  ]
+}

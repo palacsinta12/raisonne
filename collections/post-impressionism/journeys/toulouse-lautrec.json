@@ -1,0 +1,25 @@
+{
+  "id": "toulouse-lautrec-montmartre",
+  "order": 2,
+  "title": "Toulouse-Lautrec: twenty years in Montmartre",
+  "subtitle": "From a count's family in Albi to the cabarets of the hill, and a last summer in Gironde",
+  "artist": "Henri de Toulouse-Lautrec",
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {"title": "Henri de Toulouse-Lautrec (Wikipedia, en)", "url": "https://en.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"}
+  ],
+  "stops": [
+    {"place": "Albi", "years": "1864",
+     "text": "Henri de Toulouse-Lautrec was born in 1864 in Albi, in the south of France, the first child of an aristocratic family. At 13 and 14 he broke both thigh bones; they never healed properly, and his legs stopped growing.",
+     "works": {"artists": ["Henri de Toulouse-Lautrec"], "places": ["Albi"]}},
+    {"place": "Montmartre", "years": "1882–1901",
+     "text": "In 1882 he came back to Paris to study with Léon Bonnat, then at Fernand Cormon's studio, where he met Émile Bernard and Vincent van Gogh. Montmartre, the bohemian hill of artists and writers, became the place he rarely left for twenty years. From 1885 he showed his work at Aristide Bruant's cabaret, the Mirliton. {count} works in the catalog were made here.",
+     "works": {"artists": ["Henri de Toulouse-Lautrec"], "places": ["Montmartre", "Paris"]}},
+    {"place": "Neuilly-sur-Seine", "years": "1899",
+     "text": "His health broke down under alcoholism and syphilis. Committed for three months to a sanatorium in Neuilly-sur-Seine, he drew 39 circus portraits.",
+     "works": {"artists": ["Henri de Toulouse-Lautrec"], "places": ["Neuilly-sur-Seine"]}},
+    {"place": "Saint-André-du-Bois", "years": "1901",
+     "text": "A stroke in March 1901 left him paralysed in the legs. He died on 9 September 1901, aged 36, at his mother's estate, the Château Malromé, and is buried at Verdelais nearby."}
+  ]
+}

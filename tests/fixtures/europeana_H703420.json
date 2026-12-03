@@ -1,0 +1,254 @@
+{
+ "item": {
+  "id": "/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+  "title": [
+   "The Rock in the Pond",
+   "La piedra del lago",
+   "El roc de l'estany"
+  ],
+  "dcCreator": [
+   "https://catalonica.bnc.cat/catalonicahub/lod/H703420#ent3",
+   "Joaquim Mir",
+   "Joaquim Mir",
+   "Joaquim Mir"
+  ],
+  "dataProvider": [
+   "National Museum of Art of Catalonia"
+  ],
+  "type": "IMAGE"
+ },
+ "record": {
+  "object": {
+   "proxies": [
+    {
+     "about": "/proxy/europeana/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "dcIdentifier": {
+      "def": [
+       "https://catalonica.bnc.cat/catalonicahub/lod/H703420#ent0"
+      ]
+     },
+     "dctermsCreated": {
+      "def": [
+       "#1903%7E",
+       "#1903%7E",
+       "#1903%7E"
+      ]
+     },
+     "proxyIn": [
+      "/aggregation/europeana/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0"
+     ],
+     "proxyFor": "/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "lineage": [
+      "/proxy/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0"
+     ],
+     "edmType": "IMAGE",
+     "europeanaProxy": true
+    },
+    {
+     "about": "/proxy/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "dcCreator": {
+      "def": [
+       "https://catalonica.bnc.cat/catalonicahub/lod/H703420#ent3"
+      ],
+      "en": [
+       "Joaquim Mir"
+      ],
+      "es": [
+       "Joaquim Mir"
+      ],
+      "ca": [
+       "Joaquim Mir"
+      ]
+     },
+     "dcIdentifier": {
+      "def": [
+       "H703420"
+      ]
+     },
+     "dcRights": {
+      "def": [
+       "Museu Nacional d'Art de Catalunya"
+      ]
+     },
+     "dcSubject": {
+      "en": [
+       "painting"
+      ],
+      "es": [
+       "pintura"
+      ],
+      "ca": [
+       "pintura"
+      ]
+     },
+     "dcTitle": {
+      "en": [
+       "The Rock in the Pond"
+      ],
+      "es": [
+       "La piedra del lago"
+      ],
+      "ca": [
+       "El roc de l'estany"
+      ]
+     },
+     "dcType": {
+      "def": [
+       "https://catalonica.bnc.cat/catalonicahub/lod/H703420#ent2"
+      ],
+      "en": [
+       "painting (visual work)"
+      ],
+      "es": [
+       "pintura (obra visual)"
+      ],
+      "ca": [
+       "pintura (obra visual)"
+      ]
+     },
+     "dctermsCreated": {
+      "en": [
+       "c. 1903"
+      ],
+      "es": [
+       "c. 1903"
+      ],
+      "ca": [
+       "c. 1903"
+      ]
+     },
+     "dctermsExtent": {
+      "en": [
+       "102 x 128 cm"
+      ],
+      "es": [
+       "102 x 128 cm"
+      ],
+      "ca": [
+       "102 x 128 cm"
+      ]
+     },
+     "dctermsMedium": {
+      "en": [
+       "Oil on canvas"
+      ],
+      "es": [
+       "Óleo sobre lienzo"
+      ],
+      "ca": [
+       "Oli sobre tela"
+      ]
+     },
+     "dctermsProvenance": {
+      "en": [
+       "Purchased at the '5th International Exhibition of Fine Arts and Artistic Industries', Barcelona, 1907"
+      ],
+      "es": [
+       "Adquisición en la «V Exposición Internacional de Bellas Artes e Industrias Artísticas» de Barcelona, 1907"
+      ],
+      "ca": [
+       "Adquisició a la «V Exposició Internacional de Belles Arts i Indústries Artístiques» de Barcelona, 1907"
+      ]
+     },
+     "edmCurrentLocation": {
+      "def": [
+       "https://catalonica.bnc.cat/catalonicahub/lod/H703420#ent4"
+      ]
+     },
+     "proxyIn": [
+      "/aggregation/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0"
+     ],
+     "proxyFor": "/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "edmType": "IMAGE",
+     "europeanaProxy": false
+    }
+   ],
+   "aggregations": [
+    {
+     "about": "/aggregation/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "edmDataProvider": {
+      "def": [
+       "http://data.europeana.eu/organization/4226"
+      ]
+     },
+     "edmIsShownBy": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H703420/portraitMedia",
+     "edmIsShownAt": "https://www.museunacional.cat/en/permalink/H703420",
+     "edmObject": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H703420/portraitMedia",
+     "edmProvider": {
+      "def": [
+       "http://data.europeana.eu/organization/4689"
+      ]
+     },
+     "edmRights": {
+      "def": [
+       "http://creativecommons.org/licenses/by-nc/4.0/"
+      ]
+     },
+     "edmUgc": "false",
+     "aggregatedCHO": "/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0",
+     "webResources": [
+      {
+       "about": "https://www.museunacional.cat/en/permalink/H703420",
+       "textAttributionSnippet": "(en) The Rock in the Pond - https://www.europeana.eu/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0. Mir Trinxet, Joaquim; (en) Joaquim Mir. Museu Nacional d'Art de Catalunya - https://www.museunacional.cat/en/permalink/H703420. CC BY-NC - http://creativecommons.org/licenses/by-nc/4.0/",
+       "htmlAttributionSnippet": "<link rel='stylesheet' type='text/css' href='null'/><dl class='europeana-attribution' lang='en'><dt>Title</dt><dd lang='en'><a href='http://data.europeana.eu/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0' target='_blank' rel='noopener'>The Rock in the Pond</a></dd><dt>Creator</dt><dd lang=''>Mir Trinxet, Joaquim</dd><dd lang='en'>Joaquim Mir</dd><dt>Institution</dt><dd lang=''><a href='https://www.museunacional.cat/en/permalink/H703420' target='_blank' rel='noopener'>Museu Nacional d'Art de Catalunya</a></dd><dt>Country</dt><dd lang=''>Spain</dd><dt>Rights</dt><dd><a href='http://creativecommons.org/licenses/by-nc/4.0/' target='_blank' rel='noopener'><span class='icon-cc'/><span class='icon-by'/><span class='icon-nc'/>CC BY-NC</a></dd></dl>",
+       "ebucoreHasMimeType": "text/html",
+       "ebucoreFileByteSize": 0
+      },
+      {
+       "webResourceEdmRights": {
+        "def": [
+         "http://creativecommons.org/licenses/by-nc/4.0/"
+        ]
+       },
+       "about": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H703420/portraitMedia",
+       "dcFormat": {
+        "def": [
+         "image/jpeg"
+        ]
+       },
+       "textAttributionSnippet": "(en) The Rock in the Pond - https://www.europeana.eu/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0. Mir Trinxet, Joaquim; (en) Joaquim Mir. Museu Nacional d'Art de Catalunya - https://www.museunacional.cat/en/permalink/H703420. CC BY-NC - http://creativecommons.org/licenses/by-nc/4.0/",
+       "htmlAttributionSnippet": "<link rel='stylesheet' type='text/css' href='null'/><dl class='europeana-attribution' lang='en'><dt>Title</dt><dd lang='en'><a href='http://data.europeana.eu/item/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0' target='_blank' rel='noopener'>The Rock in the Pond</a></dd><dt>Creator</dt><dd lang=''>Mir Trinxet, Joaquim</dd><dd lang='en'>Joaquim Mir</dd><dt>Institution</dt><dd lang=''><a href='https://www.museunacional.cat/en/permalink/H703420' target='_blank' rel='noopener'>Museu Nacional d'Art de Catalunya</a></dd><dt>Country</dt><dd lang=''>Spain</dd><dt>Rights</dt><dd><a href='http://creativecommons.org/licenses/by-nc/4.0/' target='_blank' rel='noopener'><span class='icon-cc'/><span class='icon-by'/><span class='icon-nc'/>CC BY-NC</a></dd></dl>",
+       "dctermsIsReferencedBy": [
+        "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0/manifest"
+       ],
+       "ebucoreHasMimeType": "image/jpeg",
+       "ebucoreFileByteSize": 1183087,
+       "ebucoreWidth": 3000,
+       "ebucoreHeight": 2405,
+       "edmHasColorSpace": "sRGB",
+       "edmComponentColor": [
+        "#B8860B",
+        "#9ACD32",
+        "#E9967A",
+        "#006400",
+        "#8FBC8F",
+        "#778899"
+       ],
+       "ebucoreOrientation": "landscape"
+      },
+      {
+       "about": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0/manifest",
+       "rdfType": "http://iiif.io/api/presentation/3#Manifest"
+      }
+     ],
+     "dqvHasQualityAnnotation": [
+      {
+       "created": "2025-10-22T16:30:10.671935358Z",
+       "target": [
+        "/aggregation/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0"
+       ],
+       "body": "http://www.europeana.eu/schemas/epf/contentTier3"
+      },
+      {
+       "created": "2025-10-22T16:30:10.671963761Z",
+       "target": [
+        "/aggregation/provider/1354/https___catalonica_bnc_cat_catalonicahub_lod_H703420_ent0"
+       ],
+       "body": "http://www.europeana.eu/schemas/epf/metadataTierC"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

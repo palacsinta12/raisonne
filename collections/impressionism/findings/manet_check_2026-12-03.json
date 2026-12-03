@@ -1,0 +1,10 @@
+{
+ "_note": "Manet (2026-12-03): the series item excluded and the one duplicate Wikidata pair among the RW numbers given to two items folded, by Claude in the working session. The other 21 RW numbers on two items are different works: in most pairs one is a late pastel whose Rouart & Wildenstein volume II (pastels) number Wikidata files under volume I (Q15619507); left as found and listed in SPEC as a Wikidata correction to propose. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {"target": "wd-Q1212269", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q1212269", "checked_at": "2026-12-03",
+   "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (The Execution of Emperor Maximilian) as a painting series, the group of Manet's versions (Boston, London, Copenhagen, Mannheim), which have their own records; its RW 127 belongs to the Mannheim painting (Q26756023)."}},
+  {"target": "wd-Q43317900", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q43317900", "checked_at": "2026-12-03",
+   "suggest": {"kind": "same_as", "record": "wd-Q114711518",
+    "reason": "[Claude in-session, high confidence] Le chien 'Donki' (Q43317900, collection 'unknown value') and Le chien Donki (Q114711518, Ann & Gordon Getty Collection) are one painting: same title, year 1876, oil on canvas, RW 254, and size 32.5 x 25.5 vs 32.7 x 25 cm. Folded into the item that names the holder."}}
+ ]
+}

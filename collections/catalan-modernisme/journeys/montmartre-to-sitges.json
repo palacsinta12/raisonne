@@ -1,0 +1,114 @@
+{
+  "id": "montmartre-to-sitges",
+  "order": 2,
+  "title": "Casas and Rusiñol: from Montmartre to Sitges",
+  "subtitle": "Two friends, a windmill in Paris and a house by the sea",
+  "artist": null,
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {
+      "title": "Ramon Casas (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Ramon_Casas"
+    },
+    {
+      "title": "Santiago Rusiñol (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Rusiñol"
+    },
+    {
+      "title": "Santiago Rusiñol i Prats (Viquipèdia, ca)",
+      "url": "https://ca.wikipedia.org/wiki/Santiago_Rusiñol_i_Prats"
+    }
+  ],
+  "stops": [
+    {
+      "place": "Paris",
+      "years": "1881–1889",
+      "text": "In 1881, still in his teens, Ramon Casas began his first stay in Paris and studied at the Carolus-Duran academy. For years he spent most autumns and winters there. Rusiñol came to study in Paris in 1889.",
+      "works": {
+        "artists": [
+          "Ramon Casas",
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Paris"
+        ],
+        "to": 1889
+      }
+    },
+    {
+      "place": "Montmartre",
+      "years": "1890s",
+      "text": "After travelling through Catalonia together in 1889, the two friends lived at the Moulin de la Galette in Montmartre with Miquel Utrillo and Ramon Canudas. Rusiñol wrote about it in the series 'Desde el Molino' for La Vanguardia; Casas drew the illustrations.",
+      "works": {
+        "artists": [
+          "Ramon Casas",
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Montmartre",
+          "Paris"
+        ],
+        "from": 1890,
+        "to": 1899
+      }
+    },
+    {
+      "place": "Barcelona",
+      "years": "1890",
+      "text": "In 1890 they showed together at the Sala Parés in Barcelona, with the sculptor Enric Clarasó. Rusiñol was a regular at the gatherings of Els Quatre Gats, the café where a young Picasso also turned up.",
+      "works": {
+        "artists": [
+          "Ramon Casas",
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Barcelona"
+        ],
+        "from": 1890,
+        "to": 1903
+      }
+    },
+    {
+      "place": "Sitges",
+      "years": "from 1893",
+      "text": "In 1893 Rusiñol set up his studio in Sitges, the Cau Ferrat, named after his collection of old ironwork. Sitges became a meeting point of Modernisme, with 'festes modernistes' that mixed theatre, poetry, painting and music.",
+      "works": {
+        "artists": [
+          "Ramon Casas",
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Sitges"
+        ]
+      }
+    },
+    {
+      "place": "Granada",
+      "years": "1895–1917",
+      "text": "Gardens became one of Rusiñol's great subjects, later gathered as the 'Jardins d'Espanya'. Granada appears again and again in his titles: {count} works in the catalog.",
+      "works": {
+        "artists": [
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Granada",
+          "Víznar"
+        ]
+      }
+    },
+    {
+      "place": "Aranjuez",
+      "years": "1907–1931",
+      "text": "Rusiñol travelled all his life. He died in Aranjuez in 1931, among gardens he had painted many times; the President of the Republic, Manuel Azaña, led his official funeral in Madrid.",
+      "works": {
+        "artists": [
+          "Santiago Rusiñol"
+        ],
+        "places": [
+          "Aranjuez"
+        ]
+      }
+    }
+  ]
+}

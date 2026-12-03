@@ -1,0 +1,135 @@
+# A collection: a movement, exhibition or museum the catalog covers.
+# M10 (owner, 2026-11-29; order and Manet decided 2026-11-30): Monet, Sisley, Caillebotte, Pissarro, Morisot,
+# Degas, Cassatt, Renoir and Manet, one painter at a time, each measured against a catalogue raisonné.
+# Discovered through Wikidata and the English Wikipedia lists of paintings, like Post-Impressionism; see SPEC
+# "M10 assessment" for how complete those sources are per painter.
+id = "impressionism"
+kind = "movement"
+name = "Impressionism"
+title = "Light, weather and modern Paris"
+description = """The Impressionists, one painter at a time: Monet's series of haystacks, cathedrals and water \
+lilies first. From Wikidata, Wikipedia and Wikimedia Commons, linked to the best images, never copied."""
+sources = ["wikidata"]
+title_langs = ["en", "fr", "de", "it", "es", "nl", "ca"]
+
+# M10, added 2026-11-30. Wildenstein's catalogue (W): Wikidata files the numbers under two items, the
+# 1974-1991 volumes (Q17441029, 1,160 numbers) and the 1996 edition (Q102418979, 46), with one numbering
+# (the 1996 edition adds lettered numbers such as 5a and 63/1), so both count as W. The English Wikipedia
+# list gives W numbers for 1,818 rows ("W.1", medium after the number). Size 1983: the highest number either
+# source holds (2026-12-01); a lower bound, so the missing list may include numbers the catalogue never used.
+[[artists]]
+name = "Claude Monet"
+wikidata_id = "Q296"
+discover = true
+wikipedia_lists = ["List of paintings by Claude Monet"]
+catalogues = [
+  { code = "W", wikidata_id = "Q17441029", also_wikidata_ids = ["Q102418979"], size = 1983 },
+]
+
+# M10, added 2026-12-01 (overnight). Daulte 1959 (D, Q15618746): 587 numbers on Wikidata, the highest 884;
+# three works say "Non-D" (not in Daulte), which is not a number and is skipped. The English Wikipedia list
+# of paintings (325 rows) has no catalogue column, so it cannot add numbered works and is not read.
+# Size 884: the highest number held, a lower bound.
+[[artists]]
+name = "Alfred Sisley"
+wikidata_id = "Q175130"
+discover = true
+catalogues = [
+  { code = "D", wikidata_id = "Q15618746", size = 884 },
+]
+
+# M10, added 2026-12-01. Berhaut 1994 (B, Q113997009): 220 works on Wikidata. Berhaut 1978 (Q123995133, 8 works)
+# numbers differently and is not counted. The English Wikipedia list (345 rows in three tables, Image | Name |
+# Year | H x W | Location | Cat No) gives bare Berhaut 1994 numbers (336 distinct, highest 546), read as B.
+# Size 563: the highest number either source holds (2026-12-01, from Wikidata); a lower bound.
+[[artists]]
+name = "Gustave Caillebotte"
+wikidata_id = "Q295144"
+discover = true
+wikipedia_lists = [{ page = "List of paintings by Gustave Caillebotte", code = "B" }]
+catalogues = [
+  { code = "B", wikidata_id = "Q113997009", size = 563 },
+]
+
+# M10, added 2026-12-01. Pissarro & Durand-Ruel Snollaerts 2005 (PDRS), the Wildenstein Institute's critical
+# catalogue, one numbering in three volumes: Wikidata files the numbers under the work (Q22300190, 4 works) and
+# the volumes (I Q22300219, II Q21601983, III Q22016594; ~710 works). The English Wikipedia list (10 tables:
+# Image | French Title | English Title | Year | H × W (cm) | Collection | Cat No) gives bare PDRS numbers (checked:
+# 135 of 137 rows whose image is on a numbered Wikidata item agree). Pissarro & Venturi 1939 (Wikidata item
+# Q19311510, labelled "List of paintings by Camille Pissarro", 631 works) numbers differently and is not counted.
+# Size 1528: the highest number either source holds (2026-12-01, Wikidata); a lower bound.
+[[artists]]
+name = "Camille Pissarro"
+wikidata_id = "Q134741"
+discover = true
+wikipedia_lists = [{ page = "List of paintings by Camille Pissarro", code = "PDRS" }]
+catalogues = [
+  { code = "PDRS", wikidata_id = "Q22300190", also_wikidata_ids = ["Q22300219", "Q21601983", "Q22016594"], size = 1528 },
+]
+
+# M10, added 2026-12-01. Bataille & Wildenstein 1961 (BW, Q113993030): 98 works numbered on Wikidata. No English
+# Wikipedia list of her paintings and no free online catalogue (SPEC "M10 assessment"), so the goal is "everything
+# on Wikidata, triaged, gap measured". BW covers paintings, pastels, watercolours and drawings. Size 711: the
+# highest number Wikidata holds (2026-12-01); a lower bound.
+[[artists]]
+name = "Berthe Morisot"
+wikidata_id = "Q105320"
+discover = true
+catalogues = [
+  { code = "BW", wikidata_id = "Q113993030", size = 711 },
+]
+
+# M10, added 2026-12-02. Lemoisne 1946-1949 (L, "Degas et son œuvre", Q125144673): 336 numbers on Wikidata (some
+# written with the volume, "I-142"). Michel Schulman's digital catalogue raisonné (MS, Q124998203): 367 numbers on
+# Wikidata ("MS-821"). His catalogue itself (degas-catalogue.com) is not copied until he agrees (owner, 2026-12-02):
+# each MS number only gets a link to its page there (`url`). Size 1466: the highest Lemoisne number (his concordance
+# of Lemoisne, read once to count: 1,545 entries numbered to 1466 with ~60 "bis" numbers). Minervino 1970
+# (Q109287541) numbers differently and is not counted. No English Wikipedia list.
+[[artists]]
+name = "Edgar Degas"
+wikidata_id = "Q46373"
+discover = true
+catalogues = [
+  { code = "L", wikidata_id = "Q125144673", size = 1466 },
+  { code = "MS", wikidata_id = "Q124998203", url = "https://www.degas-catalogue.com/en/artworks/{}" },
+]
+
+# M10, added 2026-12-02. Breeskin 1970 (B, "Mary Cassatt: A Catalogue Raisonné of the Oils, Pastels, Watercolors and
+# Drawings", Q142319793; the M10 assessment first called it the Adelson online catalogue): 42 numbers on Wikidata,
+# the highest 997. The Adelson online catalogue is open only to scholars and museums. Bullard 1972 (Q87251908, 20
+# works) is an exhibition catalogue, not counted. The English Wikipedia list (40 rows) has no catalogue column and is
+# not read. Size 997: the highest number Wikidata holds; a lower bound.
+[[artists]]
+name = "Mary Cassatt"
+wikidata_id = "Q173223"
+discover = true
+catalogues = [
+  { code = "B", wikidata_id = "Q142319793", size = 997 },
+]
+
+# M10, added 2026-12-02. No complete catalogue raisonné is on Wikidata (Dauberville's is not). Fezzi 1972 (Fezzi,
+# "L'opera completa di Renoir nel periodo impressionista, 1869-1883", Q15311532) covers those years only: 353
+# numbers, the highest 770. Daulte 1971 (Daulte, vol. 1, figures 1860-1890, Q15311505): 38 numbers, counted without a
+# size. The English Wikipedia list (156 rows) has no catalogue column and is not read. Size 770: the highest Fezzi
+# number Wikidata holds; a lower bound for a catalogue of part of his work.
+[[artists]]
+name = "Pierre-Auguste Renoir"
+wikidata_id = "Q39931"
+discover = true
+catalogues = [
+  { code = "Fezzi", wikidata_id = "Q15311532", size = 770 },
+  { code = "Daulte", wikidata_id = "Q15311505" },
+]
+
+# M10, added 2026-12-02 (owner, 2026-11-30: "add him, in the future we can change it"). Rouart & Wildenstein 1975,
+# vol. I, paintings (RW, Q15619507): 324 numbers on Wikidata, the highest 586 (23 numbers on two items, mostly
+# versions and the two sides of a canvas). Rouart & Orienti 1970 (Tout l'oeuvre peint, Q15619771) and Jamot &
+# Wildenstein 1932 (Q15619449) number differently and are not counted. The English Wikipedia list (91 rows) has no
+# catalogue column and is not read. Size 586: the highest number Wikidata holds; a lower bound.
+[[artists]]
+name = "Édouard Manet"
+wikidata_id = "Q40599"
+discover = true
+catalogues = [
+  { code = "RW", wikidata_id = "Q15619507", size = 586 },
+]

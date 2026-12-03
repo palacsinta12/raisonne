@@ -1,0 +1,10 @@
+{"query": {"pages": {
+  "1": {"title": "File:Painting.jpg", "imageinfo": [{
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Painting.jpg?utm_source=x",
+    "width": 6109, "height": 5316, "mime": "image/jpeg",
+    "extmetadata": {"LicenseShortName": {"value": "CC BY-SA 4.0 <i>(exact text)</i>"},
+                    "LicenseUrl": {"value": "https://creativecommons.org/licenses/by-sa/4.0"}}}]},
+  "2": {"title": "File:Catalogue.pdf", "imageinfo": [{
+    "url": "https://upload.wikimedia.org/x.pdf", "width": 100, "height": 100, "mime": "application/pdf"}]}
+}}}

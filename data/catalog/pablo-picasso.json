@@ -1,0 +1,250 @@
+{
+  "works": [
+    {
+      "id": "bm-2",
+      "artist": "Pablo Picasso",
+      "title_de": "Kopf einer jungen Frau",
+      "title_original": "Buste de jeune femme",
+      "title_alt": [
+        "Head of a Young Woman"
+      ],
+      "year": "1906",
+      "date": {
+        "earliest": "1906",
+        "latest": "1906",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Öl auf Leinwand",
+      "dimensions_cm": "54 x 42",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía",
+      "collections": [
+        "barcelona-moderna"
+      ],
+      "exhibited_in": "barcelona-moderna",
+      "wikidata_id": "Q22329824",
+      "match_candidates": [
+        {
+          "wikidata_id": "Q22329824",
+          "score": 1.0,
+          "title_exact": true,
+          "year": true,
+          "dimensions": true,
+          "lender": true,
+          "dims_conflict": false,
+          "reasons": [
+            "title exact",
+            "year",
+            "dimensions",
+            "lender"
+          ],
+          "labels": {
+            "en": "Head of a Young Woman"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q134384120",
+          "score": 0.551,
+          "title_exact": false,
+          "year": false,
+          "dimensions": true,
+          "lender": false,
+          "dims_conflict": false,
+          "reasons": [
+            "title similarity 0.72",
+            "dimensions"
+          ],
+          "labels": {
+            "fr": "Buste de femme, 1907"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q20882092",
+          "score": 0.492,
+          "title_exact": false,
+          "year": true,
+          "dimensions": false,
+          "lender": false,
+          "dims_conflict": false,
+          "reasons": [
+            "title similarity 0.83",
+            "year"
+          ],
+          "labels": {
+            "en": "Head of a Woman"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q133932957",
+          "score": 0.492,
+          "title_exact": false,
+          "year": true,
+          "dimensions": false,
+          "lender": false,
+          "dims_conflict": true,
+          "reasons": [
+            "title similarity 0.83",
+            "year"
+          ],
+          "labels": {
+            "en": "Head of a Woman"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q42882853",
+          "score": 0.426,
+          "title_exact": false,
+          "year": true,
+          "dimensions": false,
+          "lender": false,
+          "dims_conflict": true,
+          "reasons": [
+            "title similarity 0.65",
+            "year"
+          ],
+          "labels": {
+            "en": "Head of a Boy"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "source": "web",
+          "via": "web: https://www.museoreinasofia.es/en/collections/artwork/buste-de-jeune-femme-head-young-woman",
+          "url": "https://www.museoreinasofia.es/en/collections/artwork/buste-de-jeune-femme-head-young-woman",
+          "kind": "lender_page"
+        },
+        {
+          "url": "https://www.museoreinasofia.es/colecciones/obra/buste-de-jeune-femme-busto-de-mujer-joven",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": "copyrighted (Wikidata P6216 copyright status)",
+      "notes": [
+        "Reina Sofía page: 'Buste de jeune femme (Head of a Young Woman)', 1906 (Fall), oil on canvas, 54 x 42 cm, reg. DE02357: year, size and lender match. Wikidata Q22329824 (same registration number) is the match; pick it in review. The page shows an image but gives no image-specific rights statement and no zoom or download; link only. [https://www.museoreinasofia.es/en/collections/artwork/buste-de-jeune-femme-head-young-woman]"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Jaime Botín",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q5924938"
+        },
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": {
+        "text": "Head of a Young Woman is a 1906 oil painting by Pablo Picasso. It depicts the portrait of a young woman with long, dark hair. The painting dates from Picasso's Rose Period, during a trip that he made to the Catalan village of Gósol. It was owned by Spanish banker Jaime Botín until it was seized by the Spanish state in 2015. It is now housed at the Museo Nacional Centro de Arte Reina Sofía, in Madrid.",
+        "url": "https://en.wikipedia.org/wiki/Head_of_a_Young_Woman",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Wikipedia (en), 'Head of a Young Woman'"
+      },
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "title_de": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "year": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "medium": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "dimensions_cm": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "lender": {
+          "source": "csv",
+          "checked_at": "2026-11-21T01:35:02+00:00"
+        },
+        "exhibited_in": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "title_original": {
+          "source": "web",
+          "checked_at": "2026-11-14T21:21:06+00:00"
+        },
+        "copyright_note": {
+          "source": "wikidata",
+          "checked_at": "2026-11-14T21:21:06+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:23:30+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-14T21:52:03+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "wikipedia": {
+          "source": "web",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:09+00:00"
+        }
+      }
+    }
+  ]
+}

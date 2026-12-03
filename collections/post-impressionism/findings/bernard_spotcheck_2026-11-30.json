@@ -1,0 +1,15 @@
+{
+  "_note": "Émile Bernard spot-check by Claude in the working session (owner decision 2026-11-29: AI does the spot-checks). 25 random records with an image (seed 20261130): all 25 images show the work the record names. Left as found, not changed: two dates disagree with the image file names on Commons (wd-Q138783041 Roses: Wikidata 1888, file 1901; wd-Q138752843 Irène: Wikidata 1924, file 1926). Source llm: applied automatically and flagged, never confirmed.",
+  "findings": [
+    {
+      "target": "wd-Q26294560",
+      "source": "llm",
+      "source_url": "https://www.wikidata.org/wiki/Q26294560",
+      "checked_at": "2026-11-30",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session spot-check, high confidence] Wikidata types this item as a church building (Église de Saint-Malo-de-Phily); its image is a photograph of the church. It is a building, not a work by the painter Émile Bernard."
+      }
+    }
+  ]
+}

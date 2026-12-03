@@ -1,0 +1,16 @@
+{
+  "_note": "Disagreements between sources found while reading them (by Claude, 2026-11-21). Each entry says what was read where. Shown in data/factcheck.json under `sources`; nothing in the catalog is changed by them.",
+  "entries": [
+    {"artist": "Joaquim Mir", "field": "died",
+     "message": "Date of death: English Wikipedia says 8 April 1940; the Catalan Viquipèdia lead says 27 April 1940 and its biography section 28 April 1940 (all in Barcelona).",
+     "sources": ["https://en.wikipedia.org/wiki/Joaquim_Mir", "https://ca.wikipedia.org/wiki/Joaquim_Mir_i_Trinxet"],
+     "read": "2026-11-21", "source": "web"},
+    {"artist": "Joaquim Mir", "field": "life",
+     "message": "End of the Mallorca period: English Wikipedia speaks of an accident in 1905; the Catalan Viquipèdia of a crisis in 1904, followed by treatment at the Institut Pere Mata in Reus.",
+     "sources": ["https://en.wikipedia.org/wiki/Joaquim_Mir", "https://ca.wikipedia.org/wiki/Joaquim_Mir_i_Trinxet"],
+     "read": "2026-11-21", "source": "web"},
+    {"artist": "Hermen Anglada Camarasa", "field": "died",
+     "message": "Place of death: Wikidata says Port de Pollença; English Wikipedia says Pollença (the town; Port de Pollença is part of the municipality).",
+     "sources": ["https://en.wikipedia.org/wiki/Hermenegildo_Anglada_Camarasa"], "read": "2026-11-21", "source": "web"}
+  ]
+}

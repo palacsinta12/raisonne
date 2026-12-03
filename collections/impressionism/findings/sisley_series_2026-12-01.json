@@ -1,0 +1,7 @@
+{
+  "_note": "Sisley: the one Wikidata item typed 'painting series' (overnight 2026-12-01), excluded before matching as for Monet. Source llm: applied automatically and flagged, never confirmed.",
+  "findings": [
+    {"target": "wd-Q85394271", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q85394271", "checked_at": "2026-12-01",
+     "suggest": {"kind": "not_a_work", "reason": "[Claude in-session, high confidence] Wikidata types this item (Marly series) as a painting series, a group of works rather than one object; the paintings in it have their own records."}}
+  ]
+}

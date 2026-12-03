@@ -1,0 +1,118 @@
+{
+  "id": "museums",
+  "order": 3,
+  "title": "Where Modernisme lives now",
+  "subtitle": "A museum tour: the houses, libraries and abbeys that keep these works today",
+  "artist": null,
+  "text_source": "llm",
+  "written": "2026-11-21",
+  "sources": [
+    {
+      "title": "Santiago Rusiñol (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Rusiñol"
+    },
+    {
+      "title": "Maricel Museum (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Maricel_Museum"
+    },
+    {
+      "title": "Biblioteca Museu Víctor Balaguer (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Biblioteca_Museu_Víctor_Balaguer"
+    },
+    {
+      "title": "Museum of Montserrat (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Montserrat"
+    },
+    {
+      "title": "Museu d'Art Jaume Morera (Viquipèdia, ca)",
+      "url": "https://ca.wikipedia.org/wiki/Museu_d'Art_Jaume_Morera"
+    },
+    {
+      "title": "Xavier Gosé (Wikipedia, en)",
+      "url": "https://en.wikipedia.org/wiki/Xavier_Gosé"
+    },
+    {
+      "title": "Joaquim Mir i Trinxet (Viquipèdia, ca)",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Mir_i_Trinxet"
+    }
+  ],
+  "stops": [
+    {
+      "place": "h-mnac",
+      "title": "Museu Nacional d'Art de Catalunya",
+      "text": "In the Palau Nacional on Montjuïc, the national museum holds by far the most works in this catalog: {count}, from oil paintings to the drawings, prints and posters of its cabinet of drawings and prints.",
+      "works": {
+        "places": [
+          "h-mnac"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-cau-ferrat",
+      "title": "Cau Ferrat, Sitges",
+      "text": "Rusiñol's own house and studio in Sitges, named after his collection of old ironwork, is now a museum of his collections and his work: {count} works in this catalog.",
+      "works": {
+        "places": [
+          "h-cau-ferrat"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-maricel",
+      "title": "Museu de Maricel, Sitges",
+      "text": "Next door, Maricel has housed the 'Vila de Sitges' collection since 1995: some fifty works by artists born in Sitges or closely tied to it.",
+      "works": {
+        "places": [
+          "h-maricel"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-balaguer",
+      "title": "Biblioteca Museu Víctor Balaguer, Vilanova i la Geltrú",
+      "text": "Founded in 1884 by Víctor Balaguer as a library and museum in one temple-shaped building; since 2000 its museum has been part of the MNAC. {count} works in this catalog.",
+      "works": {
+        "places": [
+          "h-balaguer"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-montserrat",
+      "title": "Museu de Montserrat",
+      "text": "Inside the abbey, alongside an Egyptian sarcophagus and Byzantine icons, hangs one of the finest collections of Catalan painting: Fortuny, Rusiñol, Casas, Nonell, Mir, Anglada Camarasa and more. {count} works in this catalog.",
+      "works": {
+        "places": [
+          "h-montserrat"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-abello",
+      "title": "Museu Abelló, Mollet del Vallès",
+      "text": "{count} works in this catalog are in Mollet del Vallès, among them a fragment of Mir's murals for his uncle's Casa Trinxet.",
+      "works": {
+        "places": [
+          "h-abello"
+        ],
+        "lens": "held"
+      }
+    },
+    {
+      "place": "h-morera",
+      "title": "Museu d'Art Jaume Morera, Lleida",
+      "text": "Lleida's museum of modern art opened in 1917; Gosé's paintings were its first major acquisition. In 2024 it moved into the restored old Audiència building on the Rambla de Ferran. {count} works in this catalog.",
+      "works": {
+        "places": [
+          "h-morera"
+        ],
+        "lens": "held"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+# A collection: a movement, exhibition or museum the catalog covers.
+# Adding a new collection means adding a file like this one, not new code.
+id = "catalan-modernisme"
+kind = "movement"
+name = "Catalan Modernisme"
+title = "The painters of a modern Barcelona"
+description = """An index of where these works live and the best images of them, from Wikidata, \
+Wikimedia Commons, Europeana and archive inventories. Pick a painter, or just wander the wall."""
+# Sources the pipeline uses to find an artist's works (in this order).
+sources = ["wikidata", "commons", "europeana"]
+
+# discover = true: find every work by this artist. false: only works already in the catalog
+# (for example exhibition loans) belong to this collection too.
+[[artists]]
+name = "Joaquim Mir"
+wikidata_id = "Q1357729"
+commons_category = "Works by Joaquim Mir"
+discover = true
+
+[[artists]]
+name = "Santiago Rusiñol"
+wikidata_id = "Q366930"
+commons_category = "Works by Santiago Rusiñol"
+discover = true
+
+[[artists]]
+name = "Ramon Casas"
+wikidata_id = "Q725681"
+commons_category = "Works by Ramon Casas"
+discover = true
+
+[[artists]]
+name = "Hermen Anglada Camarasa"
+wikidata_id = "Q1343042"
+# No "Works by" category on Commons: the person category, so photos of him land in needs_review.
+commons_category = "Hermenegildo Anglada Camarasa"
+discover = true
+
+[[artists]]
+name = "Isidre Nonell"
+wikidata_id = "Q1393742"
+commons_category = "Art works by Isidre Nonell"
+discover = true
+
+# Added 2026-11-15 (owner: "Nonell, then Camarasa, then all the others").
+[[artists]]
+name = "Joan Brull"
+wikidata_id = "Q3544236"
+commons_category = "Art works by Joan Brull i Vinyoles"
+discover = true
+
+[[artists]]
+name = "Eliseu Meifrèn"
+wikidata_id = "Q8774927"
+commons_category = "Art works by Eliseu Meifrèn"
+discover = true
+
+[[artists]]
+name = "Lluïsa Vidal"
+wikidata_id = "Q10530812"
+commons_category = "Art works by Lluïsa Vidal i Puig"
+discover = true
+
+[[artists]]
+name = "Xavier Gosé"
+wikidata_id = "Q9011246"
+# His magazine illustrations have their own Commons categories, which discovery does not walk. Those that
+# arrive anyway are kept as kind 'illustration' (medium "magazine illustration"), hidden in the explorer unless
+# chosen in the kind filter (owner, 2026-11-29).
+commons_category = "Art works by Xavier Gosé"
+discover = true
+
+[[artists]]
+name = "Ricard Canals"
+wikidata_id = "Q4892625"
+# No works category on Commons: the person category, so photos of him land in needs_review.
+commons_category = "Ricard Canals i Llambí"
+discover = true
+
+[[artists]]
+name = "Joaquim Sunyer"
+wikidata_id = "Q1392811"
+# No Commons category: Wikidata only.
+discover = true
+
+[[artists]]
+name = "Alexandre de Riquer"
+wikidata_id = "Q4720922"
+commons_category = "Art works by Alexandre de Riquer"
+discover = true

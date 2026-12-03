@@ -1,0 +1,1893 @@
+{
+ "_note": "Seurat records from the English Wikipedia list of paintings (Courthion 1980 numbers), triaged by Claude in the session on 2026-11-29: folded into the existing record (same image file, or same title and holder) or kept. Source llm.",
+ "findings": [
+  {
+   "target": "wplist-georges-seurat-c-1",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19607558",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Angélique' (Courthion 1980 no. 1, Norton Simon Museum, Pasadena) is Wikidata Q19607558 'Angélica' (Museu Norton Simon): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-10",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 10 (Unknown); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-100",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 100 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-101",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19838019",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Seine at Courbevoie' (Courthion 1980 no. 101) shows the same Commons image file as wd-Q19838019 ('The Seine at Courbevoie'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-102",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3888858",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Paysage rose' (Courthion 1980 no. 102, Musée d'Orsay, Paris) is Wikidata Q3888858 'Paysage rose' (Museu d'Orsay): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-103",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 103 (Unknown); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-105",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 105 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-106",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q50816044",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Rue St Vincent, Paris in Spring' (Courthion 1980 no. 106) shows the same Commons image file as wd-Q50816044 ('The Rue St. Vincent, Paris, in Spring'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-107",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q18600244",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The bridge at Bineau' (Courthion 1980 no. 107) shows the same Commons image file as wd-Q18600244 ('The Bridge at Bineau'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-110",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189720",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for La Grande Jatte' (Courthion 1980 no. 110) shows the same Commons image file as wd-Q20189720 ('La Grande Jatte (Study II)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-111",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q141155817",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Figures on the banks of the Seine and in the boat' (Courthion 1980 no. 111) shows the same Commons image file as wd-Q141155817 ('Studie zu »La Grande Jatte«'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-113",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 113 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-114",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 114 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-115",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20186455",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for A Sunday on La Grande Jatte' (Courthion 1980 no. 115) shows the same Commons image file as wd-Q20186455 ('Group of characters'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-116",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 116 (National Gallery, London); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-117",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 117 (Musée d'Orsay, Paris); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-118",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 118 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-119",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 119 (Barnes Foundation, Philadelphia); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-12",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3965263",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Forest at Pontaubert' (Courthion 1980 no. 12) shows the same Commons image file as wd-Q3965263 ('The Forest at Pontaubert'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-120",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 120 (Musée d'Orsay, Paris); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-121",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 121 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-122",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 122 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-123",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 123 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-126",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 126 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-127",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26691806",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for La Grande Jatte' (Courthion 1980 no. 127) shows the same Commons image file as wd-Q26691806 ('La Grande Jatte (Study VI)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-128",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20268413",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Oil Sketch for La Grande Jatte' (Courthion 1980 no. 128, Art Institute of Chicago) is Wikidata Q20268413 'Oil Sketch for \"La Grande Jatte\"' (Institut d'Art de Chicago): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-129",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 129 (Stiftung Sammlung E. G. Bührle, Zürich); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-13",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 13 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-130",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q96098657",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'View of the Grande Jatte' (Courthion 1980 no. 130) shows the same Commons image file as wd-Q96098657 ('Landscape, Ile de la Grande-Jatte'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-131",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q70781282",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Seated Figures' (Courthion 1980 no. 131) shows the same Commons image file as wd-Q70781282 ('Seated Figures, Study for La Grande Jatte'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-132",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 132 (Albright-Knox Art Gallery, Buffalo); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-133",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 133 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-134",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 134 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-135",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 135 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-137",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 137 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-138",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3713920",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Walk with Monkey' (Courthion 1980 no. 138) shows the same Commons image file as wd-Q3713920 ('Woman with a Monkey'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-140",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q119145067",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Promenading Couple' (Courthion 1980 no. 140) shows the same Commons image file as wd-Q119145067 ('Study for 'A Sunday on the Island of La Grand Jatte': Couple Walking'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-141",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3976307",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Final study for La Grande Jatte' (Courthion 1980 no. 141) shows the same Commons image file as wd-Q3976307 ('Final study for \"La Grande Jatte\"'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-142",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q1044742",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'A Sunday Afternoon on the Island of La Grande Jatte' (Courthion 1980 no. 142) shows the same Commons image file as wd-Q1044742 ('Tarda de diumenge a l'illa de la Grande Jatte'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-143",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3888838",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Landscape' (Courthion 1980 no. 143) shows the same Commons image file as wd-Q3888838 ('Landscape at Grandcamp'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-145",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q18684436",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'La Luzerne, Saint-Denis' (Courthion 1980 no. 145) shows the same Commons image file as wd-Q18684436 ('La Luzerne, Saint-Denis'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-146",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 146 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-149",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q28130729",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Two Sailboats at Grandcamp' (Courthion 1980 no. 149, Barnes Foundation, Philadelphia) is Wikidata Q28130729 'Two Sailboats at Grandcamp' (Barnes Foundation): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-150",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q28130730",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Four boats at Grandcamp' (Courthion 1980 no. 150, Barnes Foundation, Philadelphia) is Wikidata Q28130730 'Four Boats at Grandcamp' (Barnes Foundation): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-151",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3941966",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Mill ruin at Grandchamp' (Courthion 1980 no. 151, Musée d'Orsay, Paris) is Wikidata Q3941966 'Ruines à Grandcamp' (Museu d'Orsay): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-153",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 153 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-155",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q79790954",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Boats at low tide at Grandchamp' (Courthion 1980 no. 155) shows the same Commons image file as wd-Q79790954 ('Low Tide at Grandcamp'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-156",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 156 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-157",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q27967940",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Fort-Samson, Grandchamp' (Courthion 1980 no. 157) shows the same Commons image file as wd-Q27967940 ('Fort Samson, Grandcamp'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-158",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q50734518",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"Le Bec du Hoc, Grandchamp\"' (Courthion 1980 no. 158) shows the same Commons image file as wd-Q50734518 ('Study for Le Bec du Hoc, Grandcamp'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-159",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26705602",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Le Bec du Hoc, Grandchamp' (Courthion 1980 no. 159, National Gallery, London, on permanent loan from the Tate Gallery) is Wikidata Q26705602 'Le Bec du Hoc, Grandcamp' (National Gallery): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-16",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 16 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-160",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 160 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-161",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3775512",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Grandchamp, Evening' (Courthion 1980 no. 161) shows the same Commons image file as wd-Q3775512 ('Grandcamp, Evening'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-162",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3212766",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Seine at Courbevoie' (Courthion 1980 no. 162) shows the same Commons image file as wd-Q3212766 ('The Seine at Courbevoie'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-163",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3713940",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Morning Walk , Study for \"The Seine at Courbevoie\"' (Courthion 1980 no. 163) shows the same Commons image file as wd-Q3713940 ('The Morning Walk'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-165",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3617404",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Harbour at Honfleur' (Courthion 1980 no. 165) shows the same Commons image file as wd-Q3617404 ('Corner of the harbour, Honfleur'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-166",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q98639357",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Mary in Honfleur' (Courthion 1980 no. 166) shows the same Commons image file as wd-Q98639357 ('The „Maria“ at Honfleur'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-168",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3786544",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Honfleur, evening' (Courthion 1980 no. 168) shows the same Commons image file as wd-Q3786544 ('Evening, Honfleur'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-169",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q71328898",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"The Beach of Bas-Butin, Honfleur\"' (Courthion 1980 no. 169, Baltimore Museum of Art) is Wikidata Q71328898 'Preparatory Sketch for the Painting La Grève du Bas-Butin, Honfleur' (Museu d'Art de Baltimore): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-170",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3824328",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Beach of Bas-Butin, Honfleur' (Courthion 1980 no. 170) shows the same Commons image file as wd-Q3824328 ('The beach \"Le Bas Butin\", Honfleur'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-171",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, medium confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 171 (Kröller-Müller Museum, Otterlo); no catalog record shares its title and holder or its image file. The Kröller-Müller has two Honfleur harbour pictures on Wikidata; this row has no image to tell which, so it is kept apart."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-172",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 172 (Barnes Foundation, Philadelphia); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-173",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 173 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-174",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189827",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Lighthouse at Honfleur' (Courthion 1980 no. 174) shows the same Commons image file as wd-Q20189827 ('The Lighthouse at Honfleur'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-175",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 175 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-176",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26523288",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Seine seen from La Grande Jatte' (Courthion 1980 no. 176) shows the same Commons image file as wd-Q26523288 ('The Seine seen from La Grande Jatte'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-177",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q13571392",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'La Seine à la Grande-Jatte' (Courthion 1980 no. 177) shows the same Commons image file as wd-Q13571392 ('El Sena en la Grande Jatte'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-178",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 178 (Metropolitan Museum of Art, New York City); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-179",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3908058",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Bridge at Courbevoie' (Courthion 1980 no. 179) shows the same Commons image file as wd-Q3908058 ('El puente de Courbevoie'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-18",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3748028",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Forest in Barbizon' (Courthion 1980 no. 18) shows the same Commons image file as wd-Q3748028 ('Fields with trees in Barbizon'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-180",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 180 (Musée d'Orsay, Paris); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-181",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3859805",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Les Poseuses , Study of a standing model' (Courthion 1980 no. 181) shows the same Commons image file as wd-Q3859805 ('Poseuse debout'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-182",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3859806",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Les Poseuses , Study of a seated model in profile' (Courthion 1980 no. 182) shows the same Commons image file as wd-Q3859806 ('Poseuse assise, de profil'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-183",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q1119387",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Les Poseuses , Study of a model from behind' (Courthion 1980 no. 183) shows the same Commons image file as wd-Q1119387 ('Poseuse de dos'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-185",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3234845",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Les Poseuses' (Courthion 1980 no. 185) shows the same Commons image file as wd-Q3234845 ('Les models'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-186",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q112114362",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Les Poseuses (Small version)' (Courthion 1980 no. 186) shows the same Commons image file as wd-Q112114362 ('Les Poseuses, small version'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-187",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q64410171",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"The Circus Parade\"' (Courthion 1980 no. 187, Stiftung Sammlung E. G. Bührle, Zürich) is Wikidata Q64410171 'The Circus Parade (Study)' (Fundació Col·lecció E. G. Bührle): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-188",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3823444",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Circus Parade' (Courthion 1980 no. 188) shows the same Commons image file as wd-Q3823444 ('La parada del circo'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-189",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20890819",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Port-en-Bessin. Bridge and quays' (Courthion 1980 no. 189) shows the same Commons image file as wd-Q20890819 ('Port-en-Bessin'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-19",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 19 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-190",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189963",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Seascape at Port-en-Bessin, Normandy' (Courthion 1980 no. 190) shows the same Commons image file as wd-Q20189963 ('Seascape at Port-en-Bessin, Normandy'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-191",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q78692826",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Port-en-Bessin: The Outer Harbor (Low Tide)' (Courthion 1980 no. 191) shows the same Commons image file as wd-Q78692826 ('Port-en-Bessin: The Outer Harbor (Low Tide)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-192",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3712836",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'View of Port-en-Bessin, Sunday' (Courthion 1980 no. 192) shows the same Commons image file as wd-Q3712836 ('Domingo en Port-en-Bessin'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-193",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3818974",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Port-en-Bessin, Harbour Entrance' (Courthion 1980 no. 193) shows the same Commons image file as wd-Q3818974 ('Port-en-Bessin, Entrance to the Harbor'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-194",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3908651",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Port-en-Bessin, Port entrance at high tide' (Courthion 1980 no. 194) shows the same Commons image file as wd-Q3908651 ('Port-en-Bessin, outer harbour, high tide'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-195",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q64574509",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'View of Le Crotoy, from Upstream' (Courthion 1980 no. 195, Detroit Institute of Arts) is Wikidata Q64574509 'View of Le Crotoy from Upstream' (Institut d'Arts de Detroit): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-196",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 196 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-197",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3821251",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Eiffel Tower' (Courthion 1980 no. 197) shows the same Commons image file as wd-Q3821251 ('La torre Eiffel'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-198",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q28039625",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for Young Woman Powdering Herself' (Courthion 1980 no. 198) shows the same Commons image file as wd-Q28039625 ('Young Woman Powdering Herself (Study)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-199",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3766163",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Young Woman Powdering Herself' (Courthion 1980 no. 199) shows the same Commons image file as wd-Q3766163 ('Mujer joven empolvándose'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-2",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q96748460",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Head of a Young Girl' (Courthion 1980 no. 2) shows the same Commons image file as wd-Q96748460 ('Head of a Young Girl'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-20",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 20 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-200",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q88311895",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"Le Chahut\"' (Courthion 1980 no. 200) shows the same Commons image file as wd-Q88311895 ('Study for 'Le Chahut''): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-201",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3976306",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Étude pour Le Chahut' (Courthion 1980 no. 201, Albright-Knox Art Gallery, Buffalo) is Wikidata Q3976306 'Le Chahut (Study I)' (Museu d'Art AKG de Buffalo): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-202",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3835761",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Le Chahut' (Courthion 1980 no. 202) shows the same Commons image file as wd-Q3835761 ('El cancan (Le chahut)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-203",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3793848",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'L'homme à femmes' (Courthion 1980 no. 203, Barnes Foundation, Philadelphia) is Wikidata Q3793848 'The Ladies' Man' (Fundació Barnes): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-204",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q18685714",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Moored boats and trees at gravelines' (Courthion 1980 no. 204) shows the same Commons image file as wd-Q18685714 ('Moored Boats and Trees'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-206",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20190227",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Seascape at Gravelines' (Courthion 1980 no. 206) shows the same Commons image file as wd-Q20190227 ('Seascape (Gravelines)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-207",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3848104",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Beach at Gravelines' (Courthion 1980 no. 207) shows the same Commons image file as wd-Q3848104 ('Beach at Gravelines'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-208",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q64540662",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"The Channel of Gravelines, Petit Fort Philippe\"' (Courthion 1980 no. 208) shows the same Commons image file as wd-Q64540662 ('The Channel at Gravelines, Petit-Fort-Philippe'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-209",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3793238",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Channel of Gravelines, Petit Fort Philippe' (Courthion 1980 no. 209) shows the same Commons image file as wd-Q3793238 ('El canal de Gravelines, Petit Fort Philippe'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-21",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q79173183",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Grassy river bank' (Courthion 1980 no. 21) shows the same Commons image file as wd-Q79173183 ('Grassy Riverbank'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-210",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26492621",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Gravelines. Grand Fort Philippe' (Courthion 1980 no. 210) shows the same Commons image file as wd-Q26492621 ('The Channel of Gravelines, Grand Fort-Philippe'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-211",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3793239",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Channel at Gravelines, in the Direction of the Sea' (Courthion 1980 no. 211) shows the same Commons image file as wd-Q3793239 ('El canal de Gravelines, en dirección al mar'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-212",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q18919413",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"The Channel at Gravelines, Evening\"' (Courthion 1980 no. 212) shows the same Commons image file as wd-Q18919413 ('Gravelines Channel'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-213",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3793240",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Channel at Gravelines, Evening' (Courthion 1980 no. 213) shows the same Commons image file as wd-Q3793240 ('The Channel at Gravelines, Evening'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-214",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3976298",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Study for \"The Circus\"' (Courthion 1980 no. 214) shows the same Commons image file as wd-Q3976298 ('The Circus (Study)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-215",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q2275610",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Circus' (Courthion 1980 no. 215) shows the same Commons image file as wd-Q2275610 ('El circ'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-22",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q126824865",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Landscape with a stake' (Courthion 1980 no. 22) shows the same Commons image file as wd-Q126824865 ('Paysage au piquet'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-24",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3687747",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Peasant Woman Seated in the Grass' (Courthion 1980 no. 24) shows the same Commons image file as wd-Q3687747 ('Peasant Woman Seated in the Grass'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-25",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q87842421",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Boy sitting in a meadow' (Courthion 1980 no. 25) shows the same Commons image file as wd-Q87842421 ('Boy Sitting in a Meadow'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-26",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3766158",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Le Petit Paysan en bleu' (Courthion 1980 no. 26) shows the same Commons image file as wd-Q3766158 ('Le Petit paysan en bleu'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-27",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q116143435",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Massive figure in a meadow in Barbizon' (Courthion 1980 no. 27, Wallraf-Richartz-Museum, Cologne) is Wikidata Q116143435 'Massif figure in a landscape' (Museu Wallraf-Richartz): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-28",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19883012",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Farm Women at Work' (Courthion 1980 no. 28) shows the same Commons image file as wd-Q19883012 ('Farm Women at Work'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-29",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q85225383",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'House and Garden' (Courthion 1980 no. 29) shows the same Commons image file as wd-Q85225383 ('Houses and Garden'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-30",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q107351629",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'White houses in Ville d'Avray' (Courthion 1980 no. 30) shows the same Commons image file as wd-Q107351629 ('Ville d'Avray, white houses'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-31",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, medium confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 31 (Musée des beaux-arts de Bordeaux); no catalog record shares its title and holder or its image file. The Musée d'Orsay's Paysage d'Île-de-France (Q3888853) may be the same picture on deposit in Bordeaux; this row has no image to compare, so it is kept apart."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-33",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 33 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-34",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189514",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Man with a Hoe' (Courthion 1980 no. 34) shows the same Commons image file as wd-Q20189514 ('Man with a Hoe'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-35",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189560",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Stone breaker' (Courthion 1980 no. 35) shows the same Commons image file as wd-Q20189560 ('The Stone Breaker'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-36",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 36 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-37",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 37 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-39",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q118054308",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Stone Breakers, Le Raincy' (Courthion 1980 no. 39, Norton Simon Museum, Pasadena) is Wikidata Q118054308 'The Stone Breakers, Le Raincy' (Museu Norton Simon): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-40",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 40 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-41",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q49261266",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Two stonebreakers' (Courthion 1980 no. 41) shows the same Commons image file as wd-Q49261266 ('Two Stonebreakers'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-42",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189492",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Haymakers at Montfermeil' (Courthion 1980 no. 42) shows the same Commons image file as wd-Q20189492 ('Haymakers at Montfermeil'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-45",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q116767186",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Two Stonebreakers' (Courthion 1980 no. 45) shows the same Commons image file as wd-Q116767186 ('The pile of stones'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-46",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q23939888",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Stone Breaker' (Courthion 1980 no. 46) shows the same Commons image file as wd-Q23939888 ('The Stone Breaker'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-47",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19912803",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Gardener' (Courthion 1980 no. 47) shows the same Commons image file as wd-Q19912803 ('The Gardener'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-48",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19883011",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Peasant with Hoe' (Courthion 1980 no. 48) shows the same Commons image file as wd-Q19883011 ('Peasant with Hoe II'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-49",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 49 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-5",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3745913",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Vase of Flowers' (Courthion 1980 no. 5) shows the same Commons image file as wd-Q3745913 ('Vase of Flowers'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-50",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20186434",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Mower' (Courthion 1980 no. 50) shows the same Commons image file as wd-Q20186434 ('The Mower'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-51",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 51 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-52",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 52 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-54",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q49261198",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Cow in the pasture' (Courthion 1980 no. 54) shows the same Commons image file as wd-Q49261198 ('Black Cow in a Meadow'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-55",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 55 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-56",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189600",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Figures in a Landscape' (Courthion 1980 no. 56) shows the same Commons image file as wd-Q20189600 ('Figures in a Landscape'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-57",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189665",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'A Summer Landscape' (Courthion 1980 no. 57) shows the same Commons image file as wd-Q20189665 ('A Summer Landscape'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-6",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3882034",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Landscape with \"The Poor Fisherman\" by Puvis de Chavannes' (Courthion 1980 no. 6) shows the same Commons image file as wd-Q3882034 ('Landscape with Puvis de Chavannes' Poor Fisherman'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-60",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 60 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-61",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3607971",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Arbres, hiver' (Courthion 1980 no. 61) shows the same Commons image file as wd-Q3607971 ('Winter'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-62",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3832504",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Lisière de bois au printemps' (Courthion 1980 no. 62, Musée d'Orsay, Paris) is Wikidata Q3832504 'Lisière de bois au printemps' (Museu d'Orsay): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-63",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q83179707",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Around the Town' (Courthion 1980 no. 63) shows the same Commons image file as wd-Q83179707 ('Around the Town'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-64",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 64 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-65",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q87842423",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Houses between trees' (Courthion 1980 no. 65) shows the same Commons image file as wd-Q87842423 ('House among Trees'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-66",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189671",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Watering can at Le Raincy' (Courthion 1980 no. 66) shows the same Commons image file as wd-Q20189671 ('The Watering Can - Garden at Le Raincy'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-67",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3899880",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Suburb' (Courthion 1980 no. 67) shows the same Commons image file as wd-Q3899880 ('Perifèria'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-69",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 69 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-7",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19912804",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Landscape at Saint-Ouen' (Courthion 1980 no. 7) shows the same Commons image file as wd-Q19912804 ('Landscape at Saint-Ouen'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-71",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 71 (Wallraf-Richartz-Museum, Cologne); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-72",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q88311890",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Man painting a boat' (Courthion 1980 no. 72) shows the same Commons image file as wd-Q88311890 ('Man Painting a Boat'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-73",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q88311888",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Man in a boat' (Courthion 1980 no. 73, Courtauld Institute of Art, London) is Wikidata Q88311888 'Man in a Boat' (Courtauld Institute of Art): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-74",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q49261336",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'A Fisherman' (Courthion 1980 no. 74) shows the same Commons image file as wd-Q49261336 ('A Fisherman'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-77",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q110894272",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Banks of the Seine near Courbevoie' (Courthion 1980 no. 77, The Hyde Collection, Glens Falls) is Wikidata Q110894272 'Banks of the Seine near Courbevoie' (The Hyde Collection): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-78",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q26691811",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'A River Bank (The Seine at Asnières)' (Courthion 1980 no. 78) shows the same Commons image file as wd-Q26691811 ('A River Bank (The Seine at Asnières)'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-79",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 79 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-8",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q78638850",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'A man leaning against a Parapet' (Courthion 1980 no. 8) shows the same Commons image file as wd-Q78638850 ('A Man Leaning on a Parapet'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-80",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q88311886",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Boat by the Bank, Asnieres' (Courthion 1980 no. 80) shows the same Commons image file as wd-Q88311886 ('Boat by the Bank, Asnières'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-81",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q19912395",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'View of the Seine' (Courthion 1980 no. 81) shows the same Commons image file as wd-Q19912395 ('View of the Seine'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-82",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3900691",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Fishermen on the banks of the Seine' (Courthion 1980 no. 82) shows the same Commons image file as wd-Q3900691 ('Pescador de caña'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-83",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 83 (Kelvingrove Art Gallery and Museum, Glasgow); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-86",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189626",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Horse and Boats' (Courthion 1980 no. 86) shows the same Commons image file as wd-Q20189626 ('Horse and Boats (Study for  Bathers at Asnieres )'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-87",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 87 (Private Collection); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-88",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 88 (National Gallery of Art, Washington. D.C.); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-89",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 89 (National Gallery, London); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-9",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q90735791",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Sunset' (Courthion 1980 no. 9) shows the same Commons image file as wd-Q90735791 ('Sunset'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-90",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 90 (Cleveland Museum of Art, Cleveland); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-91",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 91 (National Gallery, London); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-92",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q3603728",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Clothes on the Grass' (Courthion 1980 no. 92, National Gallery, London) is Wikidata Q3603728 'Clothes on the Grass' (National Gallery): the same title or its translation, the same holder and year. Folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-93",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20189658",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'The Seine with Clothing on the Bank' (Courthion 1980 no. 93) shows the same Commons image file as wd-Q20189658 ('The Seine with Clothing on the Bank'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-94",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 94 (Scottish National Gallery, Edinburgh); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-95",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 95 (Musée d'Orsay, Paris); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-96",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session triage, high confidence] A Seurat painting listed on Wikipedia as Courthion 1980 no. 96 (Nelson-Atkins Museum of Art, Kansas City, Missouri); no catalog record shares its title and holder or its image file."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-97",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q20268092",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Final Study for \"Bathers at Asnières\"' (Courthion 1980 no. 97) shows the same Commons image file as wd-Q20268092 ('Final Study for \"Bathers at Asnières\"'): the same work, folded so that it carries the Courthion number."
+   }
+  },
+  {
+   "target": "wplist-georges-seurat-c-98",
+   "source": "llm",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Georges_Seurat",
+   "checked_at": "2026-11-29",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q1090837",
+    "reason": "[Claude in-session triage, high confidence] The Wikipedia list row 'Bathers at Asnières' (Courthion 1980 no. 98) shows the same Commons image file as wd-Q1090837 ('Bany a Asnières'): the same work, folded so that it carries the Courthion number."
+   }
+  }
+ ]
+}

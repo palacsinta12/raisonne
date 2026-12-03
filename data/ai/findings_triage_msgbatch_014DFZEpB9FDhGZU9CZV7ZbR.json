@@ -1,0 +1,345 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_014DFZEpB9FDhGZU9CZV7ZbR. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-12088100",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Montserrat_Casas.JPG",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q22926780",
+        "reason": "[AI triage, high confidence] The record image shows the same full-length portrait of a woman in a white gown with long gloves against a dark background, signed and dated '88, matching candidate wd-Q22926780 'Montserrat Casas' (1888) in pose, dress and signature placement."
+      }
+    },
+    {
+      "target": "commons-127646397",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Mercedes_Llorach,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27656410",
+        "reason": "[AI triage, medium confidence] The title, 1901 date, composition, brushwork and signature placement match the candidate exactly, so this is the same painting; the image just looks colour-processed. The record names the Museo de Bellas Artes de Sevilla rather than the Reina Sofía, a holder discrepancy that remains unexplained."
+      }
+    },
+    {
+      "target": "commons-121925166",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Joaquim_Casas_i_Carb%C3%B3-_027574-D_065157_(cropped).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546762",
+        "reason": "[AI triage, high confidence] The record is a crop of the MNAC portrait of Joaquim Casas i Carbó (inventory 027574), and its image matches the face in the candidate drawing, which is marked 27574."
+      }
+    },
+    {
+      "target": "commons-128172900",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exposici%C3%B3_Bagaria_-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, low confidence] The record is a 1910 magazine reproduction (Ilustració Catalana) of Casas's poster design showing Bagaria with the text 'Exposició Bagaria'. It could be the poster Q27516927 or the portrait drawing of Bagaria, but neither has an image to compare and the poster is dated 1911, so I am keeping it rather than guessing a match.",
+        "set": {
+          "title_original": "Exposició Bagaria",
+          "year": "1910"
+        }
+      }
+    },
+    {
+      "target": "commons-128716890",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N.N._Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows a drawing by Casas of a young woman, signed and dated 1909 and reproduced in Feminal no. 38 (1910). None of the candidates show this subject: the imaged ones are portraits of men. The year is taken from the date visible on the drawing; the 1910 date is the magazine's publication date.",
+        "set": {
+          "year": "1909"
+        }
+      }
+    },
+    {
+      "target": "commons-126705336",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antes_del_bany_(1894).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q11679864",
+        "reason": "[AI triage, high confidence] The file 'Antes del bany (1894)' shows the same composition, signature and details as the candidate 'Abans del bany' (1894, Museu de Montserrat). It is simply a different, more tightly cropped photograph of that painting."
+      }
+    },
+    {
+      "target": "commons-121412621",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_rusinol_y_prats_campanars_lumiere_du_soir_gerone_d6370631103037).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a painting of a Girona garden with cypresses and a bell tower at sunset, and it matches none of the candidates. Those are a charcoal drawing of two men, the Calvari de Soneja and a Tarragona cloister.",
+        "set": {
+          "title_original": "Campanars : Lumière du soir, Gérone"
+        }
+      }
+    },
+    {
+      "target": "commons-121601370",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Un_any_m%C3%A9s,_fa_pensar_-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a Casas drawing of a long-haired young woman, reproduced in Il·lustració Catalana in 1909. None of the candidates shows this image: they are a cyclist study, portraits of Casellas, and a drawing of Mr. Deering.",
+        "set": {
+          "title_original": "Un any més, fa pensar",
+          "year": "1909"
+        }
+      }
+    },
+    {
+      "target": "commons-12082943",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Sendero_en_um_parque.JPG",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a signed Rusiñol painting of a park path, and none of the candidates matches it. The shown candidate is a pencil drawing of a wash-house, and the others are an interior, a postcard and a self-portrait.",
+        "set": {
+          "title_original": "Sendero en un parque",
+          "year": "1920"
+        }
+      }
+    },
+    {
+      "target": "commons-12222399",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas-PereCorominesMontanya-4696.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a full-length charcoal-style portrait of Pere Coromines by Ramon Casas. No candidate shows this sitter or image.",
+        "set": {
+          "title_original": "Retrat de Pere Coromines i Montanya",
+          "year": "1900"
+        }
+      }
+    },
+    {
+      "target": "commons-12223231",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas-JosepPijoanSoteras-4679.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546703",
+        "reason": "[AI triage, high confidence] The record image shows the same charcoal-and-pastel portrait of Josep Pijoan as candidate Q27546703, with identical pose, bow tie, background strokes and signature placement. It appears to be a photo of the framed drawing, and the year differs only slightly (1900 vs 1901)."
+      }
+    },
+    {
+      "target": "commons-12223505",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas-JaumeMassoTorrents-4669.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538530",
+        "reason": "[AI triage, high confidence] The file name names Jaume Massó i Torrents, and the image matches the candidate drawing exactly in pose, clothing and signature placement; it is just a photo of the framed work. The dates differ (1900 vs 1890), but the object is the same."
+      }
+    },
+    {
+      "target": "commons-113588022",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teatro_art%C3%ADstico_interior,_Maurice_Maeterlinck.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, low confidence] The record shows the same poster design as both candidates, but posters exist as multiple copies and the record states no holder or size, so it cannot be tied to a specific physical sheet (Cau Ferrat copy dated 1898 or the 1899 poster-section copy).",
+        "set": {
+          "title_original": "Teatro artístico interior, Maurice Maeterlinck",
+          "year": "1899"
+        }
+      }
+    },
+    {
+      "target": "commons-125730117",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Francesc_de_Sojo_(cropped).jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538556",
+        "reason": "[AI triage, high confidence] The file is a crop of Casas's charcoal portrait of Francesc de Sojo at MNAC; the head, beard, collar and handkerchief match candidate Q27538556 exactly."
+      }
+    },
+    {
+      "target": "commons-129016614",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaspar_Terrassa_per_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a magazine reproduction (Ilustració Catalana, 1910) of a Rusiñol portrait of Gaspar Terrassa, which matches none of the candidates. The 1910 date is the publication date, not a stated painting date, so year is left null.",
+        "set": {
+          "title_original": "Gaspar Terrassa"
+        }
+      }
+    },
+    {
+      "target": "commons-118753686",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mirant_l%27Ilustraci%C3%B3_-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] This is a drawing of a woman looking at a sheet, published in L'Il·lustració Catalana in 1908. It differs in composition and medium from the painted 'Júlia en blau', and none of the other candidates match.",
+        "set": {
+          "title_original": "Mirant l'Ilustració",
+          "year": "1908"
+        }
+      }
+    },
+    {
+      "target": "commons-119147265",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Cordovez_Moure_-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a portrait drawing of José María Cordovez Moure by Ramon Casas, reproduced in Ilustració Catalana in 1908. Both candidates are portraits of Raimon Casellas and differ visibly in sitter and composition, so the record is a separate work. Because it is a print reproduction, the original's medium and holder are not stated.",
+        "set": {
+          "title_original": "José María Cordovez Moure",
+          "year": "1908"
+        }
+      }
+    },
+    {
+      "target": "commons-11916226",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Jardin_de_Aranjuez.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27954725",
+        "reason": "[AI triage, high confidence] The record image shows the same composition as wd-Q27954725: the cypress arcade with the tunnel opening, red autumn trees and flanking flower beds along the central path. The titles are also identical ('Jardin de Aranjuez'); the record is just a lower-quality photo of that painting."
+      }
+    },
+    {
+      "target": "commons-115447685",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_i_Prats_-_Cemeterio_de_Piedras.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record shows a rocky Mallorcan mountain landscape signed S. Rusiñol. It does not match the garden fountain or the Montmartre cemetery candidate images, and no other candidate corresponds.",
+        "set": {
+          "title_original": "Cemetery of Stones. Camí de ses Monges.",
+          "year": "1904"
+        }
+      }
+    },
+    {
+      "target": "commons-12082866",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Barcas_en_el_Sena.JPG",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q28797154",
+        "reason": "[AI triage, high confidence] The record image shows the same composition, barges, trees and signature as candidate Q28797154, and the title 'Barcas en el Sena' (1894) matches 'Boats on the Seine' (1894)."
+      }
+    },
+    {
+      "target": "commons-121761234",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Valldemossa_-_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] A reproduction of Rusiñol's landscape painting Valldemossa published in La Ilustració Catalana (1909); none of the candidates shows this landscape. The 1909 date is the publication date, not necessarily the painting's date, so the year is left null.",
+        "set": {
+          "title_original": "Valldemossa"
+        }
+      }
+    },
+    {
+      "target": "commons-121761233",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Girona_-_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q11924274",
+        "reason": "[AI triage, medium confidence] The record is a 1909 magazine reproduction of Rusiñol's painting 'Girona', and candidate wd-Q11924274 is the painting 'Girona' (1909) at the Museu d'Art de Girona. The candidate's image was not provided, so the match rests on the matching title and year."
+      }
+    },
+    {
+      "target": "commons-122370904",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Mir,_per_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a full-length standing portrait of Joaquim Mir reproduced in Ilustració Catalana (1909), while candidate Q30242083 is a different bust-length drawing of Mir, so it is a separate work not among the candidates. The year 1909 is only the publication date, so it is left null as the creation year.",
+        "set": {
+          "title_original": "Joaquim Mir"
+        }
+      }
+    },
+    {
+      "target": "commons-120121310",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lo_d%27ara_-_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a drawing of a motorcar published as 'Lo d'ara' in Ilustració Catalana in 1908. None of the candidates shows or describes this subject; the one candidate image, La Vídua, is a different painting.",
+        "set": {
+          "title_original": "Lo d'ara",
+          "year": "1908"
+        }
+      }
+    },
+    {
+      "target": "commons-12223316",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas-JaumeCarnerRomeu-4677.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536391",
+        "reason": "[AI triage, high confidence] The record photo shows the same charcoal portrait of Jaume Carner as candidate wd-Q27536391, with identical pose, hatching and signature placement. The record's date of 1900 differs from the candidate's 1906, but the image is clearly the same object."
+      }
+    },
+    {
+      "target": "commons-122885966",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFe_Fuller,_de_Ramon_Casas.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a Casas drawing of Loïe Fuller, reproduced in Feminal no. 28 (1909). It shows a standing woman in a hat, which matches none of the male portrait candidates.",
+        "set": {
+          "title_original": "Loïe Fuller",
+          "year": "1909"
+        }
+      }
+    },
+    {
+      "target": "commons-128419924",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A8l_i_Ploma_1899_Ramon_Casas_Setmanari_Pel_%26_Ploma.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] This is the 1899 landscape poster of a reclining woman, which differs from the imaged candidates. Candidate wd-Q27574327 (1899, 66 x 91, landscape) is a likely match, but it has no image and the record gives no inventory number or size, so it is kept separate.",
+        "set": {
+          "title_original": "Pèl & Ploma. Setmanari a 10 cèntims",
+          "year": "1899"
+        }
+      }
+    }
+  ]
+}

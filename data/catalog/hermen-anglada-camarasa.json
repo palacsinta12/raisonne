@@ -1,0 +1,5525 @@
+{
+  "works": [
+    {
+      "id": "bm-1",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": "Frau aus Granada",
+      "title_original": "Granadina",
+      "title_alt": [
+        "Granadina",
+        "Granadina",
+        "Woman from Granada",
+        "グラナダから来た女",
+        "Grenadine",
+        "グレナディン"
+      ],
+      "year": "um 1914",
+      "date": {
+        "earliest": "1914",
+        "latest": "1914",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Öl auf Leinwand",
+      "dimensions_cm": "195.5 x 125.5",
+      "lender": "Museu Nacional d'Art de Catalunya",
+      "collections": [
+        "barcelona-moderna",
+        "catalan-modernisme"
+      ],
+      "exhibited_in": "barcelona-moderna",
+      "wikidata_id": "Q21789797",
+      "match_candidates": [
+        {
+          "wikidata_id": "Q21789797",
+          "score": 1.0,
+          "title_exact": true,
+          "year": true,
+          "dimensions": true,
+          "lender": true,
+          "dims_conflict": false,
+          "reasons": [
+            "title exact",
+            "year",
+            "dimensions",
+            "lender"
+          ],
+          "labels": {
+            "en": "Woman from Granada",
+            "es": "Granadina",
+            "ca": "Granadina"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        },
+        {
+          "wikidata_id": "Q27572738",
+          "score": 0.49,
+          "title_exact": false,
+          "year": true,
+          "dimensions": false,
+          "lender": true,
+          "dims_conflict": true,
+          "reasons": [
+            "title similarity 0.40",
+            "year",
+            "lender"
+          ],
+          "labels": {
+            "en": "Butterfly at night",
+            "ca": "Papallona de nit"
+          },
+          "image_files": [],
+          "source": "wikidata"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H698525/portraitMedia",
+          "kind": "europeana",
+          "width_px": 1917,
+          "height_px": 3000,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H698525_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H698525",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        }
+      ],
+      "links": [
+        {
+          "source": "web",
+          "via": "web: https://www.museunacional.cat/en/colleccio/woman-granada/hermen-anglada-camarasa/156066-000",
+          "url": "https://www.museunacional.cat/en/colleccio/woman-granada/hermen-anglada-camarasa/156066-000",
+          "kind": "lender_page"
+        },
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H698525",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": "© Hermen Anglada Camarasa. VEGAP. Barcelona. any en curs",
+      "notes": [
+        "MNAC page: 'Woman from Granada' (ca/es 'Granadina'), c. 1914, oil on canvas, 195.5 x 125.5 cm, inv. 156066-000, long-term loan from the Diputació de Barcelona: year, size and lender match. Wikidata Q21789797 (same inventory number) is the match; pick it in review. The page offers a 'gigaphoto' zoom view; artist under copyright, so link only. [https://www.museunacional.cat/en/colleccio/woman-granada/hermen-anglada-camarasa/156066-000]"
+      ],
+      "excluded": null,
+      "merged_from": [
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H698525_ent0"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Provincial Deputation of Barcelona",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1607008"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": {
+        "text": "Granadina és un quadre d'Hermen Anglada i Camarasa dipositat al Museu Nacional d'Art de Catalunya (Barcelona), el qual fou pintat l'any 1915.",
+        "url": "https://ca.wikipedia.org/wiki/Granadina_(Anglada_Camarasa)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Wikipedia (ca), 'Granadina (Anglada Camarasa)'"
+      },
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "title_de": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "year": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "medium": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "dimensions_cm": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "lender": {
+          "source": "csv",
+          "checked_at": "2026-11-21T01:35:02+00:00"
+        },
+        "exhibited_in": {
+          "source": "csv",
+          "checked_at": "2026-12-03T00:14:40+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "copyright_note": {
+          "source": "web",
+          "checked_at": "2026-11-14T21:21:06+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:23:29+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:37:54+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "wikipedia": {
+          "source": "web",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:09+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-158500294",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Signatura_Hermen_Anglada_Camarasa.jpg",
+          "kind": "commons",
+          "width_px": 4640,
+          "height_px": 3472,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Signatura_Hermen_Anglada_Camarasa.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "RafelJuan",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Signatura Hermen Anglada Camarasa.jpg': Signatura del pintor català Hermen Anglada Camarasa"
+      ],
+      "excluded": "[Claude in-session triage, high confidence] The painter's signature, not a work.",
+      "merged_from": [],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, high confidence] The painter's signature, not a work.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Signatura_Hermen_Anglada_Camarasa.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Signatura Hermen Anglada Camarasa",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-182965056",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Champs Élysées",
+      "title_alt": [],
+      "year": "1904",
+      "date": {
+        "earliest": "1904",
+        "latest": "1904",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museum of Montserrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hermenegildo_Anglada_Camarasa%2C_champs_elys%C3%A9es%2C_parigi_1904.jpg",
+          "kind": "commons",
+          "width_px": 4656,
+          "height_px": 3492,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa,_champs_elys%C3%A9es,_parigi_1904.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Francesco Bini",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Hermenegildo Anglada Camarasa, champs elysées, parigi 1904.jpg': Paintings in the Museum of Montserrat"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "Champs Élysées",
+          "year": "1904",
+          "lender": "Museum of Montserrat"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa,_champs_elys%C3%A9es,_parigi_1904.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Paintings in the Museum of Montserrat",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-182965057",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Dalie, Maiorca",
+      "title_alt": [],
+      "year": "1935",
+      "date": {
+        "earliest": "1935",
+        "latest": "1935",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museum of Montserrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hermenegildo_Anglada_Camarasa%2C_dalie%2C_maiorca_1935.jpg",
+          "kind": "commons",
+          "width_px": 3944,
+          "height_px": 5072,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa,_dalie,_maiorca_1935.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Francesco Bini",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Hermenegildo Anglada Camarasa, dalie, maiorca 1935.jpg': Paintings in the Museum of Montserrat"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "Dalie, Maiorca",
+          "year": "1935",
+          "lender": "Museum of Montserrat"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa,_dalie,_maiorca_1935.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "Paintings in the Museum of Montserrat",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-185784369",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Fons marí",
+      "title_alt": [],
+      "year": "1927",
+      "date": {
+        "earliest": "1927",
+        "latest": "1927",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Fons_mar%C3%AD.jpg",
+          "kind": "commons",
+          "width_px": 330,
+          "height_px": 400,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Fons_mar%C3%AD.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Josepvl7",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Fons marí.jpg': Pollença, 1927"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "Fons marí",
+          "year": "1927"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Fons_mar%C3%AD.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-19351480",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hermenegildo_Anglada_Camarasa_bust_-_Port_de_Pollen%C3%A7a.png",
+          "kind": "commons",
+          "width_px": 1327,
+          "height_px": 1769,
+          "license_text": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa_bust_-_Port_de_Pollen%C3%A7a.png",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Andy Mabbett",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Hermenegildo Anglada Camarasa bust - Port de Pollença.png': Bronze bust of Hermenegildo Anglada Camarasa at Port de Pollença , Majorca."
+      ],
+      "excluded": "[Claude in-session triage, high confidence] A bronze bust of Anglada Camarasa at Port de Pollença, a portrait of him by another hand.",
+      "merged_from": [],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, high confidence] A bronze bust of Anglada Camarasa at Port de Pollença, a portrait of him by another hand.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa_bust_-_Port_de_Pollen%C3%A7a.png",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-197841873",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Camminata gitana",
+      "title_alt": [],
+      "year": "1902",
+      "date": {
+        "earliest": "1902",
+        "latest": "1902",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museo Nacional Centro de Arte Reina Sofía",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Hermenegildo_anglada_camarasa%2C_camminata_gitana%2C_1902.jpg",
+          "kind": "commons",
+          "width_px": 5172,
+          "height_px": 4170,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hermenegildo_anglada_camarasa,_camminata_gitana,_1902.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Francesco Bini",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Hermenegildo anglada camarasa, camminata gitana, 1902.jpg': 20th-century paintings in the Museo Nacional Centro de Arte Reina Sofía"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "Camminata gitana",
+          "year": "1902",
+          "lender": "Museo Nacional Centro de Arte Reina Sofía"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Hermenegildo_anglada_camarasa,_camminata_gitana,_1902.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": "20th-century paintings in the Museo Nacional Centro de Arte Reina Sofía",
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-20T23:42:42+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "year": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "lender": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-45122722",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La mujer",
+      "title_alt": [],
+      "year": "1904",
+      "date": {
+        "earliest": "1904",
+        "latest": "1904",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "óleo sobre lienzo",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/La_mujer.jpg",
+          "kind": "commons",
+          "width_px": 800,
+          "height_px": 633,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:La_mujer.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Hermenegildo Anglada Camarasa",
+          "credit": "www.pinterest.com https://www.pinterest.es/pin/525584218995059385/"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'La mujer.jpg': óleo sobre lienzo"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "La mujer",
+          "year": "1904",
+          "medium": "óleo sobre lienzo"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:La_mujer.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-47653888",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": "1915",
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hermenegildo_Anglada_Camarasa_1915.jpg",
+          "kind": "commons",
+          "width_px": 288,
+          "height_px": 284,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa_1915.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Unknown author Unknown author",
+          "credit": "Mundo Gráfico , número 194 de 14 de julio de 1915, página 6"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Hermenegildo Anglada Camarasa 1915.jpg': Fotografía del pintor español Hermenegildo Anglada Camarasa publicada en 1915 con motivo de haberse organizado una exposición de sus obras en el Palacio de Bellas Artes de Barcelona"
+      ],
+      "excluded": "[Claude in-session triage, high confidence] A photograph of the painter (1915), not a work.",
+      "merged_from": [],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, high confidence] A photograph of the painter (1915), not a work.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Anglada_Camarasa_1915.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-69754689",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Indumentaria_de_Anglada-Camarasa_en_Caixa_Forum_Palma.jpg",
+          "kind": "commons",
+          "width_px": 4160,
+          "height_px": 3120,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Indumentaria_de_Anglada-Camarasa_en_Caixa_Forum_Palma.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Abuelo josep",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Indumentaria de Anglada-Camarasa en Caixa Forum Palma.jpg': Valencinian dresses acquired by the artist as template for his paintings"
+      ],
+      "excluded": "[Claude in-session triage, high confidence] Valencian costumes the painter bought as models (description), not a work.",
+      "merged_from": [],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, high confidence] Valencian costumes the painter bought as models (description), not a work.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Indumentaria_de_Anglada-Camarasa_en_Caixa_Forum_Palma.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-75612878",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": "1923",
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/1923-03-06%2C_La_Libertad%2C_Figuras_y_figurones%2C_Hermen_Anglada%2C_Tito.jpg",
+          "kind": "commons",
+          "width_px": 368,
+          "height_px": 1112,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:1923-03-06,_La_Libertad,_Figuras_y_figurones,_Hermen_Anglada,_Tito.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Exoristo Salmerón",
+          "credit": "( 1923-03-06 ). \" Figuras y figurones \". La Libertad V (1017): 1. ISSN 2174-5935 . Taken from Biblioteca Virtual de Prensa Histórica (CC BY 4.0)"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/1923-03-06%2C_La_Libertad%2C_Figuras_y_figurones%2C_Hermen_Anglada%2C_Tito_%28cropped%29.jpg",
+          "kind": "commons",
+          "width_px": 368,
+          "height_px": 896,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:1923-03-06,_La_Libertad,_Figuras_y_figurones,_Hermen_Anglada,_Tito_(cropped).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Exoristo Salmerón",
+          "credit": "This is a retouched picture , which means that it has been digitally altered from its original version. Modifications: brightness, contrast . ( 1923-03-06 ). \" Figuras y figurones \". La Libertad V (1017): 1. ISSN 2174-5935 . Taken from Biblioteca Virtual de Prensa Histórica (CC BY 4.0)"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file '1923-03-06, La Libertad, Figuras y figurones, Hermen Anglada, Tito.jpg': Hermen Anglada.",
+        "Commons file '1923-03-06, La Libertad, Figuras y figurones, Hermen Anglada, Tito (cropped).jpg': Hermen Anglada."
+      ],
+      "excluded": "[Claude in-session triage, high confidence] A caricature of Anglada by Tito in La Libertad (1923), a work by another artist.",
+      "merged_from": [
+        "commons-75612894"
+      ],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, high confidence] A caricature of Anglada by Tito in La Libertad (1923), a work by another artist.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:1923-03-06,_La_Libertad,_Figuras_y_figurones,_Hermen_Anglada,_Tito.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-77622176",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": null,
+      "title_alt": [],
+      "year": "1916",
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/1916-07-08%2C_La_Esfera%2C_Anglada_Camarasa%2C_Gamonal.jpg",
+          "kind": "commons",
+          "width_px": 2104,
+          "height_px": 2560,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:1916-07-08,_La_Esfera,_Anglada_Camarasa,_Gamonal.jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Isidro Fernández Fuertes",
+          "credit": "( 1916-07-08 ). \" Anglada Camarasa \". La Esfera (132). ISSN 1577-0389 . From Biblioteca Virtual de Prensa Histórica (CC BY 4.0)"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/1916-07-08%2C_La_Esfera%2C_Anglada_Camarasa%2C_Gamonal_%28cropped%29.jpg",
+          "kind": "commons",
+          "width_px": 1496,
+          "height_px": 1944,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:1916-07-08,_La_Esfera,_Anglada_Camarasa,_Gamonal_(cropped).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Isidro Fernández Fuertes",
+          "credit": "( 1916-07-08 ). \" Anglada Camarasa \". La Esfera (132). ISSN 1577-0389 . From Biblioteca Virtual de Prensa Histórica (CC BY 4.0)"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file '1916-07-08, La Esfera, Anglada Camarasa, Gamonal.jpg': Anglada Camarasa.",
+        "Commons file '1916-07-08, La Esfera, Anglada Camarasa, Gamonal (cropped).jpg': Anglada Camarasa."
+      ],
+      "excluded": "[Claude in-session triage, medium confidence] A portrait of Anglada Camarasa by Gamonal in La Esfera (1916), a work by another artist.",
+      "merged_from": [
+        "commons-77622215"
+      ],
+      "suggestion": {
+        "kind": "not_a_work",
+        "reason": "[Claude in-session triage, medium confidence] A portrait of Anglada Camarasa by Gamonal in La Esfera (1916), a work by another artist.",
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:1916-07-08,_La_Esfera,_Anglada_Camarasa,_Gamonal.jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "excluded": {
+          "source": "llm",
+          "checked_at": "2026-12-03T00:23:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "commons-79283853",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Crepúsculo en la bahía de Pollensa",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": "Óleo sobre madera",
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": null,
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Crep%C3%BAsculo_en_la_bah%C3%ADa_de_Pollensa_%28Anglada_Camarasa%29.jpg",
+          "kind": "commons",
+          "width_px": 2958,
+          "height_px": 2766,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Crep%C3%BAsculo_en_la_bah%C3%ADa_de_Pollensa_(Anglada_Camarasa).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Jl FilpoC",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'Crepúsculo en la bahía de Pollensa (Anglada Camarasa).jpg': Óleo sobre madera (1914-1936)"
+      ],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": {
+        "kind": "keep",
+        "reason": "[Claude in-session triage, high confidence] A work by Hermen Anglada Camarasa from its source record; no candidate has the same title, size and date.",
+        "set": {
+          "title_original": "Crepúsculo en la bahía de Pollensa",
+          "medium": "Óleo sobre madera"
+        },
+        "source": "llm",
+        "via": "https://commons.wikimedia.org/wiki/File:Crep%C3%BAsculo_en_la_bah%C3%ADa_de_Pollensa_(Anglada_Camarasa).jpg",
+        "checked_at": "2026-11-29",
+        "applied": "auto"
+      },
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "commons",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        },
+        "medium": {
+          "source": "llm",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q104378513",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Femme accoudée dans un intérieur",
+      "title_alt": [],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "38 x 46",
+      "lender": "Museu Carnavalet; Musée Carnavalet; Museo Carnavalet - Historia de Paris",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q104378513",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://parismuseescollections.paris.fr/en/node/170163",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        },
+        {
+          "url": "http://parismuseescollections.paris.fr/es/node/170163",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        },
+        {
+          "url": "http://parismuseescollections.paris.fr/fr/node/170163",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Musée Carnavalet",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q640447"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q105609057",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Girls of Burriana (Falleras)",
+      "title_alt": [],
+      "year": "1910–1911",
+      "date": {
+        "earliest": "1910",
+        "latest": "1911",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Hispanic Society of America; Sociedad Hispánica de América",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q105609057",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://hispanicsociety.emuseum.com/objects/2844/girls-of-burriana-falleras",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Hispanic Society of America",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q2420849"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q106528501",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Baile Gitano",
+      "title_alt": [],
+      "year": "1914",
+      "date": {
+        "earliest": "1914",
+        "latest": "1914",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museo Carmen Thyssen Málaga; Carmen Thyssen Museum; Museo Carmen Thyssen",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q106528501",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Baile_gitano_b.jpg",
+          "kind": "commons",
+          "width_px": 900,
+          "height_px": 618,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Baile_gitano_b.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Hermenegildo Anglada Camarasa",
+          "credit": "http://www.carmenthyssenmalaga.org/exposiciones/2012/anglada_camarasa/ficha_obra20.html"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Carmen Thyssen Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q5043601"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q116313903",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Paisatge amb pont",
+      "title_alt": [],
+      "year": "1890",
+      "date": {
+        "earliest": "1890",
+        "latest": "1890",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q116313903",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Paisatge_amb_pont.JPG",
+          "kind": "commons",
+          "width_px": 1105,
+          "height_px": 1188,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:Paisatge_amb_pont.JPG",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Hermenegildo Anglada Camarasa",
+          "credit": "This image was provided to Wikimedia Commons by Biblioteca Museu Víctor Balaguer as part of an ongoing cooperative GLAMWIKI project with Amical Wikimedia . The artifact represented in the image is part of the permanent collection of Biblioteca Museu Víctor Balaguer."
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:28+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q117804070",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "NOCTURNO, CALA MURTA",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": null,
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q117804070",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:29+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q17494492",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Noces a Sevilla",
+      "title_alt": [
+        "Boda en Sevilla",
+        "Wedding in Seville",
+        "Noce à Séville"
+      ],
+      "year": "1906",
+      "date": {
+        "earliest": "1906",
+        "latest": "1906",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "80 x 120",
+      "lender": "Musée d'Orsay; Museu d'Orsay; Museo de Orsay",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q17494492",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Musée d'Orsay",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q23402"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "panel"
+      ],
+      "movements": [],
+      "genres": [
+        "figure painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:31+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:31+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:31+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:31+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:15+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19160684",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Paisatge amb pont",
+      "title_alt": [
+        "Landscape with bridge"
+      ],
+      "year": "1890",
+      "date": {
+        "earliest": "1890",
+        "latest": "1890",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "99.5 x 99.5",
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19160684",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "bridge",
+        "stream",
+        "vegetation",
+        "Cupressus sempervirens"
+      ],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": "1890",
+          "end": null,
+          "wikidata_id": "Q526170"
+        },
+        {
+          "kind": "owner",
+          "label": "Hermenegildo Anglada Camarasa",
+          "start": null,
+          "end": "1890",
+          "wikidata_id": "Q1343042"
+        },
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "landscape painting"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:16+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19161455",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Interior de nit - Moulin Rouge",
+      "title_alt": [
+        "Interior of Moulin Rouge"
+      ],
+      "year": "1901",
+      "date": {
+        "earliest": "1901",
+        "latest": "1901",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19161455",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "drawing board"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:16+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19161457",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Figures-Esboç",
+      "title_alt": [],
+      "year": "1901",
+      "date": {
+        "earliest": "1901",
+        "latest": "1901",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19161457",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "drawing board"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19161460",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Efecte de nit-Estudi de cavalls",
+      "title_alt": [
+        "Night-Effect Study of horses"
+      ],
+      "year": "1901",
+      "date": {
+        "earliest": "1901",
+        "latest": "1901",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19161460",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/BMVB_-_Hermen_Anglada_Camarasa_-_Efecte_de_nit-Estudi_de_cavalls_-_1582.jpg",
+          "kind": "commons",
+          "width_px": 1903,
+          "height_px": 1704,
+          "license_text": "Public domain",
+          "license_url": null,
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMVB_-_Hermen_Anglada_Camarasa_-_Efecte_de_nit-Estudi_de_cavalls_-_1582.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Hermenegildo Anglada Camarasa",
+          "credit": "This image was provided to Wikimedia Commons by Biblioteca Museu Víctor Balaguer as part of an ongoing cooperative GLAMWIKI project with Amical Wikimedia . The artifact represented in the image is part of the permanent collection of Biblioteca Museu Víctor Balaguer."
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "horse"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "drawing board"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:16+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q19166200",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La rondalla de Jaca",
+      "title_alt": [],
+      "year": "1910",
+      "date": {
+        "earliest": "1910",
+        "latest": "1910",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "184 x 422",
+      "lender": "Biblioteca Museu Víctor Balaguer; Biblioteca Museo Víctor Balaguer",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q19166200",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/061_Biblioteca_Museu_V%C3%ADctor_Balaguer%2C_La_rondalla_de_Jaca_%28Anglada_Camarasa%29.jpg",
+          "kind": "commons",
+          "width_px": 2816,
+          "height_px": 1664,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:061_Biblioteca_Museu_V%C3%ADctor_Balaguer,_La_rondalla_de_Jaca_(Anglada_Camarasa).jpg",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Enric",
+          "credit": "Own work"
+        }
+      ],
+      "links": [],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file '061 Biblioteca Museu Víctor Balaguer, La rondalla de Jaca (Anglada Camarasa).jpg': Biblioteca Museu Víctor Balaguer (Vilanova i la Geltrú)"
+      ],
+      "excluded": null,
+      "merged_from": [
+        "commons-51428668"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "man"
+      ],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Provincial Deputation of Barcelona",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1607008"
+        },
+        {
+          "kind": "collection",
+          "label": "Biblioteca Museu Víctor Balaguer",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q526170"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "square"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-29T21:07:16+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:32+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q21730882",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Spanish Dance",
+      "title_alt": [
+        "Испанский танец"
+      ],
+      "year": "c. 1901",
+      "date": {
+        "earliest": "1901",
+        "latest": "1901",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "50 x 97",
+      "lender": "Hermitage; Hermitage Museum; Museo del Hermitage",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q21730882",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Hermitage Museum",
+          "start": "1948",
+          "end": null,
+          "wikidata_id": "Q132783"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "panel"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": "Spain",
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "created_in": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:33+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23933371",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Els lledoners de Bóquer",
+      "title_alt": [
+        "Los almeces de Bóquer",
+        "The Nettletrees of Bóquer",
+        "Los almeces de Boquer"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23933371",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/nettletrees-boquer/hermen-anglada-camarasa/156067-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "Bóquer",
+        "Celtis australis"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23935117",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Florera",
+      "title_alt": [
+        "Florero",
+        "Vase of Flowers"
+      ],
+      "year": "1935",
+      "date": {
+        "earliest": "1935",
+        "latest": "1935",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23935117",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/vase-flowers/hermen-anglada-camarasa/069039-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q23936197",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Nocturn de París",
+      "title_alt": [
+        "Nocturno de París",
+        "Nocturn de París",
+        "Paris Nocturne",
+        "Nocturno de Paris",
+        "Night of Paris"
+      ],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Oil on wood",
+      "dimensions_cm": "22.5 x 35",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q23936197",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H698526/portraitMedia",
+          "kind": "europeana",
+          "width_px": 3000,
+          "height_px": 1987,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H698526_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H698526",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/156065-000_MNAC.jpg",
+          "kind": "commons",
+          "width_px": 3000,
+          "height_px": 1987,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:156065-000_MNAC.jpg",
+          "source": "commons",
+          "via": "wikidata P18",
+          "author": "Annaperezmilan",
+          "credit": "Own work"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/NOCTURN_DE_PAR%C3%8DS_-_annaperezmilan.png",
+          "kind": "commons",
+          "width_px": 3613,
+          "height_px": 2262,
+          "license_text": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "iiif_manifest": null,
+          "source_page": "https://commons.wikimedia.org/wiki/File:NOCTURN_DE_PAR%C3%8DS_-_annaperezmilan.png",
+          "source": "commons",
+          "via": "commons file (not linked from Wikidata)",
+          "author": "Annaperezmilan",
+          "credit": "Own work"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H698526",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        },
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/paris-nocturne/hermen-anglada-camarasa/156065-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Commons file 'NOCTURN DE PARÍS - annaperezmilan.png': Obra de l'autor Hermen Anglada Camarasa realitzada cap al 1900."
+      ],
+      "excluded": null,
+      "merged_from": [
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H698526_ent0",
+        "commons-132544020"
+      ],
+      "suggestion": null,
+      "description": "Nocturn de París, Hermen Anglada Camarasa",
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Provincial Deputation of Barcelona",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1607008"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "wood",
+        "oil paint"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": {
+        "text": "Nocturn de París és un quadre d'Hermen Anglada Camarasa que mostra un ambient parisenc nocturn, ubicat a un exterior on s'hi representa una dona fantasmagòrica en primer pla que mira i interacciona directament amb l'espectador.",
+        "url": "https://ca.wikipedia.org/wiki/Nocturn_de_Par%C3%ADs",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Wikipedia (ca), 'Nocturn de París'"
+      },
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:17+00:00"
+        },
+        "medium": {
+          "source": "europeana",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "wikipedia": {
+          "source": "web",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "description": {
+          "source": "commons",
+          "checked_at": "2026-11-29T18:28:54+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q24049178",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Nocturn parisenc/Escena nocturna a París",
+      "title_alt": [
+        "Parisian night / Night scene in Paris"
+      ],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "25 x 34",
+      "lender": "Museu del Cau Ferrat; Cau Ferrat Museum; Museo Cau Ferrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q24049178",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "woman"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Cau Ferrat Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q4894835"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "genre art"
+      ],
+      "created_in": "Paris",
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "created_in": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:18+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q24049182",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Papallones de nit/Escena de restaurant nocturn a París",
+      "title_alt": [
+        "Night butterflies / Night scene of restaurant in Paris"
+      ],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "24 x 35.5",
+      "lender": "Museu del Cau Ferrat; Cau Ferrat Museum; Museo Cau Ferrat",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q24049182",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "woman"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Cau Ferrat Museum",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q4894835"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "genre art"
+      ],
+      "created_in": "Paris",
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "created_in": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:34+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:18+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27037539",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Mare gitana a un mercat",
+      "title_alt": [
+        "Gypsy mother at a market"
+      ],
+      "year": "1903–1904",
+      "date": {
+        "earliest": "1903",
+        "latest": "1904",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu del Modernisme Català",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27037539",
+      "match_candidates": [],
+      "images": [],
+      "links": [],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [
+        "woman"
+      ],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu del Modernisme Català",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q15735772"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:38:05+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "subjects": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:19+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27572738",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Papallona de nit",
+      "title_alt": [
+        "Mariposa nocturna",
+        "Papallona de nit",
+        "Butterfly at night"
+      ],
+      "year": "c. 1913",
+      "date": {
+        "earliest": "1913",
+        "latest": "1913",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Oil on canvas",
+      "dimensions_cm": "198 x 105.5",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27572738",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H698533/portraitMedia",
+          "kind": "europeana",
+          "width_px": 1571,
+          "height_px": 3000,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H698533_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H698533",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H698533",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Merged duplicate Wikidata item Q23936257 into Q27572738: same inventory number 156073-000 in Museo Nacional de Arte de Cataluña, no conflicting size or year.",
+        "Possible duplicate Wikidata item: inventory number 156073-000 is also on Q23936257 (no image). If they are the same object, exclude the weaker record."
+      ],
+      "excluded": null,
+      "merged_from": [
+        "wd-Q23936257",
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H698533_ent0"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Provincial Deputation of Barcelona",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1607008"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:21+00:00"
+        },
+        "medium": {
+          "source": "europeana",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27572740",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Retrat de Magda Jocelyn",
+      "title_alt": [
+        "Retrato de Magda Jocelyn",
+        "Retrat de Magda Jocelyn",
+        "Portrait of Magda Jocelyn"
+      ],
+      "year": "c. 1904",
+      "date": {
+        "earliest": "1904",
+        "latest": "1904",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Oil on canvas",
+      "dimensions_cm": "217 x 113.5",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27572740",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H712996/portraitMedia",
+          "kind": "europeana",
+          "width_px": 1553,
+          "height_px": 3000,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H712996_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H712996",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H712996",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Merged duplicate Wikidata item Q23935205 into Q27572740: same inventory number 108410-000 in Museo Nacional de Arte de Cataluña, no conflicting size or year.",
+        "Possible duplicate Wikidata item: inventory number 108410-000 is also on Q23935205 (no image). If they are the same object, exclude the weaker record."
+      ],
+      "excluded": null,
+      "merged_from": [
+        "wd-Q23935205",
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H712996_ent0"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": "1969",
+          "end": null,
+          "wikidata_id": "Q861252"
+        },
+        {
+          "kind": "owner",
+          "label": "Beatriz Anglada-Camarasa Huelin",
+          "start": null,
+          "end": "1969",
+          "wikidata_id": "Q11908892"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [
+        "portrait"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:21+00:00"
+        },
+        "medium": {
+          "source": "europeana",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27574715",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Le bal blanc",
+      "title_alt": [
+        "Le bal blanc",
+        "Le bal blanc",
+        "The white ball"
+      ],
+      "year": "c. 1900",
+      "date": {
+        "earliest": "1900",
+        "latest": "1900",
+        "precision": "year",
+        "circa": true,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Oil on wood",
+      "dimensions_cm": "49 x 75.5",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27574715",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H806464/portraitMedia",
+          "kind": "europeana",
+          "width_px": 3000,
+          "height_px": 1941,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H806464_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H806464",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H806464",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Merged duplicate Wikidata item Q27941408 into Q27574715: same inventory number 214987-000 in Museo Nacional de Arte de Cataluña, no conflicting size or year.",
+        "Possible duplicate Wikidata item: inventory number 214987-000 is also on Q27941408 (no image). If they are the same object, exclude the weaker record."
+      ],
+      "excluded": null,
+      "merged_from": [
+        "wd-Q27941408",
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H806464_ent0"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Spain",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q29"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "wood",
+        "oil paint"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:21+00:00"
+        },
+        "medium": {
+          "source": "europeana",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27574719",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La llotja",
+      "title_alt": [
+        "El palco",
+        "La llotja",
+        "The box"
+      ],
+      "year": "1901–1902",
+      "date": {
+        "earliest": "1901",
+        "latest": "1902",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": "Oil on wood",
+      "dimensions_cm": "32 x 40",
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27574719",
+      "match_candidates": [],
+      "images": [
+        {
+          "url": "https://app.coeli.cat/coeli/MNAC/HeritageObject/H806462/portraitMedia",
+          "kind": "europeana",
+          "width_px": 1965,
+          "height_px": 1617,
+          "license_text": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "iiif_manifest": "https://iiif.europeana.eu/presentation/1354/https___catalonica_bnc_cat_catalonicahub_lod_H806462_ent0/manifest",
+          "source_page": "https://www.museunacional.cat/en/permalink/H806462",
+          "source": "europeana",
+          "via": "europeana (http://data.europeana.eu/organization/4226)",
+          "author": null,
+          "credit": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/permalink/H806462",
+          "kind": "lender_page",
+          "source": "europeana",
+          "via": "europeana edmIsShownAt"
+        }
+      ],
+      "image_note": null,
+      "copyright_note": null,
+      "notes": [
+        "Merged duplicate Wikidata item Q27946547 into Q27574719: same inventory number 214986-000 in Museo Nacional de Arte de Cataluña, no conflicting size or year.",
+        "Possible duplicate Wikidata item: inventory number 214986-000 is also on Q27946547 (no image). If they are the same object, exclude the weaker record."
+      ],
+      "excluded": null,
+      "merged_from": [
+        "wd-Q27946547",
+        "eu-1354-https___catalonica_bnc_cat_catalonicahub_lod_H806462_ent0"
+      ],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "owner",
+          "label": "Spain",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q29"
+        },
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "wood",
+        "oil paint"
+      ],
+      "movements": [
+        "Art Nouveau"
+      ],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-20T23:48:51+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:21+00:00"
+        },
+        "medium": {
+          "source": "europeana",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "movements": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655602",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Paisaje",
+      "title_alt": [
+        "Paisaje (Landscape)"
+      ],
+      "year": "1889",
+      "date": {
+        "earliest": "1889",
+        "latest": "1889",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "100 x 150",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655602",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/paisaje-landscape-10",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655617",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La gitana de las granadas",
+      "title_alt": [
+        "La gitana de las granadas (The Gypsy of the Pomegranates)"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "114.5 x 147.5",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655617",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/gitana-granadas-gypsy-pomegranates",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655624",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Sonia de Klamery (echada)",
+      "title_alt": [
+        "Sonia de Klamery (echada) (Sonia de Klamery [Lying])"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "187 x 200",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655624",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/sonia-klamery-echada-sonia-klamery-lying",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655628",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La novia de Benimamet",
+      "title_alt": [
+        "La novia de Benimamet (The Bride from Benimamet)"
+      ],
+      "year": "1906",
+      "date": {
+        "earliest": "1906",
+        "latest": "1906",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "140 x 175",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655628",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/novia-benimamet-bride-benimamet",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1999",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655642",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Sonia de Klamery (de pie)",
+      "title_alt": [
+        "Sonia de Klamery (de pie) (Sonia de Klamery [Standing])"
+      ],
+      "year": "1913",
+      "date": {
+        "earliest": "1913",
+        "latest": "1913",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "188 x 126",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655642",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/sonia-klamery-pie-sonia-klamery-standing",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655647",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Démarche gitane (Andares gitanos)",
+      "title_alt": [
+        "Démarche gitane (The Gypsy Way of Walking)"
+      ],
+      "year": "1902",
+      "date": {
+        "earliest": "1902",
+        "latest": "1902",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "113.5 x 146",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655647",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/demarche-gitane-gypsy-way-walking",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655651",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Duquesa de Dúrcal",
+      "title_alt": [
+        "Duquesa de Dúrcal (Duchess of Dúrcal)",
+        "Duquesa de Durcal"
+      ],
+      "year": "1922",
+      "date": {
+        "earliest": "1922",
+        "latest": "1922",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "192 x 121.5",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655651",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/duquesa-durcal-duchess-durcal",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27655666",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Llegada de la romería del arroz",
+      "title_alt": [
+        "Llegada de la romería del arroz (Pilgrimage Followed by a Picnic of Rice)",
+        "Llegada de la romeria del arroz"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "86 x 122",
+      "lender": "Museo Nacional Centro de Arte Reina Sofía; Museu Reina Sofia",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27655666",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.museoreinasofia.es/en/collection/artwork/llegada-romeria-arroz-pilgrimage-followed-picnic-rice",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museo Nacional Centro de Arte Reina Sofía",
+          "start": "1988",
+          "end": null,
+          "wikidata_id": "Q460889"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27941442",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Natura morta sota un emparrat",
+      "title_alt": [
+        "Naturaleza muerta bajo un emparrado",
+        "Still Life under a Grapevine"
+      ],
+      "year": "1934",
+      "date": {
+        "earliest": "1934",
+        "latest": "1934",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu Nacional d'Art de Catalunya; Museo Nacional de Arte de Cataluña",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27941442",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "https://www.museunacional.cat/en/colleccio/still-life-under-grapevine/hermen-anglada-camarasa/156068-000",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "Museu Nacional d'Art de Catalunya",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q861252"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [
+        "still life"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950049",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La valenciana entre dos luces",
+      "title_alt": [
+        "The Valencian between two lights"
+      ],
+      "year": "1908",
+      "date": {
+        "earliest": "1908",
+        "latest": "1908",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": null,
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950049",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/9219",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": "1990",
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950050",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Los Ópalos",
+      "title_alt": [
+        "The Opals",
+        "Los Opalos"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "85.5 x 151.5",
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950050",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/2637",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": null,
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950051",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Chica inglesa",
+      "title_alt": [
+        "English girl"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "42 x 55",
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950051",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/2635",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": "1910",
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950054",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Gitana con niño",
+      "title_alt": [
+        "Gypsy with child"
+      ],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "74.5 x 60.5",
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950054",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/9221",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": "1990",
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950056",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "La Chula o Sevillana",
+      "title_alt": [],
+      "year": null,
+      "date": null,
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "180.7 x 101",
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950056",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/9220",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": "1990",
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "wd-Q27950059",
+      "artist": "Hermen Anglada Camarasa",
+      "title_de": null,
+      "title_original": "Retrato de María Teresa Ayerza de González Garaño",
+      "title_alt": [
+        "Portrait of María Teresa Ayerza by González Garaño"
+      ],
+      "year": "1928",
+      "date": {
+        "earliest": "1928",
+        "latest": "1928",
+        "precision": "year",
+        "circa": false,
+        "uncertain": false
+      },
+      "year_alt": [],
+      "medium": null,
+      "dimensions_cm": "200 x 200",
+      "lender": "Museu Nacional de Belles Arts; National Museum of Fine Arts, Argentina; Museo Nacional de Bellas Artes",
+      "collections": [
+        "catalan-modernisme"
+      ],
+      "exhibited_in": null,
+      "wikidata_id": "Q27950059",
+      "match_candidates": [],
+      "images": [],
+      "links": [
+        {
+          "url": "http://www.bellasartes.gob.ar/coleccion/obra/9223",
+          "kind": "lender_page",
+          "source": "wikidata",
+          "via": "wikidata P973"
+        }
+      ],
+      "image_note": "no high-res source known",
+      "copyright_note": null,
+      "notes": [],
+      "excluded": null,
+      "merged_from": [],
+      "suggestion": null,
+      "description": null,
+      "subjects": [],
+      "history": [
+        {
+          "kind": "collection",
+          "label": "National Museum of Fine Arts, Argentina",
+          "start": "1990",
+          "end": null,
+          "wikidata_id": "Q1848918"
+        }
+      ],
+      "category": [
+        "painting"
+      ],
+      "materials": [
+        "oil paint",
+        "canvas"
+      ],
+      "movements": [],
+      "genres": [
+        "portrait"
+      ],
+      "created_in": null,
+      "wikipedia": null,
+      "catalogue_numbers": {},
+      "status": "auto_accepted",
+      "provenance": {
+        "artist": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "wikidata_id": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "title_original": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "year": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "dimensions_cm": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "lender": {
+          "source": "wikidata",
+          "checked_at": "2026-11-21T01:35:04+00:00"
+        },
+        "image_note": {
+          "source": "commons",
+          "checked_at": "2026-11-15T13:38:38+00:00"
+        },
+        "history": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "category": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "materials": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "genres": {
+          "source": "wikidata",
+          "checked_at": "2026-12-03T00:41:35+00:00"
+        },
+        "title_alt": {
+          "source": "wikidata",
+          "checked_at": "2026-11-30T00:34:22+00:00"
+        }
+      }
+    }
+  ]
+}

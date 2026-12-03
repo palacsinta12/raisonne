@@ -1,0 +1,185 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01SNG1izh763u8H8q97kpFco. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21975594",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_The_Corpus_Christi_Procession_Leaving_the_Church_of_Santa_Maria_del_Mar_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dense crowd fills a pale, sunlit street as a religious procession passes, with men in dark suits holding candles, figures in white robes carrying flames, and mounted riders on white horses, one in a dark uniform with a yellow sash in the foreground. Balconies hung with red, pink and yellow drapery are packed with spectators, while carved stone statues and an arcade of a church facade rise at the upper right beside street lamps. The palette sets the blacks of the crowd against the whites of robes, plumes and horses, with loose, quick brushwork blurring the figures into the throng. The work dates from 1896."
+      }
+    },
+    {
+      "target": "commons-153960491",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Quatres_Gats._Carrer_Montesion._Sombres_Artistiques,_segona_serie._Tots_els_dies_a_dos_quarts_de_d%C3%A8u_del_vespre,_Ed_Pere_Romeu_(l%27aven%C3%A7)_1898_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A printed card announces \"Sombres Artistiques, Segona Serie\" at Quatre Gats, Carrer Montesion, with red lettering above and below and the line \"Tots els dies a dos quarts de dèu del vespre\" along the bottom. On the left stands a bearded man in a long black coat over a white shirtfront, printed in a grainy solid black, with a dark shadow-like animal shape at his feet. A handwritten note in black ink across the right side reads \"Invitació per l'ensaig general, dia 16.\" The sheet is off-white, slightly worn at the edges, and is shown in a protective sleeve. The catalogue facts attribute the work to Ramon Casas."
+      }
+    },
+    {
+      "target": "wd-Q27572303",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Retrat_de_Montserrat_Carbo_-_1888_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A young woman with dark hair gathered up stands in three-quarter view, turning her head to look out at the viewer, dressed in a long white gown with puffed sleeves and a bow at the back of the waist. She holds her hands together in front of her, one in a dark glove, against a pale blue-grey backdrop of loosely brushed vertical streaks that suggests a curtain. Painted in oil with fluid, sketch-like strokes and a near-monochrome palette of whites and cool blues, the canvas carries a signature and the date 1888 at lower right. The sitter is Montserrat Carbó; the work was made in Barcelona, once belonged to Lluís Plandiura i Pou, and has been in the Museu Nacional d'Art de Catalunya since 1932."
+      }
+    },
+    {
+      "target": "commons-157409807",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Interior_-_Ramon_Casas_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A woman in a long black high-collared dress stands in a pale interior, one hand resting on the edge of a white panelled door. To the left the black iron and brass foot of a bed holds a white cover striped in red and lilac, while at the right a wall with patterned ochre and black fabric, sketches and a wooden easel leg frame the scene. The palette is dominated by greys, off-whites and a soft beige floor, with the dark figure set against them in loose, fluid brushwork. The work is signed at lower right and attributed to Ramon Casas."
+      }
+    },
+    {
+      "target": "commons-cat-portrait-of-miquel-utrillo-by-ramon-casas-in-mnac",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Portrait_of_Miquel_Utrillo_-_Ramon_Casas_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A full-length standing man is shown in strict right-facing profile against a plain pale yellow-green ground. He wears a tall black top hat, a long dark frock coat buttoned to the neck with a white collar showing, dark trousers and black shoes, and has a moustache and short beard. The figure is built up in dense black charcoal with touches of white highlighting on the face, collar and shoes, and the paper surface shows creases and small marks. A signature reading \"R. Casas\" appears at lower right; the catalogue records the work as Ramon Casas's portrait of Miquel Utrillo."
+      }
+    },
+    {
+      "target": "commons-36266550",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_woman_representing_syphilis_Wellcome_L0070284.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A tall advertising poster shows a woman seen from behind against a flat ochre-orange ground, her bare shoulder turned as she looks in profile at a white lily held up in her right hand. She wears a white flower in her loose dark hair and is wrapped in a long-fringed mauve shawl patterned with pale floral shapes, and a small dark green snake curls near her hidden left hand. The figure is drawn in grey crayon-like tones within a green border carrying the title \"SÍFILIS\" above and lettering below advertising a sanatorium for syphilitics on Calle Mayor de la Bonanova, Barcelona. The printer's line reads \"J. Thomas – Barcelona\", and the artist's signature appears at lower left of the image."
+      }
+    },
+    {
+      "target": "bm-5",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Ramon_Casas_and_Pere_Romeu_on_a_Tandem_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "Two bearded men in white cycling clothes, dark sashes and striped black socks ride a tandem bicycle in profile across a flat buff-coloured ground. The front rider, in a wide-brimmed hat with a pipe or cigar in his mouth, hunches over the handlebars beside a dark bundle and a lamp, while the rear rider in a cap turns to look out at the viewer, a leather bag strapped behind his saddle. Bold dark contour lines, thinly brushed colour and a faint city skyline sketched at the left give the scene a poster-like flatness, with a few green leaves entering at the top corner. Painted in oil on canvas in Barcelona in 1897, the work depicts Ramon Casas and Pere Romeu and has belonged to the Museu Nacional d'Art de Catalunya since 1964."
+      }
+    },
+    {
+      "target": "wd-Q6745856",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Corpus._Sortida_de_la_process%C3%B3_de_l%27esgl%C3%A9sia_de_Santa_Maria_by_Ramon_Casas_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dense crowd fills a stone-paved square as a Corpus Christi procession emerges, seen from above beside the carved Gothic facade of a church with statues in niches. Dark-coated men in hats press around a central open lane where officials, mounted guards on white horses, a tall pale banner and figures in white robes move through, while balconies opposite are hung with red and yellow drapery and packed with onlookers. The palette is dominated by blacks and browns, broken by touches of white, red and blue, with loose, quick brushwork rendering the mass of heads. Painted in Barcelona in 1897, the work has belonged to the Museu Nacional d'Art de Catalunya since 1898."
+      }
+    },
+    {
+      "target": "wd-Q11930572",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Laziness_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dark-haired woman in a pale, translucent white dress lies stretched along a broad white bed, her chin resting on her folded arms as she gazes out toward the viewer. The bedding is painted in loose strokes of white, grey-blue and lilac, set against a mottled olive-ochre wall, with a bright window at upper left and a deep reddish-brown floor filling the lower third. Casas painted it in oil on canvas in 1898. It was owned by Lluís Plandiura i Pou and entered the Museu Nacional d'Art de Catalunya in 1932."
+      }
+    },
+    {
+      "target": "wd-Q11931061",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Laboratory_of_La_Galette_by_Santiago_Rusi%C3%B1ol_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dim kitchen interior opens through a wide doorway onto a pale, wintry garden with bare trees, kiosks and fenced paths. An elderly woman in dark clothing sits hunched on the worn stone steps at left, while at right a long wooden table holds boxes and bottles beneath hanging copper pans, and steam drifts up from the stove area. The muted palette of greys, browns and dull greens is lit by cool daylight from outside that glints on the wet tiled floor and the steps. Painted in oil on canvas in Paris in 1890 and depicting the Moulin de la Galette, the work has belonged to the Museu Nacional d'Art de Catalunya since 1891."
+      }
+    },
+    {
+      "target": "wd-Q8209962",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Autoretrat_-_Ramon_Casas_1883_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A young man in a black flat-brimmed hat and dark jacket sits astride a wooden bench, his body turned in profile while his face looks out over his shoulder, set against a near-black background. His hands are raised before him, holding a dark object touched with red, and a red sash at his waist and pale blue-grey trousers break up the otherwise sombre palette. Light falls on his face, hands and legs, with loose, visible brushwork in the dark surroundings and a signature with date at lower right. The self-portrait by Ramon Casas in flamenco costume was painted in Paris in 1883, passed through the collection of Lluís Plandiura i Pou, and has belonged to the Museu Nacional d'Art de Catalunya since 1932."
+      }
+    },
+    {
+      "target": "wd-Q23936403",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_La_Trini_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A young woman with short dark wavy hair sits facing the viewer against a loosely brushed grey-green background, her shoulders bare and a thin gold chain at her neck. She is wrapped in a crimson shawl painted with large red, white, orange and blue flowers, rendered in thick, rapid strokes that contrast with the smoother modelling of her face and arms. A thin bracelet circles her left wrist, and a signature appears at the lower left. Painted by Ramon Casas in 1916, the work is in the collection of the Museu Nacional d'Art de Catalunya."
+      }
+    },
+    {
+      "target": "wd-Q23936159",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Retrat_de_Miquel_Utrillo_by_Santiago_Rusi%C3%B1ol_in_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A full-length portrait shows a mustached man in a brown felt hat and black suit, standing in profile with one hand on his hip and the other resting on a cane, a white paper or cloth tucked at his side. Behind him a garden path recedes beneath bare trees strung with white and blue glass lanterns, while a weathered green wooden fence, a potted plant in a blue-and-white ceramic pot and a sculpted female head fill the right side. The muted palette of greys, ochres and greens sets off the dark figure, and the work is signed \"S. Rusiñol\" at lower right. The sitter is Miquel Utrillo, painted by Santiago Rusiñol in oil on canvas in Paris in 1890; the work is in the collection of the Museu Nacional d'Art de Catalunya."
+      }
+    },
+    {
+      "target": "wd-Q19963625",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Interior_de_taller_-_Ramon_Casas_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dim studio interior is hung with coloured paper lanterns, strings of small pennant flags and an open red parasol suspended from the ceiling, as if after a festivity. Against dark brown walls a pale grey panel catches the light; a chair draped with red and blue cloth stands beside a table covered in a white cloth and set with bottles and objects, near a red-and-white striped post. Bottles, a ball and scattered debris lie on the bare floor, all rendered in loose, quick brushwork with small bright accents of yellow, blue and orange. Painted in oil on canvas in Paris in 1883, the work belonged to Lluís Plandiura i Pou and entered the Museu Nacional d'Art de Catalunya in 1932."
+      }
+    },
+    {
+      "target": "commons-21926569",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A dark-haired woman in a pale, translucent white dress lies stretched on her stomach across a wide bed draped in white, her chin resting on her folded arms as she looks out toward the viewer. Behind her is a mottled olive-green wall, with a bright window at the upper left letting in light that falls across the sheets and a pillow at the right. Below, the dark reddish-brown floor fills the lower third of the canvas, contrasting with the cool whites, greys and touches of blue, all handled in loose, visible brushstrokes. The work is by Ramon Casas and dated 1898; a signature appears at the lower right."
+      }
+    },
+    {
+      "target": "commons-153863216",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Ombres_xineses_(Chinese_shadows)_by_Ramon_Casas_-_MNAC.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A tall, dark standing figure in a long garment, rendered in dense vertical strokes, is drawn in front of a pale rectangular window or opening near the top of the sheet. One arm hangs slightly away from the body, and the figure's shadowy mass seems to spill downward into the lower half. That lower half is filled with loose, swirling scribbles that suggest a crowd of rounded heads or forms. The work is done in black chalk or charcoal on a grainy, textured ground with a faint violet-grey cast, and the only strong light falls in the bright window."
+      }
+    },
+    {
+      "target": "wd-Q23935604",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Autoretrat_-_Ramon_Casas_1882_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A young man's head and shoulders, seen slightly from below, emerge from a dark, near-black background, his eyes lowered and his face lit strongly from the left so that the right side falls into shadow. Loose, visible brushstrokes model the pale flesh, dark hair and red lips, and a white collar shows above a creamy garment streaked with dark marks; a signature appears at lower left. The work is a self-portrait by Ramon Casas, painted in Paris in 1882, and it belongs to the Museu Nacional d'Art de Catalunya."
+      }
+    },
+    {
+      "target": "wd-Q24049244",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_and_Ramon_Casas_-_Painting_Each_Other,_1890.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "Two painters work outdoors in a walled garden strewn with fallen yellow leaves. In the foreground a bearded man in a black hat and long black cape sits on a low folding stool, painting on a canvas propped on a rush-seated chair, palette in hand, before an ochre wall with an arched wooden door. Farther back, a second man in a bowler hat sits behind another chair-mounted canvas against a sunlit wall and a bare tree. The muted earth tones, loose brushwork and soft light give the scene an informal, sketch-like quality. According to the catalogue facts, the work by Ramon Casas dates from 1890, depicts Santiago Rusiñol and Casas himself, measures 60 x 73 cm and is held by the Museu del Cau Ferrat."
+      }
+    },
+    {
+      "target": "wd-Q7289817",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_Ramon_Casas_and_Pere_Romeu_in_an_Automobile_-_Google_Art_Project.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "Two men in heavy fur coats and peaked caps ride in an open red-and-black early automobile, one smoking a pipe, the other a cigar; the facts identify them as Ramon Casas and Pere Romeu. A small white dog with brown markings stands on a wicker basket at the front, beside a brass horn, as the car moves along a pale road beneath the leaves of a tree. The palette of muted ochres, greys and browns is set off by the red bodywork, and loose, sketch-like brushwork leaves the wheels and the background open; the canvas is signed and dated lower left. Painted in oil in Barcelona in 1901, the work is owned by the Generalitat of Catalonia and held in the Museu Nacional d'Art de Catalunya."
+      }
+    },
+    {
+      "target": "wd-Q23935128",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Figura_femenina_-_Santiago_Rusi%C3%B1ol_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "checked_at": "2026-11-15",
+      "set": {
+        "description": "A young woman with dark hair gathered at the nape sits in profile on a chair, wearing a high-collared, floor-length dark blue dress, her hands folded in her lap. Behind her stands a wooden fireplace with a mantel holding books, loose flowers and a small vase of pink, red and white blooms, beneath a mirror that reflects her face and a bearded man. Soft, even light and a muted palette of browns, greens and grey-blues fill the room, set against patterned wallpaper, and the work is signed at lower left. Painted in oil on canvas in Paris in 1894, it was formerly owned by Jaume Espona i Brunet and has been in the Museu Nacional d'Art de Catalunya since 1958."
+      }
+    }
+  ]
+}

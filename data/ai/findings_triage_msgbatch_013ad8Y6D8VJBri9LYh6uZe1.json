@@ -1,0 +1,195 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_013ad8Y6D8VJBri9LYh6uZe1. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-106178919",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_bohemi_by_Ramon_Casas_(cropped).jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] The file is a cropped detail ('(cropped)') of El bohemi, showing only the head from candidate wd-Q109417876. It is a derived copy of another file, not a separate listing of the work."
+      }
+    },
+    {
+      "target": "commons-112831564",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An%C3%ADs_del_Mono,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, low confidence] The record's image could not be loaded, and Casas produced several different 1898 Anís del Mono posters (at least two candidates have that title), so it cannot be matched to a specific one. Keeping it with only the title, year and medium the record states.",
+        "set": {
+          "title_original": "Anís del Mono",
+          "year": "1898",
+          "medium": "Litografía sobre papel"
+        }
+      }
+    },
+    {
+      "target": "commons-109742617",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stephanie_Nantas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "not_a_work",
+        "reason": "[AI triage, high confidence] The file is described as a cropped, adjusted version of Rusiñol's Female Figure (1894) made for illustrative purposes, so it is a derived copy rather than a separate work."
+      }
+    },
+    {
+      "target": "commons-110896882",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%ADfilis,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The photo shows a framed printed impression of the Sífilis poster (printer's line 'J. Thomas – Barcelona'). The catalog has two separate MNAC impressions, the record gives no holder or size, and the candidate image did not load, so it cannot be tied to either one.",
+        "set": {
+          "title_original": "Sífilis",
+          "year": "1900"
+        }
+      }
+    },
+    {
+      "target": "commons-108921778",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casas_i_carbo_ramon_retrat_del_dramaturg_joaquin_dicenta.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q109418516",
+        "reason": "[AI triage, high confidence] The record is a framed gallery photo of the portrait of Joaquín Dicenta held by Museu Carmen Thyssen Andorra. The image, with the same hat, pose and brushwork, matches candidate wd-Q109418516."
+      }
+    },
+    {
+      "target": "commons-110173064",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Casas,_1912_(51421876969).jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q109416136",
+        "reason": "[AI triage, high confidence] The record is a detail photo of 'Retrato de la familia Sánchez' (210 x 160 cm), and it matches the two girls, the table and the roses in the candidate image. Same title and size as the candidate."
+      }
+    },
+    {
+      "target": "commons-110743986",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sombras,_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a printed poster (Sombras, Quatre Gats), not the portrait drawings among the candidates. 'Ombres xineses' is a 30 x 22 cm charcoal and watercolour drawing on the same theme, but without an image match it is treated as a separate work from this large lithograph.",
+        "set": {
+          "title_original": "Sombras",
+          "year": "1897"
+        }
+      }
+    },
+    {
+      "target": "commons-110390773",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hojas_de_la_vida,_Santiago_Rusi%C3%B1ol.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, low confidence] The record shows the lithographed Fulls de la vida poster, but two catalogued copies (Cau Ferrat, 102 x 72.5, and the MNAC Poster Section, 109.5 x 76.5) are candidates. The record gives no holder or size to tell which physical copy this is, so it is kept separate.",
+        "set": {
+          "title_original": "Hojas de la vida",
+          "year": "1899",
+          "medium": "Litografía sobre papel"
+        }
+      }
+    },
+    {
+      "target": "commons-110324182",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boceto_de_Ram%C3%B3n_Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record shows a colour sketch of a red-haired woman in a pink and green shawl holding a flower, described as a preparatory sketch for a poster. It matches none of the candidates, which are all portrait drawings of men.",
+        "set": {
+          "title_original": "Boceto de Ramón Casas preparativo de un cartel"
+        }
+      }
+    },
+    {
+      "target": "commons-11110566",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CasaRamon-Vayreda-1332sh.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The record is a portrait of Marià Vayreda by Ramon Casas, and none of the candidates depict Vayreda. The record's image could not be loaded, so the match rests on the titles only.",
+        "set": {
+          "title_original": "Retrat del pintor Marià Vayreda",
+          "year": "1900"
+        }
+      }
+    },
+    {
+      "target": "commons-108042699",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:025_Casa_P%C3%A9rez_Samanillo_(C%C3%ADrculo_Ecuestre),_sal%C3%B3_central_del_primer_pis,_quadre_de_R._Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The photo shows a single framed painting by Ramon Casas, a woman in a floral shawl, hanging in the Círculo Ecuestre. The record gives no title, date or medium, and there are no candidates to match it to.",
+        "set": {
+          "lender": "Círculo Ecuestre (Casa Pérez Samanillo)"
+        }
+      }
+    },
+    {
+      "target": "commons-104557124",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C2%ABJoaqu%C3%ADm_Mir%C2%BB_pintor,_dibuix_per_R._Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] This is a printed reproduction of Casas's drawn portrait of Joaquim Mir. Candidate wd-Q30242083 has the same sitter and year but no image, and Casas may have drawn Mir more than once, so the match cannot be confirmed.",
+        "set": {
+          "title_original": "Joaquím Mir",
+          "year": "1899"
+        }
+      }
+    },
+    {
+      "target": "commons-112607485",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574319",
+        "reason": "[AI triage, medium confidence] The record's title 'Puchinel·lis. 4 gats', its 1899 date and its lithograph medium match candidate Q27574319, the 1899 poster of the same name. A printed poster exists in many copies, so this is likely a listing of the same catalog work; neither image could be loaded to confirm."
+      }
+    },
+    {
+      "target": "commons-104358241",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Estudi_per_R._Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, medium confidence] The image shows a woman seen from behind arranging her hair beside dark furniture. It does not match the only imaged candidate shown (the Sífilis study), and no other candidate fits this subject.",
+        "set": {
+          "title_original": "Estudi",
+          "year": "1899"
+        }
+      }
+    },
+    {
+      "target": "commons-104358682",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_d%E2%80%99Indy_per_R._Casas.jpg",
+      "checked_at": "2026-11-15",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536254",
+        "reason": "[AI triage, high confidence] The record shows the same full-length charcoal portrait of Vincent d'Indy as candidate wd-Q27536254, with an identical pose, strokes and signature placement. It appears to be a printed reproduction of that drawing; the year difference (1899 vs 1900) does not outweigh the visual identity."
+      }
+    }
+  ]
+}

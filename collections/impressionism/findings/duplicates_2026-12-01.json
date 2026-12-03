@@ -1,0 +1,110 @@
+{
+ "_note": "Possible duplicate Wikidata items (two items with one inventory number in one collection), weighed by Claude in the working session (2026-12-01). None is a duplicate. Monet's Luncheon on the Grass: the whole work and its two Orsay fragments stay three records, and photos of other works found through the shared inventory number are removed. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wd-Q50819569",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q50819569",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Monet's Tempête sur les côtes de Belle-Île (W 1119, 60 x 73) is not the Orsay's Tempête, côtes de Belle-Île (W 1116, 65.4 x 81.5, Q3983137): different Wildenstein numbers and sizes, and the photos show different compositions. Wikidata gives this item the Orsay's inventory number RF 3163 and holder, probably by mistake (left as found, for contributing back)."
+   }
+  },
+  {
+   "target": "wd-Q3983137",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q3983137",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] The Orsay's Tempête, côtes de Belle-Île (RF 3163, W 1116) is its own work; Q50819569 (W 1119) shares its inventory number on Wikidata but is another painting."
+   }
+  },
+  {
+   "target": "wd-Q1167912",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q1167912",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Claude_Monet_-_Le_dejeuner_sur_l’herbe.JPG",
+     "Claude_Monet_montrant_au_duc_de_Trévise_ses_premières_compositions_et_«le_Déjeuner_sur_l’herbe»_(1920).jpeg",
+     "Dejeuner_Monet_Pushkin_Museum.jpg",
+     "Le_Déjeuner_sur_l'herbe_-_Monet_(Pushkin_Museum).jpg",
+     "Monet_Les_Promeneurs,_ou_Bazille_et_Camille.jpg",
+     "The_Luncheon_on_the_Grass_(Monet).jpg"
+    ],
+    "reason": "[Claude in-session, high confidence] Monet's Luncheon on the Grass (W 63) as a whole, cut by Monet into fragments; the two surviving ones (Musée d'Orsay) have their own items, the left panel (Q17492904) and the central panel (Q141420094), which share the inventory numbers. Three records, as on Wikidata. Removed here: photos found through the inventory number that show other works: the Pushkin Museum's full-size study, the National Gallery's Bazille and Camille study, a chalk drawing of the composition, and a 1920 photograph of Monet."
+   }
+  },
+  {
+   "target": "wd-Q17492904",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q17492904",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Claude_Monet_-_Le_dejeuner_sur_l’herbe.JPG",
+     "Claude_Monet_montrant_au_duc_de_Trévise_ses_premières_compositions_et_«le_Déjeuner_sur_l’herbe»_(1920).jpeg",
+     "Dejeuner_Monet_Pushkin_Museum.jpg",
+     "Le_Déjeuner_sur_l'herbe_-_Monet_(Pushkin_Museum).jpg",
+     "Le_Déjeuner_sur_l'herbe_-_Monet_(Middle_fragment,_Musée_d'Orsay).jpg",
+     "Monet_dejeunersurlherbe.jpg",
+     "The_Luncheon_on_the_Grass_(Monet).jpg"
+    ],
+    "reason": "[Claude in-session, high confidence] The left fragment of Monet's Luncheon on the Grass (Musée d'Orsay, W 63/1), its own record as on Wikidata. Removed here: photos found through the inventory number that show other works: the central fragment, the Pushkin Museum's study, a chalk drawing of the composition and a 1920 photograph of Monet."
+   }
+  },
+  {
+   "target": "wd-Q141420094",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q141420094",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": [
+     "Claude_Monet_-_Le_dejeuner_sur_l’herbe.JPG",
+     "Claude_Monet_-_Le_dejeurner_sur_l'herbe_(left_panel).jpg",
+     "Claude_Monet_montrant_au_duc_de_Trévise_ses_premières_compositions_et_«le_Déjeuner_sur_l’herbe»_(1920).jpeg",
+     "Dejeuner_Monet_Pushkin_Museum.jpg",
+     "Monet_Les_Promeneurs,_ou_Bazille_et_Camille.jpg"
+    ],
+    "reason": "[Claude in-session, high confidence] The central fragment of Monet's Luncheon on the Grass (Musée d'Orsay, W 63/2), its own record as on Wikidata. Removed here: photos found through the inventory number that show other works: the left fragment, the Pushkin Museum's study, the National Gallery's Bazille and Camille study and a 1920 photograph of Monet."
+   }
+  },
+  {
+   "target": "wd-Q19820330",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q19820330",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Sisley's Saint-Mammès, Morning (D 421) and Overcast Day at Saint-Mammès (D 374, Q19820331) are different paintings; the 'inventory number' they share on Wikidata is 'Sold, 2011', not a number."
+   }
+  },
+  {
+   "target": "wd-Q19820331",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q19820331",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Sisley's Overcast Day at Saint-Mammès (D 374, Museum of Fine Arts Boston) is its own work; Q19820330 (D 421) shares only the non-number 'Sold, 2011' on Wikidata."
+   }
+  },
+  {
+   "target": "wd-Q78833007",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q78833007",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q21588810",
+    "reason": "[Claude in-session, high confidence; owner asked for the check 2026-12-01] Pissarro's La rue de l'Hermitage, Pontoise (1874): Q78833007 and Q21588810 carry the same numbers in two independent catalogues raisonnés, PDRS 352 (Pissarro & Durand-Ruel Snollaerts 2005) and Venturi 264 (1939), and each catalogue gives a work one number. The sizes (38 x 31 and 41 x 32 cm) differ by a few centimetres, as two measurements of one canvas can; the owners differ because the painting changed hands: Q21588810 has de Bellio, Sontag and Imperatore (cited to the Wildenstein catalogue, vol. III p. 321), Q78833007 the Rau collection (Rau for UNICEF, GR 1.1034), which sold works from the collection. One painting with two Wikidata items; folded into Q21588810, the item with the photo. A Wikidata merge to propose."
+   }
+  }
+ ]
+}

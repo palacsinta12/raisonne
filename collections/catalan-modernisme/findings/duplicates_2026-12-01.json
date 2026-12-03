@@ -1,0 +1,67 @@
+{
+ "_note": "Possible duplicate Wikidata items (two items with one inventory number in one collection), weighed by Claude in the working session (2026-12-01). One pair is the same object (folded); in two the inventory number is wrong on one item, which had picked up the other's photo through the Commons inventory search (photo removed). Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wd-Q27510820",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q27510820",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "same_as",
+    "record": "wd-Q940910",
+    "reason": "[Claude in-session, high confidence] Mir's Poble escalonat (MNAC): Q27510820 and Q940910 have the same title, holder and inventory number (004633-000) and the same photos. Q940910 says 121 x 64 cm, Q27510820 121 x 164 cm; the photos' proportions (1.36) agree with 121 x 164, so 64 is a typo on Q940910 (left as found, for contributing back). Folded into Q940910, the item with the Wikipedia article."
+   }
+  },
+  {
+   "target": "wd-Q940910",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q940910",
+   "checked_at": "2026-12-01",
+   "notes": [
+    "Size: Wikidata Q940910 gives 121 x 64 cm; the duplicate item Q27510820 (same MNAC inventory number) gives 121 x 164 cm, which the photos' proportions confirm. 64 is probably a typo."
+   ]
+  },
+  {
+   "target": "wd-Q24049044",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24049044",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": ["Ramon_Casas_-_nu_femení_amb_guitarra.jpg"],
+    "reason": "[Claude in-session, high confidence] Casas's Nu femení amb fons enjardinat (Cau Ferrat, 1894, 51 x 61.5) is not Nu femení amb guitarra (Q24049036, 46.5 x 56.6): different title and size. Wikidata gives both inventory number 30.271, an error on one of them. The guitar nude's photo, found through the inventory number, is removed here."
+   }
+  },
+  {
+   "target": "wd-Q24049036",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24049036",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Casas's Nu femení amb guitarra (Cau Ferrat, 1894, 46.5 x 56.6) is its own work; Q24049044 shares its inventory number 30.271 on Wikidata but is another painting (title and size differ)."
+   }
+  },
+  {
+   "target": "wd-Q24049226",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24049226",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "drop_images": ["Santiago_Rusinol_Cimetière_de_Montmartre.jpg"],
+    "reason": "[Claude in-session, high confidence] Rusiñol's Palau abandonat (Cau Ferrat, 1898, 123 x 116) is not Cementiri de Montmartre (Q24048966, 1891, 98 x 71): different title, year and size. Wikidata gives both inventory number 30.783, an error on one of them. The cemetery painting's photo, found through the inventory number, is removed here."
+   }
+  },
+  {
+   "target": "wd-Q24048966",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q24048966",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "reason": "[Claude in-session, high confidence] Rusiñol's Cementiri de Montmartre (Cau Ferrat, 1891) is its own work; Q24049226 shares its inventory number 30.783 on Wikidata but is another painting (Palau abandonat, 1898)."
+   }
+  }
+ ]
+}

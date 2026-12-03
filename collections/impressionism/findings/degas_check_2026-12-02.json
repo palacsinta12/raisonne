@@ -1,0 +1,11 @@
+{
+ "_note": "Degas (2026-12-02): the two strong fact checks after the first pipeline run, weighed by Claude in-session. Both are posthumous bronze casts of Degas's wax sculptures (cast by the Hébrard foundry 1919-1932), dated by the cast; the date is the object's own and is not an error. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {"target": "wd-Q104413012", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q104413012", "checked_at": "2026-12-02",
+   "suggest": {"kind": "keep", "factcheck_ok": ["after_death"],
+    "reason": "[Claude in-session, high confidence] The Met's Little Fourteen-Year-Old Dancer (29.100.370) is a bronze cast made in 1922 from Degas's wax model (modelled 1878-81); 1922 is the date of this cast, after Degas's death in 1917, as for all his bronzes."}},
+  {"target": "wd-Q141159090", "source": "llm", "source_url": "https://www.wikidata.org/wiki/Q141159090", "checked_at": "2026-12-02",
+   "suggest": {"kind": "keep", "factcheck_ok": ["after_death"],
+    "reason": "[Claude in-session, high confidence] Cheval pur-sang au pas is a bronze cast (no. 4 of 22, Wikidata) of a Degas wax; 1929 is the date of the cast, within the Hébrard foundry's posthumous casting (1919-1932)."}}
+ ]
+}

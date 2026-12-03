@@ -1,0 +1,35 @@
+{
+ "_note": "Sisley: the strong fact check after the first pipeline run (overnight 2026-12-01), weighed by Claude in-session. Source llm: applied automatically and flagged, never confirmed.",
+ "findings": [
+  {
+   "target": "wd-Q3451370",
+   "source": "llm",
+   "source_url": "https://commons.wikimedia.org/wiki/Category:Rue_de_la_Chauss%C3%A9e_%C3%A0_Argenteuil",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "shared_image",
+     "image_names_other"
+    ],
+    "drop_images": [
+     "L'Ancienne_rue_de_la_Chaussée,_Argenteuil_by_Claude_Monet.jpg"
+    ],
+    "reason": "[Claude in-session, high confidence] Sisley's Square in Argenteuil (Musée d'Orsay, 1872). Its Commons category is the street (Rue de la Chaussée à Argenteuil), which also holds Monet's painting of the same street; that file is Monet's (wd-Q50772159) and is removed here. Sisley's own photos stay."
+   }
+  },
+  {
+   "target": "wd-Q50772159",
+   "source": "llm",
+   "source_url": "https://www.wikidata.org/wiki/Q50772159",
+   "checked_at": "2026-12-01",
+   "suggest": {
+    "kind": "keep",
+    "factcheck_ok": [
+     "shared_image"
+    ],
+    "reason": "[Claude in-session, high confidence] Monet's L'Ancienne rue de la Chaussée, Argenteuil (1872). Its image (Wikidata P18) was also on Sisley's Square in Argenteuil through a street category; removed there, so the image is Monet's only."
+   }
+  }
+ ]
+}

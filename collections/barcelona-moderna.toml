@@ -1,0 +1,39 @@
+id = "barcelona-moderna"
+kind = "exhibition"
+name = "Barcelona moderna"
+title = "Barcelona moderna. Von Gaudí bis Picasso"
+description = "Kunsthalle München, 23.10.2026 to 21.2.2027; Museum Barberini, Potsdam, 20.3. to 20.6.2027. Seed works from the exhibition page; the full list is only in the printed catalogue."
+url = "https://www.kunsthalle-muc.de/barcelona/"
+# The exhibition's works as printed by the exhibition (German titles); never overwritten.
+seed_csv = "data/works.csv"
+sources = []
+
+[[artists]]
+name = "Hermen Anglada Camarasa"
+wikidata_id = "Q1343042"
+discover = false
+
+[[artists]]
+name = "Pablo Picasso"
+wikidata_id = "Q5593"
+discover = false
+
+[[artists]]
+name = "Santiago Rusiñol"
+wikidata_id = "Q366930"
+discover = false
+
+[[artists]]
+name = "Ramon Casas"
+wikidata_id = "Q725681"
+discover = false
+
+[[artists]]
+name = "Joaquim Mir"
+wikidata_id = "Q1357729"
+discover = false
+
+[[artists]]
+name = "Isidre Nonell"
+wikidata_id = "Q1393742"
+discover = false

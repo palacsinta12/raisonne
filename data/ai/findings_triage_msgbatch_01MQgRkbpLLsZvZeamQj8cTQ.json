@@ -1,0 +1,296 @@
+{
+  "_note": "Claude claude-opus-5-5 via the Message Batches API, batch msgbatch_01MQgRkbpLLsZvZeamQj8cTQ. Source llm: applied automatically and flagged.",
+  "findings": [
+    {
+      "target": "commons-21963273",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Pompeu_Fabra-_027554-D_006539.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538599",
+        "reason": "[AI triage, medium confidence] The file shows a full-length charcoal portrait of Pompeu Fabra at MNAC (inv. 027554-D). Its tall, narrow format fits the 56.5 x 23.5 cm drawing wd-Q27538599, while the other Fabra portrait (027339-D) has a different inventory number and size."
+      }
+    },
+    {
+      "target": "commons-21963285",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Vicente_Lamp%C3%A9rez_y_Romea-_027267-D_006418.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27546691",
+        "reason": "[AI triage, high confidence] The file name names Vicente Lampérez y Romea at MNAC, and the image is visibly the same charcoal and pastel portrait as candidate wd-Q27546691."
+      }
+    },
+    {
+      "target": "commons-21963250",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Cus%C3%AD-_027275-D_006427.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a charcoal portrait drawing of Manuel Cusí by Ramon Casas held at MNAC (inventory 027275-D), and there are no candidates to match it against. The file does not state a year or medium, so those are left empty.",
+        "set": {
+          "title_original": "Manuel Cusí",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963233",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Llu%C3%ADs_Dom%C3%A8nech_i_Montaner-_027294-D_006450.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27576813",
+        "reason": "[AI triage, high confidence] The record image shows the same charcoal and pastel portrait of Lluís Domènech i Montaner as the candidate, with an identical pose, strokes and signature placement. It is simply a different photograph of the MNAC drawing."
+      }
+    },
+    {
+      "target": "commons-21963280",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Raymond_Foulch%C3%A9-Delbosc-_027646-D_006638.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525470",
+        "reason": "[AI triage, high confidence] Same sitter and the images are identical, including the 'Donatiu de l'autor' label and inventory number 27646 matching the file name 027646-D. This is the MNAC charcoal portrait of Raymond Foulché-Delbosc."
+      }
+    },
+    {
+      "target": "commons-21963268",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Pere_Coll_i_Rataflutis-_038958-D_006669.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536416",
+        "reason": "[AI triage, high confidence] The record image shows the same frontal top-hatted figure with orange glove and cane, signed lower left, as candidate Q27536416. Only the cropping differs. The other Coll i Rataflutis portrait (Q27538616) is a profile view."
+      }
+    },
+    {
+      "target": "commons-21963281",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Rom%C3%A0_Jori-_027644-D_006636.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a charcoal portrait of Romà Jori dated 1914 on the sheet and held at MNAC, clearly a different work from the tandem painting candidate. Medium is not stated in the record, so it is left null.",
+        "set": {
+          "title_original": "Romà Jori",
+          "year": "1914",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963279",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Rafael_Dom%C3%A8nech-_027253-D_006402.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536324",
+        "reason": "[AI triage, high confidence] The record's file name names Rafael Domènech at MNAC, and its image is identical to the candidate drawing, with the same pose, pocket handkerchief, signature and foxing pattern."
+      }
+    },
+    {
+      "target": "commons-21963239",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Llu%C3%ADs_Figuerola-_027565-D_006551.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27574363",
+        "reason": "[AI triage, high confidence] The record shows the same MNAC portrait of Lluís Figuerola as the candidate. The images match in every detail, including the top hat, the cane, the dog, the signature and the label at lower left."
+      }
+    },
+    {
+      "target": "commons-21963229",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Leandre_Galceran-_040348-D_006682.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538825",
+        "reason": "[AI triage, high confidence] The images show the same drawing, with identical pose, the same paper damage at lower left and the same inventory number 40348. The file name also names Leandre Galceran and MNAC 040348-D."
+      }
+    },
+    {
+      "target": "commons-21963249",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_L%C3%A9on_Jaussely-_027301-D_006458.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536362",
+        "reason": "[AI triage, high confidence] Both are Ramon Casas's portrait of Léon Jaussely at MNAC, and the images match in pose, foxing pattern and strokes, so they show the same drawing."
+      }
+    },
+    {
+      "target": "commons-21963269",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Pere_Falqu%C3%A9s-_027302-D_006459.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536572",
+        "reason": "[AI triage, high confidence] The record's image is the same charcoal portrait of Pere Falqués as candidate wd-Q27536572, with identical stains, strokes and signature placement. The file name also names Pere Falqués at MNAC."
+      }
+    },
+    {
+      "target": "commons-21963288",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Vincent_d%27Indy-_027624-D_006615.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536254",
+        "reason": "[AI triage, high confidence] The file name identifies this as Casas's MNAC portrait of Vincent d'Indy, and the image is a charcoal full-length portrait on paper, which matches the candidate 'Retrat de Vincent d'Indy' (charcoal on paper, MNAC Drawing Section)."
+      }
+    },
+    {
+      "target": "commons-21963253",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Duran_i_Ventosa-_027645-D_006637.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536355",
+        "reason": "[AI triage, high confidence] The record's file name names Manuel Duran i Ventosa at MNAC, and its image matches the candidate drawing exactly: same pose, same foxing and the same signature placement. The other candidate shows a different sitter."
+      }
+    },
+    {
+      "target": "commons-21963252",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Duran_i_Bas-_027557-D_006543.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538577",
+        "reason": "[AI triage, high confidence] The record's image is visibly the same drawing as candidate wd-Q27538577: the same standing elderly man in an overcoat, the same signature and stains, and the same inventory number 27557, which also matches the MNAC number 027557 in the file name. Both identify the sitter as Manuel Duran i Bas."
+      }
+    },
+    {
+      "target": "commons-21963226",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Jos%C3%A9_Francos_Rodr%C3%ADguez-_039048-D_006673.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536308",
+        "reason": "[AI triage, high confidence] The images show the same charcoal portrait of José Francos Rodríguez, with an identical signature placement and the same red inventory number 39048, which matches the 039048 in the file name."
+      }
+    },
+    {
+      "target": "commons-21963260",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Font-_027547-D_006530.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a full-length charcoal portrait drawing by Ramon Casas of Manuel Font, held at MNAC. There are no candidates to match it against.",
+        "set": {
+          "title_original": "Manuel Font",
+          "lender": "Museu Nacional d'Art de Catalunya (MNAC)"
+        }
+      }
+    },
+    {
+      "target": "commons-21963258",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Feliu_de_Lemus-_027333-D_006492.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525474",
+        "reason": "[AI triage, high confidence] The record's image is the same charcoal portrait of Manuel Feliu de Lemus as the candidate, with identical signature placement, the same stains and the same 'Donatiu de l'autor' label. The file name also names the sitter and MNAC."
+      }
+    },
+    {
+      "target": "commons-21963256",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Fabra-_027534-D_006515.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27525510",
+        "reason": "[AI triage, high confidence] The images show the identical charcoal portrait of Manuel Fabra, with the same signature placement and 'Donatiu de l'autor' label. The file name also names MNAC and Manuel Fabra, matching the candidate."
+      }
+    },
+    {
+      "target": "commons-21963267",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Pere_Coll_i_Rataflutis-_027558-D_006544.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27538616",
+        "reason": "[AI triage, high confidence] The file name gives MNAC inv 027558-D, which matches candidate wd-Q27538616. The image is the same profile drawing with the 'Donatiu de l'autor' label, the signature and the same stains."
+      }
+    },
+    {
+      "target": "commons-21963264",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Manuel_Fux%C3%A0-_027284-D_006439.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] Charcoal-style full-length portrait signed by Ramon Casas, identified in the file name as Manuel Fuxà at MNAC; there are no candidates to match.",
+        "set": {
+          "title_original": "Manuel Fuxà",
+          "lender": "MNAC"
+        }
+      }
+    },
+    {
+      "target": "commons-21963246",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Llu%C3%ADs_Labarta-_027311-D_006469.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536425",
+        "reason": "[AI triage, high confidence] The file name names Lluís Labarta at MNAC, and the image is the same full-length charcoal portrait with the same signature placement and the same stains as candidate Q27536425."
+      }
+    },
+    {
+      "target": "commons-21963265",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Miquel_%C3%80ngel_Fargas-_027650-D_006642.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536198",
+        "reason": "[AI triage, high confidence] The record's MNAC portrait of Miquel Àngel Fargas matches the candidate exactly: same seated pose, same foxing spots and same signature placement, so both images show the same drawing."
+      }
+    },
+    {
+      "target": "commons-21963291",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Xavier_Gos%C3%A9-_027270-D_006421.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "keep",
+        "reason": "[AI triage, high confidence] The record is a full-length charcoal portrait of Xavier Gosé held at MNAC, which is a different work from the candidate oil painting of Casas and Romeu in an automobile.",
+        "set": {
+          "title_original": "Xavier Gosé",
+          "lender": "Museu Nacional d'Art de Catalunya"
+        }
+      }
+    },
+    {
+      "target": "commons-21963266",
+      "source": "llm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Oleguer_Junyen-_042113-D_006775.jpg",
+      "checked_at": "2026-11-19",
+      "suggest": {
+        "kind": "same_as",
+        "record": "wd-Q27536008",
+        "reason": "[AI triage, high confidence] The file name names Oleguer Junyent at MNAC, and the image shows a charcoal and pastel portrait signed and dated 1904. This matches the candidate 'Retrat d'Oleguer Junyent' (1904, charcoal and pastel, MNAC Drawing Section)."
+      }
+    }
+  ]
+}
